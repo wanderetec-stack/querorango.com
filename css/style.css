@@ -1590,3 +1590,7 @@ a.tag:hover { transform: scale(1.05); text-decoration: none; }
   pointer-events: all;
 }
 
+
+
+/* Garantia de segurança contra vazamento de dropdowns */
+.nav-dropdown, .nav-dropdown-menu { display: none !important; }
