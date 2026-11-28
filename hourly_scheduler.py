@@ -27,9 +27,9 @@ PROGRESS_FILE  = os.path.join(BASE_DIR, "schedule_progress.json")
 SITEMAP_FILE   = os.path.join(BASE_DIR, "sitemap.xml")
 LOG_FILE       = os.path.join(BASE_DIR, "scheduler.log")
 
-# 1 receita por hora = 24 receitas por dia
-RECIPES_PER_HOUR = 1
-GOAL = 1000000
+# 100 receitas por dia (em lote único diário) até 100.000 receitas
+RECIPES_PER_BATCH = 100
+GOAL = 100000
 
 logging.basicConfig(
     level=logging.INFO,
@@ -114,12 +114,7 @@ def post_to_facebook(title, url, image_url=None, cat_name=None):
             "variables": {
                 "input": {
                     "channelId": BUFFER_CHANNEL_ID,
-                    "text": f"🔥 Receita Nova no Quero Rango: {title}!
-
-Confira o passo a passo completo, ingredientes e modo de preparo no site:
-👉 {url}
-
-#receitas #gastronomia #comidacaseira #querorango #culinaria",
+                    "text": f"🔥 Receita Nova no Quero Rango: {title}!\n\nConfira o passo a passo completo, ingredientes e modo de preparo no site:\n👉 {url}\n\n#receitas #gastronomia #comidacaseira #querorango #culinaria",
                     "mode": "shareNow",
                     "schedulingType": "automatic",
                     "metadata": {
@@ -193,7 +188,7 @@ def load_progress():
                 return json.load(f)
         except Exception:
             pass
-    return {"current_total": 576, "goal": GOAL, "hourly_batch_size": RECIPES_PER_HOUR, "published_batches": [], "last_run": None}
+    return {"current_total": 633, "goal": GOAL, "batch_size": RECIPES_PER_BATCH, "published_batches": [], "last_run": None}
 
 def save_progress(data):
     with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
@@ -309,21 +304,35 @@ def publish_batch():
       6. SÓ posta no Facebook se a página estiver 100% no ar!
     """
     prog = load_progress()
-    current_total = prog.get("current_total", 576)
+    current_total = prog.get("current_total", 633)
+
+    if current_total >= GOAL:
+        log.info(f"[META ATINGIDA] Já existem {current_total}/{GOAL} receitas publicadas.")
+        return 0, 0, []
 
     queue = load_queue()
+    if len(queue) < RECIPES_PER_BATCH:
+        try:
+            import fill_queue
+            fill_queue.build_queue(max(500, RECIPES_PER_BATCH * 3))
+            queue = load_queue()
+        except Exception as e:
+            log.error(f"[FILL_QUEUE ERRO] {e}")
+
     if not queue:
         log.warning("[FILA VAZIA] Sem receitas na fila.")
         return 0, 0, []
 
+    batch_size = min(RECIPES_PER_BATCH, GOAL - current_total, len(queue))
+
     log.info("=" * 60)
-    log.info(f"LOTE HORÁRIO (24/dia) | Atual: {current_total}/{GOAL} | Fila: {len(queue)}")
+    log.info(f"LOTE DIÁRIO (100/dia) | Atual: {current_total}/{GOAL} | Publicando: {batch_size} | Fila: {len(queue)}")
     log.info("=" * 60)
 
     published_urls = []
     published_items = []
-    to_publish = queue[:RECIPES_PER_HOUR]
-    remaining_queue = queue[RECIPES_PER_HOUR:]
+    to_publish = queue[:batch_size]
+    remaining_queue = queue[batch_size:]
 
     for item in to_publish:
         try:
@@ -350,12 +359,14 @@ def publish_batch():
     if deploy_ok:
         purge_cf_cache()
 
-    # 3. TRAVA ANTI-404: Testar antes de mandar pro Facebook!
-    for title, url, img, cat in published_items:
+    # 3. TRAVA ANTI-404: Testar e postar até 2 destaques do lote no Facebook (para não dar spam/bloqueio)
+    fb_posted = 0
+    for title, url, img, cat in published_items[:2]:
         is_live = verify_live_url(url, retries=4, delay=5)
         if is_live:
             log.info(f"[POSTANDO FACEBOOK] URL confirmada 200 OK no ar! Disparando: {title}")
-            post_to_facebook(title, url, img, cat)
+            if post_to_facebook(title, url, img, cat):
+                fb_posted += 1
         else:
             log.error(f"[SEGURANCA ATIVADA] {url} NÃO respondeu 200 OK. POST NO FACEBOOK CANCELADO para evitar erro 404 na Fanpage!")
 
