@@ -90,7 +90,7 @@ O **Quero Rango** (`querorango.com`) é um portal de alta performance focado em 
 * **Repositório GitHub:** `https://github.com/wanderetec-stack/querorango.com`
 * **Workflow Actions:** `https://github.com/wanderetec-stack/querorango.com/actions`
 * **Cloudflare Pages Projeto:** `querorango` (Branch: `main`)
-* **Cloudflare API Token:** `REDACTED_TOKEN`
+* **Cloudflare API Token:** `REDACTED_SEE_ENV_FILE`
 * **Buffer Token (Facebook):** `_dycXWygKpeBamrEhHYC-NOMZN4NbG_8I4kGWrIn-E2`
 * **Buffer Channel ID:** `6a9cb071065799be4698d386` (Fanpage "Comida Que Prende")
 * **Pasta Local do Projeto:** `c:\Users\Wander - Rosangela\Desktop\site de receitas`

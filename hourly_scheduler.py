@@ -39,7 +39,7 @@ logging.basicConfig(
 log = logging.getLogger("querorango")
 
 # Credenciais Cloudflare
-CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "REDACTED_TOKEN")
+CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "")
 CF_ACCOUNT_ID = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "75e47d7a5b78e2531cf4600007acd047")
 CF_ZONE_ID = "b4fb41f79a12a97deb3a83cd0764d69d"
 

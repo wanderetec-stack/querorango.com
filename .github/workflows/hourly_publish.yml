@@ -35,7 +35,7 @@ jobs:
 
       - name: Executar Publicacao Horaria e Facebook
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || 'REDACTED_TOKEN' }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: '75e47d7a5b78e2531cf4600007acd047'
         run: |
           python hourly_scheduler.py --run-once
