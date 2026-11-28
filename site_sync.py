@@ -152,14 +152,24 @@ def render_boteco_card(r):
       </article>'''
 
 def replace_shelf_grid(html, comment_marker, new_cards_html):
-    """Substitui o conteúdo da <div class="grid-..."> imediatamente após o comentário marcador."""
+    """Substitui o conteúdo da <div class="grid-..."> imediatamente após o comentário marcador.
+    Suporta marcadores de comentário HTML e também busca direta por div class=grid-.
+    """
+    # Encontrar posição do marcador (comentário HTML ou string direta)
     idx = html.find(comment_marker)
     if idx < 0:
         return html
+    # Procurar o próximo <div class="grid- após o marcador (ignora quebras de linha no atributo)
     grid_start = html.find('<div class="grid-', idx)
     if grid_start < 0:
+        # Tentar também grid sem aspas duplas ou com espaço
+        grid_start = html.find("<div class='grid-", idx)
+    if grid_start < 0:
         return html
+    # Encontra o fim da tag de abertura (pode ter quebras de linha antes do >)
     open_end = html.find('>', grid_start) + 1
+    if open_end <= 0:
+        return html
 
     # Encontra o </div> que fecha este grid contando profundidade de <div>
     pos = open_end
@@ -255,6 +265,37 @@ def sync_home(all_recipes, by_cat):
     print(f"[SYNC HOME] index.html atualizada (Total: {total_count} receitas | Boteco: {boteco_count})")
     return True
 
+def replace_grid_direct(html, new_cards_html):
+    """Substitui o conteúdo da primeira <div class="grid-..."> encontrada na página."""
+    grid_start = html.find('<div class="grid-')
+    if grid_start < 0:
+        grid_start = html.find("<div class='grid-")
+    if grid_start < 0:
+        return html
+    # Fim da tag de abertura (suporta atributos extras e quebras de linha)
+    open_end = html.find('>', grid_start) + 1
+    if open_end <= 0:
+        return html
+
+    # Encontra o </div> que fecha este grid contando profundidade de <div>
+    pos = open_end
+    depth = 1
+    while depth > 0 and pos < len(html):
+        next_open = html.find('<div', pos)
+        next_close = html.find('</div>', pos)
+        if next_close < 0:
+            break
+        if next_open != -1 and next_open < next_close:
+            depth += 1
+            pos = next_open + 4
+        else:
+            depth -= 1
+            if depth == 0:
+                return html[:open_end] + "\n" + new_cards_html + "\n    " + html[next_close:]
+            pos = next_close + 6
+    return html
+
+
 def sync_category_pages(by_cat):
     updated = 0
     for cat_slug, recipes in by_cat.items():
@@ -266,12 +307,7 @@ def sync_category_pages(by_cat):
 
         # Renderiza até 60 receitas mais recentes da categoria
         cards = "\n".join(render_standard_card(r) for r in recipes[:60])
-        new_html = replace_shelf_grid(html, '<div class="grid-3">', cards)
-        if new_html == html:
-            # Tentar encontrar <div class="grid- direto
-            idx = html.find('<div class="grid-')
-            if idx >= 0:
-                new_html = replace_shelf_grid(html, html[idx:idx+18], cards)
+        new_html = replace_grid_direct(html, cards)
 
         if new_html != html:
             with open(cat_index, "w", encoding="utf-8") as f:
@@ -316,7 +352,13 @@ def sync_search_page(all_recipes):
         f'Mostrando as {min(len(all_recipes), 800)} receitas mais recentes (total: {len(all_recipes)}):',
         html
     )
-    new_html = replace_shelf_grid(html, '<div class="grid-3" id="recipes-container">', "\n".join(items_html))
+    # Também corrigir variantes do texto
+    html = re.sub(
+        r'Mostrando as \d+ receitas mais recentes \(total: \d+\):',
+        f'Mostrando as {min(len(all_recipes), 800)} receitas mais recentes (total: {len(all_recipes)}):',
+        html
+    )
+    new_html = replace_grid_direct(html, "\n".join(items_html))
     if new_html != html:
         with open(busca_file, "w", encoding="utf-8") as f:
             f.write(new_html)
