@@ -455,10 +455,16 @@ def publish_batch():
         log.error("[ABORTADO] Nenhuma receita foi gerada.")
         return 0, 0, []
 
-    # 1. Atualizar Sitemap, RSS e Home (index.html)
+    # 1. Atualizar Sitemap, RSS, Home, Todas as Categorias e Busca
     update_sitemap(published_urls)
     update_rss()
-    update_home_latest_recipes(published_items)
+    try:
+        import site_sync
+        site_sync.sync_all()
+        log.info("[SITE SYNC] Home, 22 categorias e Busca sincronizadas com sucesso!")
+    except Exception as e:
+        log.error(f"[SITE SYNC ERRO] {e}")
+        update_home_latest_recipes(published_items)
 
     # 2. Deploy no Cloudflare Pages
     deploy_ok = deploy_to_cloudflare()

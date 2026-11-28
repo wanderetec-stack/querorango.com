@@ -29,7 +29,7 @@ def slugify(text):
 FAMILIAS = [
     # 1. CARNES BOVINAS & SUÍNAS (24 * 16 * 26 = 9.984 receitas)
     {
-        "cat_slug": "carne",
+        "cat_slug": "almoco",
         "prep_time": "15 min",
         "cook_time": "35 min",
         "image_url": "/assets/recipes/picanha.jpg",
@@ -99,7 +99,7 @@ FAMILIAS = [
 
     # 3. PEIXES & FRUTOS DO MAR (18 * 16 * 24 = 6.912 receitas)
     {
-        "cat_slug": "peixe-e-frutos-do-mar",
+        "cat_slug": "peixes",
         "prep_time": "15 min",
         "cook_time": "25 min",
         "image_url": "/assets/recipes/moqueca.jpg",
@@ -170,7 +170,7 @@ FAMILIAS = [
 
     # 5. MASSAS & RISOTOS (20 * 20 * 22 = 8.800 receitas)
     {
-        "cat_slug": "italiana",
+        "cat_slug": "massas",
         "prep_time": "15 min",
         "cook_time": "25 min",
         "image_url": "/assets/recipes/feijoada.jpg",
@@ -239,7 +239,7 @@ FAMILIAS = [
 
     # 7. DOCES, PUDINS & SOBREMESAS (20 * 22 * 18 = 7.920 receitas)
     {
-        "cat_slug": "doces",
+        "cat_slug": "sobremesas",
         "prep_time": "20 min",
         "cook_time": "25 min",
         "image_url": "/assets/recipes/bolo-cenoura.jpg",
@@ -304,7 +304,7 @@ FAMILIAS = [
 
     # 9. FIT, SALADAS & MARMITAS SAUDÁVEIS (22 * 22 * 18 = 8.712 receitas)
     {
-        "cat_slug": "fit",
+        "cat_slug": "saudavel",
         "prep_time": "10 min",
         "cook_time": "15 min",
         "image_url": "/assets/recipes/frango-assado.jpg",
@@ -338,9 +338,9 @@ FAMILIAS = [
         ]
     },
 
-    # 10. LANCHES, SALGADOS & PETISCOS (20 * 24 * 16 = 7.680 receitas)
+    # 10. LANCHES, SALGADOS & PETISCOS DE BOTECO (20 * 24 * 16 = 7.680 receitas)
     {
-        "cat_slug": "lanches",
+        "cat_slug": "boteco",
         "prep_time": "15 min",
         "cook_time": "20 min",
         "image_url": "/assets/recipes/feijoada.jpg",
@@ -374,7 +374,7 @@ FAMILIAS = [
 
     # 11. PÃES & PADARIA ARTESANAL (18 * 18 * 16 = 5.184 receitas)
     {
-        "cat_slug": "padaria",
+        "cat_slug": "paes",
         "prep_time": "25 min",
         "cook_time": "30 min",
         "image_url": "/assets/recipes/bolo-cenoura.jpg",
@@ -405,7 +405,7 @@ FAMILIAS = [
 
     # 12. CULINÁRIA BRASILEIRA, MINEIRA & NORDESTINA (18 * 18 * 18 = 5.832 receitas)
     {
-        "cat_slug": "nordestina",
+        "cat_slug": "regional",
         "prep_time": "20 min",
         "cook_time": "35 min",
         "image_url": "/assets/recipes/feijoada.jpg",
@@ -436,7 +436,7 @@ FAMILIAS = [
 
     # 13. VEGETARIANO & VEGANO (18 * 20 * 18 = 6.480 receitas)
     {
-        "cat_slug": "vegetariano",
+        "cat_slug": "vegetarianas",
         "prep_time": "15 min",
         "cook_time": "25 min",
         "image_url": "/assets/recipes/sopa.jpg",
@@ -468,7 +468,7 @@ FAMILIAS = [
 
     # 14. BEBIDAS, SUCOS, VITAMINAS & DRINKS (22 * 18 * 14 = 5.544 receitas)
     {
-        "cat_slug": "bebidas",
+        "cat_slug": "cafe-da-manha",
         "prep_time": "5 min",
         "cook_time": "5 min",
         "image_url": "/assets/recipes/bolo-cenoura.jpg",
