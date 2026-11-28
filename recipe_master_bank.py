@@ -6,6 +6,10 @@ Sem sufixos artificiais ("Versão Especial", "Toque do Chef", etc.).
 """
 import re
 import random
+try:
+    from image_matcher import match_recipe_image
+except Exception:
+    match_recipe_image = None
 
 def slugify(text):
     text = text.lower().strip()
@@ -509,6 +513,7 @@ def generate_recipe_at_index(fam, b_idx, p_idx, c_idx):
     comp = fam["complementos"][c_idx]
     title = f"{base} {prep} {comp}"
     slug = slugify(title)
+    img = match_recipe_image(title, fam["cat_slug"], base) if match_recipe_image else fam["image_url"]
     return {
         "category_slug": fam["cat_slug"],
         "title": title,
@@ -517,7 +522,7 @@ def generate_recipe_at_index(fam, b_idx, p_idx, c_idx):
         "secondary_ingredient": f"{prep.lower()} e {comp.lower()}",
         "cook_time": fam["cook_time"],
         "prep_time": fam["prep_time"],
-        "image_url": fam["image_url"]
+        "image_url": img
     }
 
 def get_deterministic_recipes(count, used_slugs, seed=2026):

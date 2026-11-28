@@ -21,6 +21,7 @@ except Exception:
 
 from build_catalog import build_article_text
 from generator import save_recipe
+from image_matcher import match_recipe_image
 
 QUEUE_FILE     = os.path.join(BASE_DIR, "recipe_queue.json")
 PROGRESS_FILE  = os.path.join(BASE_DIR, "schedule_progress.json")
@@ -316,7 +317,7 @@ def build_recipe_object(item):
     sec_ing   = item.get("secondary_ingredient", "temperos especiais")
     cook_t    = item.get("cook_time", "25 min")
     prep_t    = item.get("prep_time", "15 min")
-    image_url = item.get("image_url", "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80")
+    image_url = match_recipe_image(title, cat_slug, main_ing)
 
     try:
         cook_mins = int(re.search(r'\d+', cook_t).group())

@@ -7,7 +7,7 @@
     "secondary_ingredient": "ervas aromáticas e azeite de oliva",
     "cook_time": "10 min",
     "prep_time": "8 min",
-    "image_url": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80"
+    "image_url": "/assets/recipes/panqueca-americana.jpg"
   },
   {
     "category_slug": "vegetarianas",
@@ -17,7 +17,7 @@
     "secondary_ingredient": "molho de tomate caseiro e ricota",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/lasanha.jpg"
   },
   {
     "category_slug": "cafe-da-manha",
@@ -27,7 +27,7 @@
     "secondary_ingredient": "leite, ovos batidos e canela em pó",
     "cook_time": "10 min",
     "prep_time": "6 min",
-    "image_url": "/assets/recipes/avocado-toast.jpg"
+    "image_url": "/assets/recipes/croissant.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -37,7 +37,7 @@
     "secondary_ingredient": "canela e fio de mel",
     "cook_time": "10 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/coxinha.jpg"
+    "image_url": "/assets/recipes/bolo-banana.jpg"
   },
   {
     "category_slug": "almoco",
@@ -47,7 +47,7 @@
     "secondary_ingredient": "arroz, chouriço e vinho tinto",
     "cook_time": "60 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/lasanha.jpg"
+    "image_url": "/assets/recipes/arroz-carreteiro.jpg"
   },
   {
     "category_slug": "rapidas",
@@ -57,7 +57,7 @@
     "secondary_ingredient": "abacate fresco e molho shoyu",
     "cook_time": "10 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/cuscuz.jpg"
+    "image_url": "/assets/recipes/avocado-toast.jpg"
   },
   {
     "category_slug": "marmitas",
@@ -77,7 +77,7 @@
     "secondary_ingredient": "alho-poró e caldo aromático",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/chia-pudding.jpg"
+    "image_url": "/assets/recipes/sopa-legumes.jpg"
   },
   {
     "category_slug": "economicas",
@@ -87,7 +87,7 @@
     "secondary_ingredient": "farinha de milho amarela e alho",
     "cook_time": "8 min",
     "prep_time": "4 min",
-    "image_url": "/assets/recipes/empada.jpg"
+    "image_url": "/assets/recipes/avocado-toast.jpg"
   },
   {
     "category_slug": "bolos",
@@ -97,7 +97,7 @@
     "secondary_ingredient": "cobertura quente de brigadeiro",
     "cook_time": "40 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/bolo-limao.jpg"
+    "image_url": "/assets/recipes/bolo-cenoura.jpg"
   },
   {
     "category_slug": "sobremesas",
@@ -107,7 +107,7 @@
     "secondary_ingredient": "leite condensado e manteiga",
     "cook_time": "25 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/torta-holandesa.jpg"
+    "image_url": "/assets/recipes/doce-leite.jpg"
   },
   {
     "category_slug": "paes",
@@ -117,7 +117,7 @@
     "secondary_ingredient": "farinha de milho e sementes aromáticas",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?w=600&q=80"
+    "image_url": "/assets/recipes/pao-frances.jpg"
   },
   {
     "category_slug": "virais",
@@ -147,7 +147,7 @@
     "secondary_ingredient": "frango desfiado e catupiry farto",
     "cook_time": "45 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/mac-and-cheese.jpg"
+    "image_url": "/assets/recipes/lasanha.jpg"
   },
   {
     "category_slug": "carne-moida",
@@ -157,7 +157,7 @@
     "secondary_ingredient": "recheio de carne moída com queijo",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/hamburguer.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "pressao",
@@ -167,7 +167,7 @@
     "secondary_ingredient": "molho barbecue encorpado caseiro",
     "cook_time": "40 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/polenta.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "peixes",
@@ -177,7 +177,7 @@
     "secondary_ingredient": "requeijão, alho-poró e massa folhada",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=600&q=80"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "regional",
@@ -187,7 +187,7 @@
     "secondary_ingredient": "farinha de milho, couve fina e ovos",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/arroz-carreteiro.jpg"
+    "image_url": "/assets/recipes/feijao-tropeiro.jpg"
   },
   {
     "category_slug": "lanches",
@@ -197,7 +197,7 @@
     "secondary_ingredient": "pimentões coloridos e molho de tomate",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/empada.jpg"
+    "image_url": "/assets/recipes/misto-quente.jpg"
   },
   {
     "category_slug": "sopas",
@@ -217,7 +217,7 @@
     "secondary_ingredient": "açúcar mascavo e gotas 70% cacau",
     "cook_time": "15 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/empada.jpg"
+    "image_url": "/assets/recipes/cookie-ny.jpg"
   },
   {
     "category_slug": "vegetarianas",
@@ -227,7 +227,7 @@
     "secondary_ingredient": "farinha de rosca e ervas de provence",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/falafel.jpg"
+    "image_url": "/assets/recipes/almondegas.jpg"
   },
   {
     "category_slug": "cafe-da-manha",
@@ -237,7 +237,7 @@
     "secondary_ingredient": "abacate amassado com limão e azeite",
     "cook_time": "8 min",
     "prep_time": "6 min",
-    "image_url": "/assets/recipes/french-toast.jpg"
+    "image_url": "/assets/recipes/avocado-toast.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -247,7 +247,7 @@
     "secondary_ingredient": "rodelas de cebola",
     "cook_time": "22 min",
     "prep_time": "8 min",
-    "image_url": "/assets/recipes/pastel.jpg"
+    "image_url": "/assets/recipes/frango-passarinho.jpg"
   },
   {
     "category_slug": "almoco",
@@ -257,7 +257,7 @@
     "secondary_ingredient": "suco de laranja natural e mel",
     "cook_time": "50 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/arroz-carreteiro.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "rapidas",
@@ -267,7 +267,7 @@
     "secondary_ingredient": "ovo frito na manteiga",
     "cook_time": "8 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/panqueca-americana.jpg"
+    "image_url": "/assets/recipes/cuscuz.jpg"
   },
   {
     "category_slug": "marmitas",
@@ -277,7 +277,7 @@
     "secondary_ingredient": "cenoura, batata e caldo rústico",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "saudavel",
@@ -287,7 +287,7 @@
     "secondary_ingredient": "sementes de gergelim tostadas",
     "cook_time": "15 min",
     "prep_time": "8 min",
-    "image_url": "/assets/recipes/creme-abobora.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "economicas",
@@ -297,7 +297,7 @@
     "secondary_ingredient": "fatias de pão douradas no alho",
     "cook_time": "25 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/farofa.jpg"
+    "image_url": "/assets/recipes/sopa-legumes.jpg"
   },
   {
     "category_slug": "bolos",
@@ -307,7 +307,7 @@
     "secondary_ingredient": "calda brilhante com sementinhas",
     "cook_time": "40 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/bolo-banana.jpg"
+    "image_url": "/assets/recipes/bolo-cenoura.jpg"
   },
   {
     "category_slug": "sobremesas",
@@ -317,7 +317,7 @@
     "secondary_ingredient": "açúcar cristal, cravo e coco",
     "cook_time": "45 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/torta-limao.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "paes",
@@ -327,7 +327,7 @@
     "secondary_ingredient": "farinha e manteiga derretida",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=600&q=80"
+    "image_url": "/assets/recipes/pao-frances.jpg"
   },
   {
     "category_slug": "virais",
@@ -347,7 +347,7 @@
     "secondary_ingredient": "molho de tomate rústico e azeitonas",
     "cook_time": "40 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/arroz-carreteiro.jpg"
+    "image_url": "/assets/recipes/frango-passarinho.jpg"
   },
   {
     "category_slug": "massas",
@@ -357,7 +357,7 @@
     "secondary_ingredient": "molho de tomate caseiro e manjericão",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/canelone.jpg"
+    "image_url": "/assets/recipes/nhoque.jpg"
   },
   {
     "category_slug": "carne-moida",
@@ -367,7 +367,7 @@
     "secondary_ingredient": "carne moída refogada com cebola",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/pastel.jpg"
+    "image_url": "/assets/recipes/panqueca-americana.jpg"
   },
   {
     "category_slug": "pressao",
@@ -377,7 +377,7 @@
     "secondary_ingredient": "cubos de calabresa defumada e alho",
     "cook_time": "25 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/rocambole-carne.jpg"
+    "image_url": "/assets/recipes/sopa-legumes.jpg"
   },
   {
     "category_slug": "peixes",
@@ -397,7 +397,7 @@
     "secondary_ingredient": "arroz soltinho e bastante alho",
     "cook_time": "50 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/tacaca.jpg"
+    "image_url": "/assets/recipes/arroz-carreteiro.jpg"
   },
   {
     "category_slug": "lanches",
@@ -407,7 +407,7 @@
     "secondary_ingredient": "frango temperado com requeijão",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/enroladinho-salsicha.jpg"
+    "image_url": "/assets/recipes/esfiha.jpg"
   },
   {
     "category_slug": "sopas",
@@ -417,7 +417,7 @@
     "secondary_ingredient": "cubinhos de bacon dourados no topo",
     "cook_time": "25 min",
     "prep_time": "12 min",
-    "image_url": "/assets/recipes/creme-abobora.jpg"
+    "image_url": "/assets/recipes/sopa-legumes.jpg"
   },
   {
     "category_slug": "sem-gluten",
@@ -427,7 +427,7 @@
     "secondary_ingredient": "polvilho azedo e azeite extravirgem",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/cookie-ny.jpg"
+    "image_url": "/assets/recipes/pao-de-queijo.jpg"
   },
   {
     "category_slug": "vegetarianas",
@@ -437,7 +437,7 @@
     "secondary_ingredient": "trigo para quibe e nozes picadas",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/escondidinho.jpg"
+    "image_url": "/assets/recipes/quibe.jpg"
   },
   {
     "category_slug": "cafe-da-manha",
@@ -457,7 +457,7 @@
     "secondary_ingredient": "bacon e pimentão",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/legumes-assados.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "almoco",
@@ -467,7 +467,7 @@
     "secondary_ingredient": "gorgonzola, muçarela e parmesão",
     "cook_time": "45 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/costela.jpg"
+    "image_url": "/assets/recipes/lasanha.jpg"
   },
   {
     "category_slug": "rapidas",
@@ -477,7 +477,7 @@
     "secondary_ingredient": "iscas de frango grelhado e alface",
     "cook_time": "10 min",
     "prep_time": "5 min",
-    "image_url": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600&q=80"
+    "image_url": "/assets/recipes/wrap-atum.jpg"
   },
   {
     "category_slug": "marmitas",
@@ -487,7 +487,7 @@
     "secondary_ingredient": "folhas de louro e alho dourado",
     "cook_time": "40 min",
     "prep_time": "15 min",
-    "image_url": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80"
+    "image_url": "/assets/recipes/escondidinho.jpg"
   },
   {
     "category_slug": "saudavel",
@@ -497,7 +497,7 @@
     "secondary_ingredient": "tomates cereja e manjericão",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/peixe-grelhado.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "economicas",
@@ -507,7 +507,7 @@
     "secondary_ingredient": "seleta de legumes e orégano",
     "cook_time": "35 min",
     "prep_time": "12 min",
-    "image_url": "/assets/recipes/caldo-verde.jpg"
+    "image_url": "/assets/recipes/arroz-carreteiro.jpg"
   },
   {
     "category_slug": "bolos",
@@ -517,7 +517,7 @@
     "secondary_ingredient": "gotas de chocolate meio amargo",
     "cook_time": "45 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/bolo-maca.jpg"
+    "image_url": "/assets/recipes/bolo-cenoura.jpg"
   },
   {
     "category_slug": "sobremesas",
@@ -527,7 +527,7 @@
     "secondary_ingredient": "creme de leite fresco e nata",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/arroz-doce.jpg"
+    "image_url": "/assets/recipes/gelatina-mosaico.jpg"
   },
   {
     "category_slug": "paes",
@@ -537,7 +537,7 @@
     "secondary_ingredient": "tomatinhos doces e flor de sal",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80"
+    "image_url": "/assets/recipes/focaccia.jpg"
   },
   {
     "category_slug": "virais",
@@ -547,7 +547,7 @@
     "secondary_ingredient": "coração cremoso de pistache",
     "cook_time": "16 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/doce-leite.jpg"
+    "image_url": "/assets/recipes/brigadeiro.jpg"
   },
   {
     "category_slug": "frango",
@@ -557,7 +557,7 @@
     "secondary_ingredient": "farofa úmida de milho e miúdos",
     "cook_time": "75 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/frango-xadrez.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "massas",
@@ -577,7 +577,7 @@
     "secondary_ingredient": "carne moída sequinha com ovos cozidos",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/chili.jpg"
+    "image_url": "/assets/recipes/pastel.jpg"
   },
   {
     "category_slug": "pressao",
@@ -587,7 +587,7 @@
     "secondary_ingredient": "açafrão da terra, louro e cheiro-verde",
     "cook_time": "40 min",
     "prep_time": "15 min",
-    "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "peixes",
@@ -597,7 +597,7 @@
     "secondary_ingredient": "arroz parboilizado e caldo de peixe",
     "cook_time": "30 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/ceviche.jpg"
+    "image_url": "/assets/recipes/moqueca.jpg"
   },
   {
     "category_slug": "regional",
@@ -607,7 +607,7 @@
     "secondary_ingredient": "farinha de mandioca e banana prata",
     "cook_time": "90 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/pao-de-queijo.jpg"
+    "image_url": "/assets/recipes/baiao-de-dois.jpg"
   },
   {
     "category_slug": "lanches",
@@ -627,7 +627,7 @@
     "secondary_ingredient": "feijão branco e massa caracol",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa-cebola.jpg"
+    "image_url": "/assets/recipes/macarrao-alho-oleo.jpg"
   },
   {
     "category_slug": "sem-gluten",
@@ -637,7 +637,7 @@
     "secondary_ingredient": "ovos, espinafre fresco e queijo curado",
     "cook_time": "20 min",
     "prep_time": "12 min",
-    "image_url": "/assets/recipes/fettuccine-alfredo.jpg"
+    "image_url": "/assets/recipes/pao-de-queijo.jpg"
   },
   {
     "category_slug": "vegetarianas",
@@ -647,7 +647,7 @@
     "secondary_ingredient": "cogumelos shimeji frescos na manteiga",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/legumes-assados.jpg"
+    "image_url": "/assets/recipes/risoto.jpg"
   },
   {
     "category_slug": "cafe-da-manha",
@@ -657,7 +657,7 @@
     "secondary_ingredient": "ovos caipiras assados na forminha",
     "cook_time": "15 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/misto-quente.jpg"
+    "image_url": "/assets/recipes/panqueca-americana.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -667,7 +667,7 @@
     "secondary_ingredient": "orégano e melaço",
     "cook_time": "12 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/peixe-grelhado.jpg"
+    "image_url": "/assets/recipes/frango-passarinho.jpg"
   },
   {
     "category_slug": "almoco",
@@ -677,7 +677,7 @@
     "secondary_ingredient": "aipim macio e cheiro-verde",
     "cook_time": "60 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/almondegas.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "rapidas",
@@ -687,7 +687,7 @@
     "secondary_ingredient": "queijo minas meia cura na chapa",
     "cook_time": "7 min",
     "prep_time": "3 min",
-    "image_url": "/assets/recipes/wrap-atum.jpg"
+    "image_url": "/assets/recipes/pao-integral.jpg"
   },
   {
     "category_slug": "marmitas",
@@ -697,7 +697,7 @@
     "secondary_ingredient": "ervilhas frescas batidas",
     "cook_time": "20 min",
     "prep_time": "12 min",
-    "image_url": "/assets/recipes/strogonoff.jpg"
+    "image_url": "/assets/recipes/peixe-grelhado.jpg"
   },
   {
     "category_slug": "saudavel",
@@ -717,7 +717,7 @@
     "secondary_ingredient": "manteiga e sal refinado",
     "cook_time": "30 min",
     "prep_time": "8 min",
-    "image_url": "/assets/recipes/macarrao-alho-oleo.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "bolos",
@@ -737,7 +737,7 @@
     "secondary_ingredient": "pasta pura de pistache torrado",
     "cook_time": "15 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/doce-leite.jpg"
+    "image_url": "/assets/recipes/brigadeiro.jpg"
   },
   {
     "category_slug": "paes",
@@ -747,7 +747,7 @@
     "secondary_ingredient": "pincelada de gema e gergelim",
     "cook_time": "25 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/rosca-doce.jpg"
+    "image_url": "/assets/recipes/croissant.jpg"
   },
   {
     "category_slug": "virais",
@@ -757,7 +757,7 @@
     "secondary_ingredient": "açúcar cristal prensado na chapa",
     "cook_time": "8 min",
     "prep_time": "5 min",
-    "image_url": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=600&q=80"
+    "image_url": "/assets/recipes/croissant.jpg"
   },
   {
     "category_slug": "frango",
@@ -767,7 +767,7 @@
     "secondary_ingredient": "tiras de bacon crocante e muçarela",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=600&q=80"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "massas",
@@ -777,7 +777,7 @@
     "secondary_ingredient": "caldo claro reconfortante de legumes",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/berinjela-recheada.jpg"
+    "image_url": "/assets/recipes/sopa-capeletti.jpg"
   },
   {
     "category_slug": "carne-moida",
@@ -787,7 +787,7 @@
     "secondary_ingredient": "molho bechamel espesso para empanar",
     "cook_time": "20 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/berinjela-recheada.jpg"
+    "image_url": "/assets/recipes/croquete.jpg"
   },
   {
     "category_slug": "pressao",
@@ -797,7 +797,7 @@
     "secondary_ingredient": "folhas frescas de agrião no final",
     "cook_time": "55 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/risoto.jpg"
+    "image_url": "/assets/recipes/rabada.jpg"
   },
   {
     "category_slug": "peixes",
@@ -807,7 +807,7 @@
     "secondary_ingredient": "farinha temperada e limão siciliano",
     "cook_time": "12 min",
     "prep_time": "15 min",
-    "image_url": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80"
+    "image_url": "/assets/recipes/iscas-peixe.jpg"
   },
   {
     "category_slug": "regional",
@@ -817,7 +817,7 @@
     "secondary_ingredient": "caldo aveludado com alho e louro",
     "cook_time": "60 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/caldo-verde.jpg"
   },
   {
     "category_slug": "lanches",
@@ -827,7 +827,7 @@
     "secondary_ingredient": "palmito pupunha em cubos no bechamel",
     "cook_time": "40 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/sanduiche-pernil.jpg"
+    "image_url": "/assets/recipes/empada.jpg"
   },
   {
     "category_slug": "sopas",
@@ -837,7 +837,7 @@
     "secondary_ingredient": "caldo espesso com alho, louro e pimenta",
     "cook_time": "60 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/sopa-capeletti.jpg"
+    "image_url": "/assets/recipes/caldo-verde.jpg"
   },
   {
     "category_slug": "sem-gluten",
@@ -847,7 +847,7 @@
     "secondary_ingredient": "cacau puro 100% e nozes picadas",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80"
+    "image_url": "/assets/recipes/mousse-chocolate.jpg"
   },
   {
     "category_slug": "vegetarianas",
@@ -857,7 +857,7 @@
     "secondary_ingredient": "shimeji salteado no azeite e cheiro-verde",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/quibe.jpg"
+    "image_url": "/assets/recipes/escondidinho.jpg"
   },
   {
     "category_slug": "cafe-da-manha",
@@ -867,7 +867,7 @@
     "secondary_ingredient": "manga em cubinhos, banana e granola",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80"
+    "image_url": "/assets/recipes/granola.jpg"
   },
   {
     "category_slug": "fit",
@@ -877,7 +877,7 @@
     "secondary_ingredient": "com filé mignon suíno e e pepino japonês",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -887,7 +887,7 @@
     "secondary_ingredient": "de abóbora cabotiá e com pimentões coloridos",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/almondegas.jpg"
   },
   {
     "category_slug": "sopas",
@@ -897,7 +897,7 @@
     "secondary_ingredient": "com gengibre e cúrcuma e e chips de batata",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "frango",
@@ -907,7 +907,7 @@
     "secondary_ingredient": "grelhado na chapa e com creme de milho",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/creme-milho.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -917,7 +917,7 @@
     "secondary_ingredient": "na air fryer com alho e ervas e e farofa crocante",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/farofa.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -927,7 +927,7 @@
     "secondary_ingredient": "com charque e com azeite de dendê",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -937,7 +937,7 @@
     "secondary_ingredient": "de brócolis e com castanha-de-caju",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/lasanha.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -947,7 +947,7 @@
     "secondary_ingredient": "empanado no fubá e com salada tropical",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "carne",
@@ -957,7 +957,7 @@
     "secondary_ingredient": "na cerveja preta e com feijão tropeiro",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/feijao-tropeiro.jpg"
   },
   {
     "category_slug": "carne",
@@ -967,7 +967,7 @@
     "secondary_ingredient": "na cerveja preta e com feijão tropeiro",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/boteco/calabresa-acebolada.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -977,7 +977,7 @@
     "secondary_ingredient": "de manga e com leite de coco",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -987,7 +987,7 @@
     "secondary_ingredient": "ao limão e coentro e com legumes no vapor",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "doces",
@@ -997,7 +997,7 @@
     "secondary_ingredient": "de leite condensado e com mel silvestre",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/pave.jpg"
   },
   {
     "category_slug": "carne",
@@ -1007,7 +1007,7 @@
     "secondary_ingredient": "ao molho gorgonzola e com aspargos grelhados",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "carne",
@@ -1017,7 +1017,7 @@
     "secondary_ingredient": "na manteiga de ervas e com tomate confit",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -1027,7 +1027,7 @@
     "secondary_ingredient": "de abacaxi e com couve-manteiga",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "bolos",
@@ -1047,7 +1047,7 @@
     "secondary_ingredient": "ao molho quatro queijos e com ervilhas frescas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/sopa-capeletti.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -1057,7 +1057,7 @@
     "secondary_ingredient": "com costelinha suína e com pimenta-de-cheiro",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -1067,7 +1067,7 @@
     "secondary_ingredient": "na air fryer com alho e ervas e e molho barbecue",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/frango-passarinho.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1077,7 +1077,7 @@
     "secondary_ingredient": "no forno com azeite e com arroz de coco",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -1087,7 +1087,7 @@
     "secondary_ingredient": "na air fryer empanado na panko e e molho barbecue",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/frango-passarinho.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -1097,7 +1097,7 @@
     "secondary_ingredient": "com ovos caipiras e com cheiro-verde",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -1107,7 +1107,7 @@
     "secondary_ingredient": "de banana e com gengibre",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "sopas",
@@ -1117,7 +1117,7 @@
     "secondary_ingredient": "com frango desfiado e e chips de batata",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "frango",
@@ -1127,7 +1127,7 @@
     "secondary_ingredient": "ao molho de mostarda e mel e com tomate cereja confit",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "fit",
@@ -1137,7 +1137,7 @@
     "secondary_ingredient": "com tempeh grelhado e e hortelã picada",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/hasselback.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1147,7 +1147,7 @@
     "secondary_ingredient": "de batata-doce e com páprica defumada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/risoto.jpg"
   },
   {
     "category_slug": "fit",
@@ -1157,7 +1157,7 @@
     "secondary_ingredient": "com tofu grelhado e e gergelim preto",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/panqueca-americana.jpg"
   },
   {
     "category_slug": "bolos",
@@ -1167,7 +1167,7 @@
     "secondary_ingredient": "com recheio de ninho e e merengue suíço",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-banana.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1177,7 +1177,7 @@
     "secondary_ingredient": "de cogumelos paris e com sementes de girassol",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/risoto.jpg"
   },
   {
     "category_slug": "lanches",
@@ -1187,7 +1187,7 @@
     "secondary_ingredient": "de palmito cremoso e e molho de alho",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/pastel.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1197,7 +1197,7 @@
     "secondary_ingredient": "empanado na farinha panko e com mandioquinha cozida",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/peixe-grelhado.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1217,7 +1217,7 @@
     "secondary_ingredient": "com laranja e alecrim e com polenta mole",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "italiana",
@@ -1227,7 +1227,7 @@
     "secondary_ingredient": "ao molho puttanesca e com berinjela assada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/nhoque.jpg"
   },
   {
     "category_slug": "fit",
@@ -1237,7 +1237,7 @@
     "secondary_ingredient": "com cogumelos salteados e e gergelim preto",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/risoto.jpg"
   },
   {
     "category_slug": "frango",
@@ -1247,7 +1247,7 @@
     "secondary_ingredient": "gratinado com queijo e com purê de batata-doce",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1257,7 +1257,7 @@
     "secondary_ingredient": "de lentilha e com tahine e limão",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/chili.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -1267,7 +1267,7 @@
     "secondary_ingredient": "com peixe branco e com limão espremido",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "bolos",
@@ -1277,7 +1277,7 @@
     "secondary_ingredient": "com recheio de abacaxi e e calda de laranja",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-laranja.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1287,7 +1287,7 @@
     "secondary_ingredient": "de batata-doce e com molho de tomate caseiro",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/chili.jpg"
   },
   {
     "category_slug": "italiana",
@@ -1297,7 +1297,7 @@
     "secondary_ingredient": "ao molho rosé e com manjericão fresco",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/macarrao-alho-oleo.jpg"
   },
   {
     "category_slug": "doces",
@@ -1307,7 +1307,7 @@
     "secondary_ingredient": "de paçoca e com suspiros quebrados",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "bolos",
@@ -1317,7 +1317,7 @@
     "secondary_ingredient": "com recheio de frutas vermelhas e e coco ralado queimado",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-fuba.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1327,7 +1327,7 @@
     "secondary_ingredient": "empanado no fubá e com abobrinha em rodelas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "italiana",
@@ -1337,7 +1337,7 @@
     "secondary_ingredient": "ao molho bolonhesa e com berinjela assada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/conchiglione.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1347,7 +1347,7 @@
     "secondary_ingredient": "de cogumelos shitake e com sementes de girassol",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/feijoada.jpg"
   },
   {
     "category_slug": "italiana",
@@ -1357,7 +1357,7 @@
     "secondary_ingredient": "ao molho de parmesão e com nozes picadas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/mac-and-cheese.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1367,7 +1367,7 @@
     "secondary_ingredient": "de lentilha e com páprica defumada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/curry-grao-bico.jpg"
   },
   {
     "category_slug": "frango",
@@ -1377,7 +1377,7 @@
     "secondary_ingredient": "com ervas finas e com creme de milho",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/creme-milho.jpg"
   },
   {
     "category_slug": "italiana",
@@ -1387,7 +1387,7 @@
     "secondary_ingredient": "ao molho funghi e com tomate cereja",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/risoto.jpg"
   },
   {
     "category_slug": "fit",
@@ -1397,7 +1397,7 @@
     "secondary_ingredient": "com tofu grelhado e e manga em cubos",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1407,7 +1407,7 @@
     "secondary_ingredient": "de banana-da-terra e com cúrcuma e gengibre",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/feijoada.jpg"
   },
   {
     "category_slug": "lanches",
@@ -1417,7 +1417,7 @@
     "secondary_ingredient": "de linguiça com vinagrete e e cream cheese",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/quibe.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1427,7 +1427,7 @@
     "secondary_ingredient": "de couve-flor e com castanha-de-caju",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/feijoada.jpg"
   },
   {
     "category_slug": "doces",
@@ -1437,7 +1437,7 @@
     "secondary_ingredient": "de chocolate branco e com castanha-de-caju",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "fit",
@@ -1447,7 +1447,7 @@
     "secondary_ingredient": "com ovos cozidos e e brócolis no vapor",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "doces",
@@ -1457,7 +1457,7 @@
     "secondary_ingredient": "de chocolate amargo e com suspiros quebrados",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/arroz-doce.jpg"
   },
   {
     "category_slug": "sopas",
@@ -1467,7 +1467,7 @@
     "secondary_ingredient": "com carne moída refogada e e manjericão",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "frango",
@@ -1477,7 +1477,7 @@
     "secondary_ingredient": "com ervas finas e com cebola roxa assada",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "doces",
@@ -1487,7 +1487,7 @@
     "secondary_ingredient": "de limão siciliano e com calda de maracujá",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/banoffee.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1497,7 +1497,7 @@
     "secondary_ingredient": "de cogumelos shimeji e com pimentões coloridos",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/hamburguer.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1507,7 +1507,7 @@
     "secondary_ingredient": "ao molho de camarão e com banana-da-terra grelhada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/bobo-camarao.jpg"
   },
   {
     "category_slug": "doces",
@@ -1517,7 +1517,7 @@
     "secondary_ingredient": "de leite condensado e com calda de frutas vermelhas",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/pudim.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1527,7 +1527,7 @@
     "secondary_ingredient": "empanado no fubá e com aspargos frescos",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/wrap-atum.jpg"
   },
   {
     "category_slug": "fit",
@@ -1537,7 +1537,7 @@
     "secondary_ingredient": "com carne desfiada magra e e tomate cereja",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "padaria",
@@ -1547,7 +1547,7 @@
     "secondary_ingredient": "com queijo minas e com miolo macio",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/rosca-doce.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -1557,7 +1557,7 @@
     "secondary_ingredient": "de caju e com sementes de chia",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/chia-pudding.jpg"
   },
   {
     "category_slug": "padaria",
@@ -1567,7 +1567,7 @@
     "secondary_ingredient": "com aveia e mel e com patê de ricota",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "padaria",
@@ -1577,7 +1577,7 @@
     "secondary_ingredient": "com queijo parmesão e sem sova",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -1587,7 +1587,7 @@
     "secondary_ingredient": "de frutas vermelhas e com gengibre",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "fit",
@@ -1597,7 +1597,7 @@
     "secondary_ingredient": "com tofu grelhado e e espinafre fresco",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "sopas",
@@ -1607,7 +1607,7 @@
     "secondary_ingredient": "com bacalhau em lascas e e tomilho fresco",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "sopas",
@@ -1617,7 +1617,7 @@
     "secondary_ingredient": "com queijo gorgonzola e e couve fatiada fina",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/caldo-verde.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1637,7 +1637,7 @@
     "secondary_ingredient": "com filé mignon suíno e e cenoura ralada",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "lanches",
@@ -1647,7 +1647,7 @@
     "secondary_ingredient": "de camarão cremoso e e geleia de pimenta",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/bobo-camarao.jpg"
   },
   {
     "category_slug": "frango",
@@ -1657,7 +1657,7 @@
     "secondary_ingredient": "ao molho de mostarda e mel e com alho assado",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "sopas",
@@ -1667,7 +1667,7 @@
     "secondary_ingredient": "com gengibre e cúrcuma e e pimenta-do-reino",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/caldo-verde.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1677,7 +1677,7 @@
     "secondary_ingredient": "ao limão e coentro e com farofa de dendê",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/peixe-grelhado.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1687,7 +1687,7 @@
     "secondary_ingredient": "assado em papillote e com feijão-fradinho",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "doces",
@@ -1697,7 +1697,7 @@
     "secondary_ingredient": "de iogurte grego e com hortelã fresca",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/pudim.jpg"
   },
   {
     "category_slug": "carne",
@@ -1707,7 +1707,7 @@
     "secondary_ingredient": "ensopada lentamente e com arroz de brócolis",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "lanches",
@@ -1717,7 +1717,7 @@
     "secondary_ingredient": "de queijo coalho e e molho barbecue",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/pastel.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -1737,7 +1737,7 @@
     "secondary_ingredient": "com salmão grelhado e e sementes de chia",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/chia-pudding.jpg"
   },
   {
     "category_slug": "lanches",
@@ -1747,7 +1747,7 @@
     "secondary_ingredient": "de atum com milho e e cream cheese",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/panqueca-americana.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -1757,7 +1757,7 @@
     "secondary_ingredient": "de abacate e com capim-limão",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/avocado-toast.jpg"
   },
   {
     "category_slug": "italiana",
@@ -1767,7 +1767,7 @@
     "secondary_ingredient": "ao molho puttanesca e com tomate cereja",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/canelone.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -1777,7 +1777,7 @@
     "secondary_ingredient": "na air fryer com orégano e azeite e e molho rosé",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/frango-passarinho.jpg"
   },
   {
     "category_slug": "padaria",
@@ -1787,7 +1787,7 @@
     "secondary_ingredient": "com cebola caramelizada e de frigideira",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "bolos",
@@ -1807,7 +1807,7 @@
     "secondary_ingredient": "na air fryer com mel e mostarda e e farofa crocante",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peixe-grelhado.jpg"
   },
   {
     "category_slug": "lanches",
@@ -1817,7 +1817,7 @@
     "secondary_ingredient": "de frango com milho e e molho rosé",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/bolinho-arroz.jpg"
   },
   {
     "category_slug": "padaria",
@@ -1827,7 +1827,7 @@
     "secondary_ingredient": "com goiabada e de casca crocante",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/focaccia.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -1837,7 +1837,7 @@
     "secondary_ingredient": "de banana e com mel de abelha",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/chia-pudding.jpg"
   },
   {
     "category_slug": "padaria",
@@ -1847,7 +1847,7 @@
     "secondary_ingredient": "com aveia e mel e para o café da manhã",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/rosca-doce.jpg"
   },
   {
     "category_slug": "sopas",
@@ -1857,7 +1857,7 @@
     "secondary_ingredient": "com frango desfiado e e gergelim tostado",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "bolos",
@@ -1877,7 +1877,7 @@
     "secondary_ingredient": "com tilápia assada e e linhaça dourada",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peixe-grelhado.jpg"
   },
   {
     "category_slug": "fit",
@@ -1887,7 +1887,7 @@
     "secondary_ingredient": "com salmão grelhado e e gergelim preto",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/wrap-atum.jpg"
   },
   {
     "category_slug": "fit",
@@ -1897,7 +1897,7 @@
     "secondary_ingredient": "com ricota temperada e e molho tahine",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/panqueca-americana.jpg"
   },
   {
     "category_slug": "bolos",
@@ -1927,7 +1927,7 @@
     "secondary_ingredient": "selada na manteiga e com purê de batata",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/hasselback.jpg"
   },
   {
     "category_slug": "italiana",
@@ -1937,7 +1937,7 @@
     "secondary_ingredient": "ao molho branco béchamel e com nozes picadas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/lasanha.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -1947,7 +1947,7 @@
     "secondary_ingredient": "de maracujá e com cúrcuma",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -1957,7 +1957,7 @@
     "secondary_ingredient": "de proteína de soja e com ervas provençais",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/escondidinho.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -1967,7 +1967,7 @@
     "secondary_ingredient": "de caju e com manjericão",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "fit",
@@ -1977,7 +1977,7 @@
     "secondary_ingredient": "com camarão grelhado e e molho de iogurte",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/granola.jpg"
   },
   {
     "category_slug": "bolos",
@@ -1997,7 +1997,7 @@
     "secondary_ingredient": "na air fryer com curry e cúrcuma e e cream cheese temperado",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2007,7 +2007,7 @@
     "secondary_ingredient": "com recheio de limão e e cobertura de ganache",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-limao.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2017,7 +2017,7 @@
     "secondary_ingredient": "com recheio de prestígio e e cobertura de brigadeiro branco",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/brigadeiro.jpg"
   },
   {
     "category_slug": "frango",
@@ -2027,7 +2027,7 @@
     "secondary_ingredient": "empanado crocante e com cebola roxa assada",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2037,7 +2037,7 @@
     "secondary_ingredient": "ao molho gorgonzola e com ervilhas frescas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/conchiglione.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2057,7 +2057,7 @@
     "secondary_ingredient": "com queijo parmesão e e pimenta-do-reino",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/sopa-cebola.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -2067,7 +2067,7 @@
     "secondary_ingredient": "de maçã verde e com manjericão",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "sopas",
@@ -2077,7 +2077,7 @@
     "secondary_ingredient": "com tofu defumado e e pimenta-do-reino",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "fit",
@@ -2087,7 +2087,7 @@
     "secondary_ingredient": "com peito de peru e e cenoura ralada",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/quibe.jpg"
   },
   {
     "category_slug": "fit",
@@ -2097,7 +2097,7 @@
     "secondary_ingredient": "com tempeh grelhado e e pepino japonês",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "lanches",
@@ -2107,7 +2107,7 @@
     "secondary_ingredient": "de atum com milho e e geleia de pimenta",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/wrap-atum.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2117,7 +2117,7 @@
     "secondary_ingredient": "ao molho rosé e com ervilhas frescas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/mac-and-cheese.jpg"
   },
   {
     "category_slug": "frango",
@@ -2127,7 +2127,7 @@
     "secondary_ingredient": "assado no forno e com pimentão assado",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -2137,7 +2137,7 @@
     "secondary_ingredient": "na air fryer empanado na panko e e molho mostarda e mel",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/hamburguer.jpg"
   },
   {
     "category_slug": "doces",
@@ -2147,7 +2147,7 @@
     "secondary_ingredient": "de abacaxi e com hortelã fresca",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/brigadeiro.jpg"
   },
   {
     "category_slug": "frango",
@@ -2157,7 +2157,7 @@
     "secondary_ingredient": "ao curry cremoso e com brócolis ao alho",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "frango",
@@ -2167,7 +2167,7 @@
     "secondary_ingredient": "ao leite de coco e com cebola roxa assada",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "doces",
@@ -2177,7 +2177,7 @@
     "secondary_ingredient": "de frutas vermelhas e com calda de caramelo",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/pave.jpg"
   },
   {
     "category_slug": "sopas",
@@ -2187,7 +2187,7 @@
     "secondary_ingredient": "com leite de coco e e croutons de alho",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2197,7 +2197,7 @@
     "secondary_ingredient": "ao molho de tomate seco e com camarão salteado",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/bobo-camarao.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2207,7 +2207,7 @@
     "secondary_ingredient": "ao molho de maracujá e com feijão-fradinho",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/bobo-camarao.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2217,7 +2217,7 @@
     "secondary_ingredient": "ao molho de abóbora assada e com aspargos verdes",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/carbonara.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -2227,7 +2227,7 @@
     "secondary_ingredient": "com torresmo crocante e com ovo frito",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/boteco/torresmo-rolo.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2237,7 +2237,7 @@
     "secondary_ingredient": "ao alho e óleo e com pirão de peixe",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "frango",
@@ -2247,7 +2247,7 @@
     "secondary_ingredient": "ao molho teriyaki e com batatas douradas",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/hasselback.jpg"
   },
   {
     "category_slug": "fit",
@@ -2257,7 +2257,7 @@
     "secondary_ingredient": "com ovos cozidos e e abacate em cubos",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/avocado-toast.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -2267,7 +2267,7 @@
     "secondary_ingredient": "de manga e com baunilha",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "fit",
@@ -2277,7 +2277,7 @@
     "secondary_ingredient": "com ricota temperada e e brócolis no vapor",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2287,7 +2287,7 @@
     "secondary_ingredient": "assado em papillote e com espinafre ao alho",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2297,7 +2297,7 @@
     "secondary_ingredient": "ao molho pesto de manjericão e com calabresa fatiada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/fettuccine-alfredo.jpg"
   },
   {
     "category_slug": "doces",
@@ -2307,7 +2307,7 @@
     "secondary_ingredient": "de baunilha e com chantilly batido",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "lanches",
@@ -2317,7 +2317,7 @@
     "secondary_ingredient": "de tomate seco com rúcula e e molho tártaro",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/pastel.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -2327,7 +2327,7 @@
     "secondary_ingredient": "com camarão seco e com farinha de mandioca",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/bobo-camarao.jpg"
   },
   {
     "category_slug": "doces",
@@ -2337,7 +2337,7 @@
     "secondary_ingredient": "de limão siciliano e com morangos frescos",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/arroz-doce.jpg"
   },
   {
     "category_slug": "frango",
@@ -2347,7 +2347,7 @@
     "secondary_ingredient": "com laranja e alecrim e com mandioca frita",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/boteco/mandioca-frita.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2357,7 +2357,7 @@
     "secondary_ingredient": "ao molho branco béchamel e com mussarela de búfala",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "carne",
@@ -2367,7 +2367,7 @@
     "secondary_ingredient": "ao molho gorgonzola e com polenta cremosa",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "sopas",
@@ -2377,7 +2377,7 @@
     "secondary_ingredient": "com carne moída refogada e e manjericão",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/canja.jpg"
   },
   {
     "category_slug": "frango",
@@ -2387,7 +2387,7 @@
     "secondary_ingredient": "grelhado na chapa e com mandioca frita",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/boteco/mandioca-frita.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2397,7 +2397,7 @@
     "secondary_ingredient": "ao molho rosé e com camarão salteado",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/bobo-camarao.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -2407,7 +2407,7 @@
     "secondary_ingredient": "de limão siciliano e com manjericão",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -2417,7 +2417,7 @@
     "secondary_ingredient": "na air fryer com mel e mostarda e e geleia de pimenta",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/pastel.jpg"
   },
   {
     "category_slug": "padaria",
@@ -2427,7 +2427,7 @@
     "secondary_ingredient": "com queijo parmesão e estilo padaria",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "frango",
@@ -2437,7 +2437,7 @@
     "secondary_ingredient": "ao molho teriyaki e com farofa de banana",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "padaria",
@@ -2447,7 +2447,7 @@
     "secondary_ingredient": "com alho assado e para sanduíches",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/misto-quente.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2457,7 +2457,7 @@
     "secondary_ingredient": "ao molho branco béchamel e com azeitonas pretas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/canelone.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -2467,7 +2467,7 @@
     "secondary_ingredient": "com ovos caipiras e com pimentão verde",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/baiao-de-dois.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2477,7 +2477,7 @@
     "secondary_ingredient": "ao molho de maracujá e com batata-doce assada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/hasselback.jpg"
   },
   {
     "category_slug": "lanches",
@@ -2487,7 +2487,7 @@
     "secondary_ingredient": "de presunto e muçarela e e molho de alho",
     "cook_time": "20 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/misto-quente.jpg"
   },
   {
     "category_slug": "fit",
@@ -2497,7 +2497,7 @@
     "secondary_ingredient": "com peito de peru e e manga em cubos",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/salpicao.jpg"
   },
   {
     "category_slug": "carne",
@@ -2507,7 +2507,7 @@
     "secondary_ingredient": "assada no forno e com tomate confit",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "padaria",
@@ -2517,7 +2517,7 @@
     "secondary_ingredient": "com azeitonas pretas e de casca crocante",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2527,7 +2527,7 @@
     "secondary_ingredient": "ao molho de maracujá e com pirão de peixe",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/wrap-atum.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2537,7 +2537,7 @@
     "secondary_ingredient": "assado em papillote e com cebola roxa e coentro",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2547,7 +2547,7 @@
     "secondary_ingredient": "ao molho de maracujá e com mandioquinha cozida",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "carne",
@@ -2557,7 +2557,7 @@
     "secondary_ingredient": "na panela de ferro e com farofa de ovos",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/farofa.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2567,7 +2567,7 @@
     "secondary_ingredient": "empanado no fubá e com ervilhas frescas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/iscas-peixe.jpg"
   },
   {
     "category_slug": "carne",
@@ -2577,7 +2577,7 @@
     "secondary_ingredient": "na manteiga de ervas e com arroz de alho",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/arroz-carreteiro.jpg"
   },
   {
     "category_slug": "doces",
@@ -2587,7 +2587,7 @@
     "secondary_ingredient": "de baunilha e com geleia de damasco",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/pave.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -2597,7 +2597,7 @@
     "secondary_ingredient": "de limão siciliano e com cúrcuma",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2617,7 +2617,7 @@
     "secondary_ingredient": "com paio defumado e e pão italiano tostado",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "padaria",
@@ -2627,7 +2627,7 @@
     "secondary_ingredient": "com coco ralado e com cobertura dourada",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/pao-de-queijo.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -2637,7 +2637,7 @@
     "secondary_ingredient": "de jaca verde desfiada e com creme de castanha",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/lasanha.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2647,7 +2647,7 @@
     "secondary_ingredient": "com recheio de nutella caseira e e amêndoas laminadas",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-fuba.jpg"
   },
   {
     "category_slug": "padaria",
@@ -2657,7 +2657,7 @@
     "secondary_ingredient": "com bacon em cubos e com azeite aromatizado",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2667,7 +2667,7 @@
     "secondary_ingredient": "na manteiga de limão e com feijão-fradinho",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "sopas",
@@ -2677,7 +2677,7 @@
     "secondary_ingredient": "com carne seca desfiada e e gergelim tostado",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "carne",
@@ -2687,7 +2687,7 @@
     "secondary_ingredient": "marinada na laranja e com purê de mandioquinha",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "doces",
@@ -2697,7 +2697,7 @@
     "secondary_ingredient": "de café expresso e com geleia de damasco",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/pave.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2707,7 +2707,7 @@
     "secondary_ingredient": "com recheio de brigadeiro e e glacê de limão",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-limao.jpg"
   },
   {
     "category_slug": "fit",
@@ -2717,7 +2717,7 @@
     "secondary_ingredient": "com camarão grelhado e e castanha-do-pará",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/bobo-camarao.jpg"
   },
   {
     "category_slug": "doces",
@@ -2727,7 +2727,7 @@
     "secondary_ingredient": "de limão siciliano e com farofa de biscoito",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/brigadeiro.jpg"
   },
   {
     "category_slug": "vegetariano",
@@ -2737,7 +2737,7 @@
     "secondary_ingredient": "de batata-doce e com coentro e cominho",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/escondidinho.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2747,7 +2747,7 @@
     "secondary_ingredient": "grelhado no azeite e com ervilhas frescas",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "sopas",
@@ -2757,7 +2757,7 @@
     "secondary_ingredient": "com paio defumado e e pão italiano tostado",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -2767,7 +2767,7 @@
     "secondary_ingredient": "com costelinha suína e com farinha de mandioca",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/feijao-tropeiro.jpg"
   },
   {
     "category_slug": "carne",
@@ -2777,7 +2777,7 @@
     "secondary_ingredient": "ao vinho tinto e com pimentões coloridos",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2787,7 +2787,7 @@
     "secondary_ingredient": "com recheio de beijinho e e raspas de chocolate",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-laranja.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2797,7 +2797,7 @@
     "secondary_ingredient": "ao molho branco béchamel e com abobrinha grelhada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/legumes-assados.jpg"
   },
   {
     "category_slug": "carne",
@@ -2807,7 +2807,7 @@
     "secondary_ingredient": "ao vinho tinto e com couve refogada",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "padaria",
@@ -2817,7 +2817,7 @@
     "secondary_ingredient": "com chocolate meio amargo e para o café da manhã",
     "cook_time": "30 min",
     "prep_time": "25 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2827,7 +2827,7 @@
     "secondary_ingredient": "ao molho sugo caseiro e com aspargos verdes",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/canelone.jpg"
   },
   {
     "category_slug": "doces",
@@ -2837,7 +2837,7 @@
     "secondary_ingredient": "de goiaba e com calda de chocolate",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "fit",
@@ -2847,7 +2847,7 @@
     "secondary_ingredient": "com sobrecoxa sem pele e e gergelim preto",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/hasselback.jpg"
   },
   {
     "category_slug": "sopas",
@@ -2857,7 +2857,7 @@
     "secondary_ingredient": "com queijo gorgonzola e e gergelim tostado",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/peixe-assado.jpg"
   },
   {
     "category_slug": "carne",
@@ -2867,7 +2867,7 @@
     "secondary_ingredient": "na manteiga de ervas e com tomate confit",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/picanha.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "frango",
@@ -2877,7 +2877,7 @@
     "secondary_ingredient": "assado no forno e com polenta mole",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/peito-recheado.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -2887,7 +2887,7 @@
     "secondary_ingredient": "de frutas vermelhas e com iogurte natural",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/granola.jpg"
   },
   {
     "category_slug": "peixe-e-frutos-do-mar",
@@ -2897,7 +2897,7 @@
     "secondary_ingredient": "ao limão e coentro e com milho assado",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/moqueca.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2907,7 +2907,7 @@
     "secondary_ingredient": "com recheio de morango e e farofa doce crocante",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-maca.jpg"
   },
   {
     "category_slug": "frango",
@@ -2917,7 +2917,7 @@
     "secondary_ingredient": "na cerveja clara e com polenta mole",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/polenta.jpg"
   },
   {
     "category_slug": "nordestina",
@@ -2927,7 +2927,7 @@
     "secondary_ingredient": "com queijo coalho e com vinagrete",
     "cook_time": "35 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/ceviche.jpg"
   },
   {
     "category_slug": "doces",
@@ -2937,7 +2937,7 @@
     "secondary_ingredient": "de chocolate amargo e com hortelã fresca",
     "cook_time": "25 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/mousse-chocolate.jpg"
   },
   {
     "category_slug": "bebidas",
@@ -2947,7 +2947,7 @@
     "secondary_ingredient": "de frutas vermelhas e com leite de aveia",
     "cook_time": "5 min",
     "prep_time": "5 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/chia-pudding.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2967,7 +2967,7 @@
     "secondary_ingredient": "com linguiça calabresa e e tomilho fresco",
     "cook_time": "30 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/sopa.jpg"
+    "image_url": "/assets/recipes/creme-abobora.jpg"
   },
   {
     "category_slug": "italiana",
@@ -2977,7 +2977,7 @@
     "secondary_ingredient": "ao molho de azeite e sálvia e com berinjela assada",
     "cook_time": "25 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/feijoada.jpg"
+    "image_url": "/assets/recipes/berinjela-recheada.jpg"
   },
   {
     "category_slug": "air-fryer",
@@ -2987,7 +2987,7 @@
     "secondary_ingredient": "na air fryer com manteiga de alho e e cream cheese temperado",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-assado.jpg"
+    "image_url": "/assets/recipes/frango-passarinho.jpg"
   },
   {
     "category_slug": "bolos",
@@ -2997,6 +2997,6 @@
     "secondary_ingredient": "com recheio de goiabada e e calda de laranja",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-laranja.jpg"
   }
 ]
