@@ -83,7 +83,7 @@ def build_all_recipes_page():
       border-color: var(--primary);
     }}
   </style>
-</head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5575925223608867" crossorigin="anonymous"></script>\n</head>
 <body>
   <header class="site-header">
     <div class="scroll-progress"></div>

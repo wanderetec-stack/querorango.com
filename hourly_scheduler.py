@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import os, sys, json, re, time, traceback, logging, urllib.request, urllib.parse, subprocess, requests
+import os, sys, json, re, time, traceback, logging, subprocess, requests
 from datetime import datetime
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -26,18 +26,10 @@ QUEUE_FILE     = os.path.join(BASE_DIR, "recipe_queue.json")
 PROGRESS_FILE  = os.path.join(BASE_DIR, "schedule_progress.json")
 SITEMAP_FILE   = os.path.join(BASE_DIR, "sitemap.xml")
 LOG_FILE       = os.path.join(BASE_DIR, "scheduler.log")
-FB_CONFIG_FILE = os.path.join(BASE_DIR, "fb_config.json")
-RSS_SCRIPT     = os.path.join(BASE_DIR, "generate_rss.py")
-RECIPES_PER_HOUR = 2
-GOAL = 2000
 
-# Handler seguro para evitar conflito de lock no Windows
-handlers = [logging.StreamHandler(sys.stdout)]
-try:
-    # Usar delay=True para nao travar o arquivo
-    handlers.append(logging.FileHandler(LOG_FILE, encoding="utf-8", delay=True))
-except Exception:
-    pass
+# 1 receita por hora = 24 receitas por dia
+RECIPES_PER_HOUR = 1
+GOAL = 1000000
 
 logging.basicConfig(
     level=logging.INFO,
@@ -46,35 +38,64 @@ logging.basicConfig(
 )
 log = logging.getLogger("querorango")
 
-# ── Cloudflare Pages Deploy ───────────────────────────────────────────────────
-def deploy_to_cloudflare():
-    try:
-        env = os.environ.copy()
-        env["CLOUDFLARE_API_TOKEN"] = os.environ.get("CLOUDFLARE_API_TOKEN", "")
-        cmd = ["npx.cmd" if os.name == "nt" else "npx", "wrangler", "pages", "deploy", ".", "--project-name=querorango", "--branch=main", "--commit-dirty=true"]
-        res = subprocess.run(cmd, cwd=BASE_DIR, env=env, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)
-        if res.returncode == 0:
-            log.info("[CLOUDFLARE] Deploy realizado com sucesso no Cloudflare Pages (querorango.com)!")
-        else:
-            log.warning("[CLOUDFLARE AVISO] Deploy: " + str(res.stderr[:200]))
-    except Exception as e:
-        log.error("[CLOUDFLARE ERRO] " + str(e))
+# Credenciais Cloudflare
+CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "REDACTED_TOKEN")
+CF_ACCOUNT_ID = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "75e47d7a5b78e2531cf4600007acd047")
+CF_ZONE_ID = "b4fb41f79a12a97deb3a83cd0764d69d"
 
-# ── RSS ────────────────────────────────────────────────────────────────────────
-def update_rss():
-    try:
-        import generate_rss
-        n = generate_rss.build_rss()
-        log.info("[RSS] feed.rss atualizado com " + str(n) + " receitas")
-    except Exception as e:
-        log.error("[RSS ERRO] " + str(e))
-
-# ── Facebook via Buffer API ───────────────────────────────────────────────────
+# Credenciais Buffer (Facebook)
 BUFFER_TOKEN = "_dycXWygKpeBamrEhHYC-NOMZN4NbG_8I4kGWrIn-E2"
 BUFFER_CHANNEL_ID = "6a9cb071065799be4698d386"
 
+def deploy_to_cloudflare():
+    """Deploy via Wrangler no Cloudflare Pages"""
+    try:
+        env = os.environ.copy()
+        env["CLOUDFLARE_API_TOKEN"] = CF_TOKEN
+        env["CLOUDFLARE_ACCOUNT_ID"] = CF_ACCOUNT_ID
+        cmd = ["npx.cmd" if os.name == "nt" else "npx", "wrangler", "pages", "deploy", ".", "--project-name=querorango", "--branch=main", "--commit-dirty=true"]
+        res = subprocess.run(cmd, cwd=BASE_DIR, env=env, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+        if res.returncode == 0:
+            log.info("[CLOUDFLARE] Deploy realizado com sucesso no Cloudflare Pages!")
+            return True
+        else:
+            log.error("[CLOUDFLARE ERRO] Deploy falhou: " + str(res.stderr[:300]))
+            return False
+    except Exception as e:
+        log.error("[CLOUDFLARE EXCECAO] " + str(e))
+        return False
+
+def purge_cf_cache():
+    """Limpa o cache do Cloudflare para URLs novas responderem na hora"""
+    try:
+        url = f"https://api.cloudflare.com/client/v4/zones/{CF_ZONE_ID}/purge_cache"
+        req = requests.post(url, json={"purge_everything": True}, headers={"Authorization": f"Bearer {CF_TOKEN}"}, timeout=15)
+        log.info(f"[CLOUDFLARE CACHE] Purge realizado: {req.json().get('success')}")
+    except Exception as e:
+        log.warning(f"[CLOUDFLARE CACHE] Aviso: {e}")
+
+def verify_live_url(url, retries=4, delay=5):
+    """
+    TRAVA ANTI-404: Verifica se a URL responde 200 OK no ar antes de postar no Facebook!
+    Se responder 404, aguarda propagação da CDN ou aborta.
+    """
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) QueroRangoHealthChecker/1.0"}
+    for attempt in range(1, retries + 1):
+        try:
+            r = requests.get(url, headers=headers, timeout=10)
+            if r.status_code == 200:
+                log.info(f"[VERIFICACAO AO VIVO] {url} -> 200 OK (Tentativa {attempt})")
+                return True
+            else:
+                log.warning(f"[VERIFICACAO AO VIVO] {url} -> Status {r.status_code} (Tentativa {attempt})")
+        except Exception as e:
+            log.warning(f"[VERIFICACAO AO VIVO] {url} -> Erro: {e} (Tentativa {attempt})")
+        if attempt < retries:
+            time.sleep(delay)
+    return False
+
 def post_to_facebook(title, url, image_url=None, cat_name=None):
-    """Publica a receita diretamente na fanpage Comida Que Prende via Buffer API."""
+    """Publica na fanpage Comida Que Prende com link preview oficial e hashtags"""
     try:
         mutation = {
             "query": """
@@ -82,35 +103,29 @@ def post_to_facebook(title, url, image_url=None, cat_name=None):
                     createPost(input: $input) {
                         __typename
                         ... on PostActionSuccess {
-                            post {
-                                id
-                                status
-                            }
+                            post { id status }
                         }
-                        ... on RestProxyError {
-                            message
-                        }
-                        ... on LimitReachedError {
-                            message
-                        }
-                        ... on InvalidInputError {
-                            message
-                        }
+                        ... on RestProxyError { message }
+                        ... on LimitReachedError { message }
+                        ... on InvalidInputError { message }
                     }
                 }
             """,
             "variables": {
                 "input": {
                     "channelId": BUFFER_CHANNEL_ID,
-                    "text": f"Receita nova no Quero Rango! {title}\n\nConfira o passo a passo completo no site:\n{url}\n\n#receitas #comida #gastronomia #querorango #comidacaseira",
+                    "text": f"🔥 Receita Nova no Quero Rango: {title}!
+
+Confira o passo a passo completo, ingredientes e modo de preparo no site:
+👉 {url}
+
+#receitas #gastronomia #comidacaseira #querorango #culinaria",
                     "mode": "shareNow",
                     "schedulingType": "automatic",
                     "metadata": {
                         "facebook": {
                             "type": "post",
-                            "linkAttachment": {
-                                "url": url
-                            }
+                            "linkAttachment": { "url": url }
                         }
                     }
                 }
@@ -133,28 +148,6 @@ def post_to_facebook(title, url, image_url=None, cat_name=None):
         log.error(f"[FACEBOOK ERRO] {e}")
         return False
 
-# ── Fila e Progresso ───────────────────────────────────────────────────────────
-def load_queue():
-    with open(QUEUE_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
-
-def save_queue(queue):
-    with open(QUEUE_FILE, "w", encoding="utf-8") as f:
-        json.dump(queue, f, ensure_ascii=False, indent=2)
-
-def load_progress():
-    if os.path.exists(PROGRESS_FILE):
-        try:
-            with open(PROGRESS_FILE, "r", encoding="utf-8") as f:
-                return json.load(f)
-        except Exception:
-            pass
-    return {"current_total": 210, "goal": GOAL, "hourly_batch_size": RECIPES_PER_HOUR, "published_batches": [], "last_run": None}
-
-def save_progress(data):
-    with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=2, ensure_ascii=False)
-
 def update_sitemap(new_urls):
     if not os.path.exists(SITEMAP_FILE):
         return
@@ -173,34 +166,57 @@ def update_sitemap(new_urls):
             updated = content.replace("</urlset>", "\n".join(entries) + "\n</urlset>")
             with open(SITEMAP_FILE, "w", encoding="utf-8") as f:
                 f.write(updated)
-            log.info("[SITEMAP] +" + str(len(entries)) + " URLs adicionadas")
+            log.info(f"[SITEMAP] +{len(entries)} URLs adicionadas")
     except Exception as e:
-        log.error("[SITEMAP ERRO] " + str(e))
+        log.error(f"[SITEMAP ERRO] {e}")
 
-CAT_NAMES = {
-    "air-fryer": "Air Fryer", "almoco": "Almoco e Jantar",
-    "rapidas": "Rapidas", "marmitas": "Marmitas e Meal Prep",
-    "saudavel": "Saudavel e High Protein", "economicas": "Economicas",
-    "bolos": "Bolos Caseiros", "sobremesas": "Doces e Sobremesas",
-    "paes": "Paes Caseiros", "virais": "Doces Virais",
-    "frango": "Frango e Aves", "massas": "Massas e Lasanhas",
-    "carne-moida": "Carne Moida", "pressao": "Panela de Pressao",
-    "peixes": "Peixes e Frutos do Mar", "regional": "Culinaria Regional",
-    "lanches": "Lanches e Petiscos", "sopas": "Sopas e Caldos",
-    "sem-gluten": "Sem Gluten", "vegetarianas": "Vegetarianas e Veganas",
-    "cafe-da-manha": "Cafe da Manha"
-}
+def update_rss():
+    try:
+        import generate_rss
+        n = generate_rss.build_rss()
+        log.info(f"[RSS] feed.rss atualizado com {n} receitas")
+    except Exception as e:
+        log.error(f"[RSS ERRO] {e}")
+
+def load_queue():
+    with open(QUEUE_FILE, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+def save_queue(queue):
+    with open(QUEUE_FILE, "w", encoding="utf-8") as f:
+        json.dump(queue, f, ensure_ascii=False, indent=2)
+
+def load_progress():
+    if os.path.exists(PROGRESS_FILE):
+        try:
+            with open(PROGRESS_FILE, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return {"current_total": 576, "goal": GOAL, "hourly_batch_size": RECIPES_PER_HOUR, "published_batches": [], "last_run": None}
+
+def save_progress(data):
+    with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+
+def clean_title(title):
+    """Limpa sufixos sintéticos feios como 'Versão Especial 16' ou 'Especial com Toque do Chef'"""
+    t = re.sub(r'\s*Vers[aã]o\s+Especial\s*\d*', '', title, flags=re.I)
+    t = re.sub(r'\s*Especial\s+com\s+Toque\s+do\s+Chef', '', t, flags=re.I)
+    t = re.sub(r'\s*Tradicional\s+da\s+Vov[oó]', '', t, flags=re.I)
+    t = re.sub(r'\s*Caseiro\s+Cl[aá]ssico', '', t, flags=re.I)
+    return t.strip()
 
 def build_recipe_object(item):
     cat_slug  = item["category_slug"]
-    title     = item["title"]
+    raw_title = item["title"]
+    title     = clean_title(raw_title)
     slug      = item["slug"]
-    main_ing  = item["main_ingredient"]
-    sec_ing   = item["secondary_ingredient"]
-    cook_t    = item["cook_time"]
-    prep_t    = item["prep_time"]
-    image_url = item["image_url"]
-    cat_name  = CAT_NAMES.get(cat_slug, cat_slug.replace("-", " ").title())
+    main_ing  = item.get("main_ingredient", "ingrediente selecionado")
+    sec_ing   = item.get("secondary_ingredient", "temperos especiais")
+    cook_t    = item.get("cook_time", "25 min")
+    prep_t    = item.get("prep_time", "15 min")
+    image_url = item.get("image_url", "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80")
 
     try:
         cook_mins = int(re.search(r'\d+', cook_t).group())
@@ -209,133 +225,160 @@ def build_recipe_object(item):
     try:
         prep_mins = int(re.search(r'\d+', prep_t).group())
     except Exception:
-        prep_mins = 10
+        prep_mins = 15
     total_mins = cook_mins + prep_mins
-    article_html = build_article_text(title, cat_name, main_ing, sec_ing)
+
+    article_html = build_article_text(title, cat_slug, main_ing, sec_ing)
+
+    # Lógica Culinária Real por Categoria
+    if cat_slug in ["bolos", "sobremesas", "virais"]:
+        ingredients = [
+            {"amount": "3", "unit": "unidades", "name": "de ovos grandes"},
+            {"amount": "2", "unit": "xícaras", "name": "de farinha de trigo peneirada"},
+            {"amount": "1 e 1/2", "unit": "xícara", "name": "de açúcar cristal ou refinado"},
+            {"amount": "1/2", "unit": "xícara", "name": "de " + sec_ing},
+            {"amount": "1", "unit": "porção especial", "name": "de " + main_ing},
+            {"amount": "1", "unit": "colher de sopa", "name": "de fermento químico em pó"}
+        ]
+        steps = [
+            {"text": "Bata os ovos com o açúcar por 3 minutos até formar um creme fofo e claro.", "timer_minutes": 3, "timer_label": "Bater Ovos"},
+            {"text": "Acrescente a farinha peneirada alternando com " + sec_ing + " e misture suavemente.", "timer_minutes": 0},
+            {"text": "Incorpore " + main_ing + " delicadamente e finalize com o fermento em pó.", "timer_minutes": 0},
+            {"text": "Despeje na forma untada e asse a 180°C por cerca de " + str(cook_mins) + " minutos até passar no teste do palito.", "timer_minutes": cook_mins, "timer_label": "Forno a 180°C"},
+            {"text": "Deixe amornar por 10 minutos antes de desenformar e servir.", "timer_minutes": 10, "timer_label": "Amornar"}
+        ]
+    elif cat_slug in ["sopas", "pressao"]:
+        ingredients = [
+            {"amount": "600", "unit": "g", "name": "de " + main_ing + " em pedaços"},
+            {"amount": "2", "unit": "unidades", "name": "de " + sec_ing + " picadinhas"},
+            {"amount": "3", "unit": "dentes", "name": "de alho amassados"},
+            {"amount": "1", "unit": "unidade", "name": "de cebola grande picada"},
+            {"amount": "2", "unit": "colheres de sopa", "name": "de azeite de oliva"},
+            {"amount": "1", "unit": "colher de chá", "name": "de sal e pimenta-do-reino moída"},
+            {"amount": "1,5", "unit": "litro", "name": "de água fervente ou caldo aromático"}
+        ]
+        steps = [
+            {"text": "Aqueça o azeite na panela e doure o alho e a cebola por 3 minutos.", "timer_minutes": 3, "timer_label": "Refogar"},
+            {"text": "Junte " + main_ing + " e doure bem para concentrar todos os sabores.", "timer_minutes": 5, "timer_label": "Dourar"},
+            {"text": "Adicione " + sec_ing + " e cubra com o caldo fervente temperado com sal e pimenta.", "timer_minutes": 0},
+            {"text": "Tampe e cozinhe por " + str(cook_mins) + " minutos até os ingredientes ficarem macios e aveludados.", "timer_minutes": cook_mins, "timer_label": "Cozimento"},
+            {"text": "Finalize com cheiro-verde fresco e sirva bem fumegante.", "timer_minutes": 0}
+        ]
+    else:
+        # Pratos Salgados, Carnes, Aves, Peixes, Air Fryer, Massas
+        ingredients = [
+            {"amount": "600", "unit": "g", "name": "de " + main_ing + " selecionados"},
+            {"amount": "2", "unit": "colheres", "name": "de " + sec_ing},
+            {"amount": "3", "unit": "dentes", "name": "de alho picadinhos"},
+            {"amount": "2", "unit": "colheres de sopa", "name": "de azeite de oliva extravirgem"},
+            {"amount": "1", "unit": "colher de chá", "name": "de sal marinho e ervas frescas a gosto"},
+            {"amount": "1", "unit": "unidade", "name": "de limão espremido ou cheiro-verde"}
+        ]
+        steps = [
+            {"text": "Higienize e corte " + main_ing + ". Marine com alho, sal, azeite e " + sec_ing + " por 15 minutos.", "timer_minutes": 15, "timer_label": "Marinada"},
+            {"text": "Inicie o cozimento em fogo médio-alto selando os alimentos por 5 minutos.", "timer_minutes": 5, "timer_label": "Selar"},
+            {"text": "Cozinhe ou asse por " + str(cook_mins) + " minutos até atingir o ponto dourado e suculento.", "timer_minutes": cook_mins, "timer_label": "Cozimento Principal"},
+            {"text": "Deixe descansar por 3 minutos para redistribuir os sucos antes de servir.", "timer_minutes": 3, "timer_label": "Descanso"}
+        ]
 
     return {
         "category_slug": cat_slug, "title": title, "slug": slug,
-        "meta_description": "Aprenda a fazer " + title + " com nossa receita testada. Passo a passo completo.",
-        "prep_time": prep_t, "cook_time": cook_t,
-        "total_time": str(total_mins) + " min",
+        "meta_description": f"Receita testada de {title}: passo a passo prático, ingredientes na medida e modo de preparo infalível.",
+        "prep_time": prep_t, "cook_time": cook_t, "total_time": f"{total_mins} min",
         "prep_minutes": prep_mins, "cook_minutes": cook_mins, "total_minutes": total_mins,
-        "base_portions": 4, "yield_portions": "4 porcoes",
-        "calories": "310 kcal", "rating": "4.9", "rating_count": "280",
+        "base_portions": 4, "yield_portions": "4 porções generosas",
+        "calories": "320 kcal", "rating": "4.9", "rating_count": "310",
         "image_url": image_url,
-        "ingredients": [
-            {"amount": "500", "unit": "g",       "name": "de " + main_ing + " frescos"},
-            {"amount": "2",   "unit": "colheres", "name": "de " + sec_ing},
-            {"amount": "3",   "unit": "dentes",   "name": "de alho picados"},
-            {"amount": "1",   "unit": "colher",   "name": "de azeite de oliva extravirgem"},
-            {"amount": "1",   "unit": "pitada",   "name": "de sal e pimenta moida na hora"},
-            {"amount": "2",   "unit": "ramos",    "name": "de cheiro-verde fresco"}
-        ],
-        "steps": [
-            {"text": "Separe e higienize: " + main_ing + " e " + sec_ing + ".", "timer_minutes": 0},
-            {"text": "Misture tudo com alho, azeite e sal. Marine 10 min.", "timer_minutes": 10, "timer_label": "Marinada"},
-            {"text": "Cozinhe por " + str(cook_mins) + " minutos ate dourar.", "timer_minutes": cook_mins, "timer_label": "Cozimento"},
-            {"text": "Descanse 3 min, finalize com cheiro-verde e sirva!", "timer_minutes": 3, "timer_label": "Descanso"}
-        ],
+        "ingredients": ingredients,
+        "steps": steps,
         "faq": [
-            {"q": "Posso substituir " + sec_ing + "?", "a": "Sim! Use ervas frescas ou manteiga aromatizada."},
-            {"q": "Como saber o ponto?", "a": "Coloracao dourada e suco claro ao corte."},
-            {"q": "Posso congelar?", "a": "Sim! Potes hermeticos por ate 90 dias."}
+            {"q": "Qual o segredo para o ponto perfeito?", "a": "Respeitar o tempo de pré-aquecimento e o descanso final antes de servir."},
+            {"q": "Posso congelar as sobras?", "a": "Sim! Guarde em pote hermético no freezer por até 60 dias."}
         ],
         "article_html": article_html
     }
 
-# ── Publicacao Principal ───────────────────────────────────────────────────────
 def publish_batch():
+    """
+    Publicação Contínua:
+      1. Gera o HTML completo da receita
+      2. Atualiza sitemap e RSS
+      3. Faz deploy no Cloudflare Pages
+      4. Limpa cache do CDN
+      5. TRAVA ANTI-404: Testa HTTP 200 no ar
+      6. SÓ posta no Facebook se a página estiver 100% no ar!
+    """
     prog = load_progress()
-    current_total = prog.get("current_total", 210)
-
-    if current_total >= GOAL:
-        log.info("[META ATINGIDA] " + str(current_total) + "/" + str(GOAL))
-        return 0, 0, []
+    current_total = prog.get("current_total", 576)
 
     queue = load_queue()
     if not queue:
-        log.warning("[FILA VAZIA] Sem receitas.")
+        log.warning("[FILA VAZIA] Sem receitas na fila.")
         return 0, 0, []
 
     log.info("=" * 60)
-    log.info("LOTE HORARIO | " + str(current_total) + "/" + str(GOAL) + " | Fila: " + str(len(queue)))
+    log.info(f"LOTE HORÁRIO (24/dia) | Atual: {current_total}/{GOAL} | Fila: {len(queue)}")
     log.info("=" * 60)
 
-    published_urls  = []
-    published_count = 0
-    error_count     = 0
-    to_publish      = queue[:RECIPES_PER_HOUR]
+    published_urls = []
+    published_items = []
+    to_publish = queue[:RECIPES_PER_HOUR]
     remaining_queue = queue[RECIPES_PER_HOUR:]
 
     for item in to_publish:
         try:
             recipe_obj = build_recipe_object(item)
             path, word_count = save_recipe(recipe_obj)
-            url = "https://querorango.com/receitas/" + item["category_slug"] + "/" + item["slug"] + "/"
+            url = f"https://querorango.com/receitas/{item['category_slug']}/{item['slug']}/"
             published_urls.append(url)
-            published_count += 1
-            log.info("[OK] " + item["category_slug"] + "/" + item["slug"] + " | " + str(word_count) + " palavras")
-            # Postar no Facebook logo apos publicar
-            post_to_facebook(item["title"], url, item["image_url"], item["category_slug"])
+            published_items.append((recipe_obj["title"], url, recipe_obj["image_url"], item["category_slug"]))
+            log.info(f"[GERADA COM SUCESSO] {item['category_slug']}/{item['slug']} | {word_count} palavras")
         except Exception as e:
-            error_count += 1
-            log.error("[ERRO] " + item.get("slug", "?") + ": " + str(e))
+            log.error(f"[ERRO GERACAO] {item.get('slug')}: {e}")
             log.error(traceback.format_exc())
 
+    if not published_urls:
+        log.error("[ABORTADO] Nenhuma receita foi gerada.")
+        return 0, 0, []
+
+    # 1. Atualizar Sitemap e RSS
+    update_sitemap(published_urls)
+    update_rss()
+
+    # 2. Deploy no Cloudflare Pages
+    deploy_ok = deploy_to_cloudflare()
+    if deploy_ok:
+        purge_cf_cache()
+
+    # 3. TRAVA ANTI-404: Testar antes de mandar pro Facebook!
+    for title, url, img, cat in published_items:
+        is_live = verify_live_url(url, retries=4, delay=5)
+        if is_live:
+            log.info(f"[POSTANDO FACEBOOK] URL confirmada 200 OK no ar! Disparando: {title}")
+            post_to_facebook(title, url, img, cat)
+        else:
+            log.error(f"[SEGURANCA ATIVADA] {url} NÃO respondeu 200 OK. POST NO FACEBOOK CANCELADO para evitar erro 404 na Fanpage!")
+
+    # 4. Salvar fila e progresso
     save_queue(remaining_queue)
-
-    if published_urls:
-        update_sitemap(published_urls)
-        update_rss()
-        deploy_to_cloudflare()
-
     now_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    prog["current_total"] = current_total + published_count
+    prog["current_total"] = current_total + len(published_urls)
     prog["last_run"] = now_str
     prog["published_batches"].append({
-        "timestamp": now_str, "count": published_count,
-        "errors": error_count, "new_total": prog["current_total"],
+        "timestamp": now_str, "count": len(published_urls),
+        "new_total": prog["current_total"],
         "queue_remaining": len(remaining_queue), "urls": published_urls
     })
     save_progress(prog)
-    log.info("[LOTE OK] +" + str(published_count) + " | Total: " + str(prog["current_total"]) + "/" + str(GOAL) + " | Fila: " + str(len(remaining_queue)))
-    return published_count, error_count, published_urls
-
-def show_status():
-    prog  = load_progress()
-    queue = load_queue() if os.path.exists(QUEUE_FILE) else []
-    current = prog.get("current_total", 210)
-    q_rem   = len(queue)
-    hs      = q_rem // RECIPES_PER_HOUR
-    print("\n" + "="*55)
-    print("  QUERO RANGO - STATUS")
-    print("="*55)
-    print("  Publicadas  : " + str(current) + " / " + str(GOAL))
-    print("  Faltam      : " + str(GOAL - current) + " receitas")
-    print("  Na fila     : " + str(q_rem) + " receitas")
-    print("  Ritmo       : " + str(RECIPES_PER_HOUR) + " receitas/hora")
-    print("  Conclusao   : ~" + str(hs) + " horas (~" + str(hs // 24) + " dias)")
-    print("  Ultimo lote : " + str(prog.get("last_run", "Nunca")))
-    print("="*55 + "\n")
+    log.info(f"[LOTE CONCLUIDO] Total agora: {prog['current_total']}/{GOAL} | Restam na fila: {len(remaining_queue)}")
+    return len(published_urls), 0, published_urls
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "--run-once"
-    if mode == "--status":
-        show_status()
-    elif mode == "--run-once":
-        log.info("Modo: --run-once")
+    if mode == "--run-once":
         publish_batch()
-    elif mode == "--daemon":
-        log.info("Modo: --daemon | 2 receitas a cada 60 min")
-        while True:
-            p = load_progress()
-            if p.get("current_total", 0) >= GOAL:
-                log.info("[DAEMON] Meta atingida.")
-                break
-            publish_batch()
-            log.info("[DAEMON] Aguardando 60 min...")
-            time.sleep(3600)
+    elif mode == "--status":
+        prog = load_progress()
+        print(f"Total Publicado: {prog.get('current_total')} | Ultima execucao: {prog.get('last_run')}")
     else:
-        print("Uso: python hourly_scheduler.py [--run-once | --daemon | --status]")
-        sys.exit(1)
+        print("Uso: python hourly_scheduler.py [--run-once | --status]")

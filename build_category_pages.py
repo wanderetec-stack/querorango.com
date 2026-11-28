@@ -125,7 +125,7 @@ def build_category_page(cat):
     "url": "https://querorango.com/receitas/{cat_slug}/"
   }}
   </script>
-</head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5575925223608867" crossorigin="anonymous"></script>\n</head>
 <body>
   <header class="site-header">
     <div class="scroll-progress"></div>

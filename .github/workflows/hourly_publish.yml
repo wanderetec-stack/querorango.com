@@ -1,10 +1,10 @@
-name: Publicador Automatico de Receitas Quero Rango
+name: Publicador Automatico de Receitas Quero Rango (24x ao dia)
 
 on:
   schedule:
-    # Roda a cada 1 hora (no minuto 10 de cada hora)
-    - cron: '10 * * * *'
-  workflow_dispatch: # Permite disparar manualmente pelo painel do GitHub
+    # Roda a cada 1 hora em ponto (24 publicacoes por dia)
+    - cron: '0 * * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Configurar Node.js (para Wrangler Cloudflare)
+      - name: Configurar Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -33,16 +33,17 @@ jobs:
           pip install requests
           npm install -g wrangler
 
-      - name: Executar Gerador de Receitas e Publicador Facebook
+      - name: Executar Publicacao Horaria e Facebook
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || 'REDACTED_TOKEN' }}
+          CLOUDFLARE_ACCOUNT_ID: '75e47d7a5b78e2531cf4600007acd047'
         run: |
           python hourly_scheduler.py --run-once
 
-      - name: Salvar e Commitar Novas Receitas no GitHub
+      - name: Salvar e Commitar no GitHub
         run: |
           git config --global user.name "Quero Rango Bot"
           git config --global user.email "bot@querorango.com"
           git add receitas/ sitemap.xml feed.rss recipe_queue.json schedule_progress.json
-          git commit -m "Auto: Publicacao horaria de receitas [skip ci]" || echo "Nenhuma alteracao para commitar"
-          git push origin main || echo "Push nao necessario ou sem alteracoes"
+          git commit -m "Auto: Publicacao horaria de receita [skip ci]" || echo "Sem alteracoes"
+          git push origin main || echo "Push ignorado"
