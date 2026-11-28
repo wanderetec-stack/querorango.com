@@ -44,6 +44,6 @@ jobs:
         run: |
           git config --global user.name "Quero Rango Bot"
           git config --global user.email "bot@querorango.com"
-          git add receitas/ sitemap.xml feed.rss recipe_queue.json schedule_progress.json
+          git add index.html receitas/ sitemap.xml feed.rss recipe_queue.json schedule_progress.json
           git commit -m "Auto: Publicacao horaria de receita [skip ci]" || echo "Sem alteracoes"
           git push origin main || echo "Push ignorado"

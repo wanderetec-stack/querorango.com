@@ -173,6 +173,111 @@ def update_rss():
     except Exception as e:
         log.error(f"[RSS ERRO] {e}")
 
+def update_home_latest_recipes(latest_items=None):
+    """Atualiza a seção 'Receitas Recém-Publicadas' na Home (index.html) com as últimas receitas."""
+    home_file = os.path.join(BASE_DIR, "index.html")
+    if not os.path.exists(home_file):
+        return
+    try:
+        with open(home_file, "r", encoding="utf-8", errors="ignore") as f:
+            html = f.read()
+
+        # Se não vierem itens da execução atual, pega os últimos publicados de schedule_progress.json
+        cards_data = []
+        if latest_items:
+            for title, url, img, cat in latest_items[:8]:
+                rel_url = url.replace("https://querorango.com", "")
+                cards_data.append((title, rel_url, img, cat))
+        else:
+            prog = load_progress()
+            batches = prog.get("published_batches", [])
+            for b in reversed(batches):
+                for u in b.get("urls", []):
+                    rel_url = u.replace("https://querorango.com", "")
+                    parts = [p for p in rel_url.split("/") if p]
+                    cat = parts[1] if len(parts) >= 3 else "receitas"
+                    slug = parts[2] if len(parts) >= 3 else "receita"
+                    title = slug.replace("-", " ").title()
+                    rec_html = os.path.join(BASE_DIR, "receitas", cat, slug, "index.html")
+                    img = "/assets/recipes/feijoada.jpg"
+                    if os.path.exists(rec_html):
+                        with open(rec_html, "r", encoding="utf-8", errors="ignore") as rf:
+                            rtxt = rf.read(4000)
+                        m_t = re.search(r'<title>(.*?)(?:\s*\|.*?)?</title>', rtxt)
+                        if m_t:
+                            title = m_t.group(1).strip()
+                        m_i = re.search(r'<meta property="og:image" content="([^"]+)"', rtxt)
+                        if m_i:
+                            img = m_i.group(1).replace("https://querorango.com", "")
+                    cards_data.append((title, rel_url, img, cat))
+                    if len(cards_data) >= 8:
+                        break
+                if len(cards_data) >= 8:
+                    break
+
+        if not cards_data:
+            return
+
+        today_br = datetime.now().strftime("%d/%m/%Y")
+        cards_html = []
+        for title, rel_url, img, cat in cards_data:
+            cat_label = cat.replace("-", " ").title()
+            safe_title = title.replace('"', '&quot;')
+            cards_html.append(f'''      <article class="card">
+        <a href="{rel_url}">
+          <img class="card-img" src="{img}" alt="{safe_title}" loading="lazy" width="400" height="300">
+        </a>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="tag tag-primary">{cat_label}</span>
+            <span>🆕 {today_br}</span>
+          </div>
+          <h3 class="card-title">
+            <a href="{rel_url}">{title}</a>
+          </h3>
+          <p class="card-desc">Receita nova publicada hoje no Quero Rango com passo a passo completo.</p>
+          <div class="stars-meta">
+            <span class="stars">⭐⭐⭐⭐⭐</span>
+            <span>4.9 (Nova)</span>
+          </div>
+        </div>
+      </article>''')
+
+        section_block = f'''<!-- LATEST_RECIPES_START -->
+    <div class="section-header mt-4">
+      <div>
+        <span class="tag tag-primary">Atualizado Hoje ({today_br})</span>
+        <h2 class="section-title mt-1">Últimas Receitas Publicadas</h2>
+        <p class="section-subtitle">Novas receitas adicionadas automaticamente todos os dias ao nosso catálogo</p>
+      </div>
+      <a href="/receitas/" class="section-link">Explorar catálogo completo →</a>
+    </div>
+
+    <div class="grid-4">
+{chr(10).join(cards_html)}
+    </div>
+<!-- LATEST_RECIPES_END -->'''
+
+        if "<!-- LATEST_RECIPES_START -->" in html and "<!-- LATEST_RECIPES_END -->" in html:
+            html = re.sub(
+                r'<!-- LATEST_RECIPES_START -->.*?<!-- LATEST_RECIPES_END -->',
+                section_block,
+                html,
+                flags=re.S
+            )
+        elif "<!-- Prateleira 1: Em Alta na Air Fryer -->" in html:
+            html = html.replace(
+                "<!-- Prateleira 1: Em Alta na Air Fryer -->",
+                section_block + "\n\n    <!-- Prateleira 1: Em Alta na Air Fryer -->",
+                1
+            )
+
+        with open(home_file, "w", encoding="utf-8") as f:
+            f.write(html)
+        log.info(f"[HOME] index.html atualizada com {len(cards_data)} receitas recentes!")
+    except Exception as e:
+        log.error(f"[HOME ERRO] {e}")
+
 def load_queue():
     with open(QUEUE_FILE, "r", encoding="utf-8") as f:
         return json.load(f)
@@ -350,9 +455,10 @@ def publish_batch():
         log.error("[ABORTADO] Nenhuma receita foi gerada.")
         return 0, 0, []
 
-    # 1. Atualizar Sitemap e RSS
+    # 1. Atualizar Sitemap, RSS e Home (index.html)
     update_sitemap(published_urls)
     update_rss()
+    update_home_latest_recipes(published_items)
 
     # 2. Deploy no Cloudflare Pages
     deploy_ok = deploy_to_cloudflare()
