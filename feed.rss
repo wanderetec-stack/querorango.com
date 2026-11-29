@@ -5,7 +5,7 @@
     <link>https://querorango.com</link>
     <description>Receitas deliciosas para todo dia. Almoço, jantar, sobremesas, marmitas e muito mais!</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:28:55 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:15:11 -0300</lastBuildDate>
     <atom:link href="https://querorango.com/feed.rss" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://querorango.com/assets/logo.png</url>
@@ -13,404 +13,404 @@
       <link>https://querorango.com</link>
     </image>
     <item>
-      <title>Creme de Couve-Flor com Gorgonzola Suave</title>
-      <link>https://querorango.com/receitas/sopas/creme-de-couve-flor-com-gorgonzola-suave/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/sopas/creme-de-couve-flor-com-gorgonzola-suave/</guid>
-      <description>Receita testada de Creme de Couve-Flor com Gorgonzola Suave: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/feijoada.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Bolinho de Arroz com Queijo Minas Derretido</title>
-      <link>https://querorango.com/receitas/lanches/bolinho-de-arroz-com-queijo-minas-derretido/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/lanches/bolinho-de-arroz-com-queijo-minas-derretido/</guid>
-      <description>Receita testada de Bolinho de Arroz com Queijo Minas Derretido: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/quibe.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Galinhada Goiana com Piqui e Guariroba</title>
-      <link>https://querorango.com/receitas/regional/galinhada-goiana-com-piqui-e-guariroba/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/regional/galinhada-goiana-com-piqui-e-guariroba/</guid>
-      <description>Receita testada de Galinhada Goiana com Piqui e Guariroba: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/acaraje.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Salmão Assado com Crosta de Ervas e Parmesão</title>
-      <link>https://querorango.com/receitas/peixes/salmao-assado-com-crosta-de-ervas-e-parmesao/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/peixes/salmao-assado-com-crosta-de-ervas-e-parmesao/</guid>
-      <description>Receita testada de Salmão Assado com Crosta de Ervas e Parmesão: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/camarao-moranga.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dobradinha com Feijão Branco e Paio</title>
-      <link>https://querorango.com/receitas/pressao/dobradinha-com-feijao-branco-e-paio/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/pressao/dobradinha-com-feijao-branco-e-paio/</guid>
-      <description>Receita testada de Dobradinha com Feijão Branco e Paio: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Bolo de Carne Moída com Cobertura de Barbecue</title>
-      <link>https://querorango.com/receitas/carne-moida/bolo-de-carne-moida-com-cobertura-de-barbecue/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/carne-moida/bolo-de-carne-moida-com-cobertura-de-barbecue/</guid>
-      <description>Receita testada de Bolo de Carne Moída com Cobertura de Barbecue: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/escondidinho.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Espaguete aos Frutos do Mar com Vinho Branco</title>
-      <link>https://querorango.com/receitas/massas/espaguete-aos-frutos-do-mar-com-vinho-branco/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/massas/espaguete-aos-frutos-do-mar-com-vinho-branco/</guid>
-      <description>Receita testada de Espaguete aos Frutos do Mar com Vinho Branco: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/nhoque.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Frango ao Curry com Leite de Coco e Maçã</title>
-      <link>https://querorango.com/receitas/frango/frango-ao-curry-com-leite-de-coco-e-maca/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/frango/frango-ao-curry-com-leite-de-coco-e-maca/</guid>
-      <description>Receita testada de Frango ao Curry com Leite de Coco e Maçã: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Pão de Alho Vulcão com Quatro Queijos</title>
-      <link>https://querorango.com/receitas/virais/pao-de-alho-vulcao-com-quatro-queijos/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/virais/pao-de-alho-vulcao-com-quatro-queijos/</guid>
-      <description>Receita testada de Pão de Alho Vulcão com Quatro Queijos: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
+      <title>Pavê de Leite Condensado com Mel Silvestre</title>
+      <link>https://querorango.com/receitas/doces/pave-de-leite-condensado-com-mel-silvestre/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/doces/pave-de-leite-condensado-com-mel-silvestre/</guid>
+      <description>Receita testada de Pavê de Leite Condensado com Mel Silvestre: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
       <enclosure url="/assets/recipes/pave.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Brioche Amanteigado Francês Douradinho</title>
-      <link>https://querorango.com/receitas/paes/brioche-amanteigado-frances-douradinho/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/paes/brioche-amanteigado-frances-douradinho/</guid>
-      <description>Receita testada de Brioche Amanteigado Francês Douradinho: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/pao-alho.jpg" type="image/jpeg" length="0"/>
+      <title>Salmão Fresco ao Limão e Coentro com Legumes no Vapor</title>
+      <link>https://querorango.com/receitas/peixe-e-frutos-do-mar/salmao-fresco-ao-limao-e-coentro-com-legumes-no-vapor/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/peixe-e-frutos-do-mar/salmao-fresco-ao-limao-e-coentro-com-legumes-no-vapor/</guid>
+      <description>Receita testada de Salmão Fresco ao Limão e Coentro com Legumes no Vapor: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/peixe-assado.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Torta Gelada de Bolacha com Brigadeiro Branco</title>
-      <link>https://querorango.com/receitas/sobremesas/torta-gelada-de-bolacha-com-brigadeiro-branco/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/sobremesas/torta-gelada-de-bolacha-com-brigadeiro-branco/</guid>
-      <description>Receita testada de Torta Gelada de Bolacha com Brigadeiro Branco: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/mousse-chocolate.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Bolo de Iogurte com Raspas de Limão Siciliano</title>
-      <link>https://querorango.com/receitas/bolos/bolo-de-iogurte-com-raspas-de-limao-siciliano/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/bolos/bolo-de-iogurte-com-raspas-de-limao-siciliano/</guid>
-      <description>Receita testada de Bolo de Iogurte com Raspas de Limão Siciliano: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Macarrão com Molho de Salsicha e Pimentão</title>
-      <link>https://querorango.com/receitas/economicas/macarrao-com-molho-de-salsicha-e-pimentao/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/economicas/macarrao-com-molho-de-salsicha-e-pimentao/</guid>
-      <description>Receita testada de Macarrão com Molho de Salsicha e Pimentão: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Smoothie de Morango com Leite de Amêndoas</title>
-      <link>https://querorango.com/receitas/saudavel/smoothie-de-morango-com-leite-de-amendoas/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/saudavel/smoothie-de-morango-com-leite-de-amendoas/</guid>
-      <description>Receita testada de Smoothie de Morango com Leite de Amêndoas: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/hamburguer.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Purê de Abóbora Cabotiá com Gengibre</title>
-      <link>https://querorango.com/receitas/marmitas/pure-de-abobora-cabotia-com-gengibre/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/marmitas/pure-de-abobora-cabotia-com-gengibre/</guid>
-      <description>Receita testada de Purê de Abóbora Cabotiá com Gengibre: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Quesadilla de Queijo com Milho e Orégano</title>
-      <link>https://querorango.com/receitas/rapidas/quesadilla-de-queijo-com-milho-e-oregano/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/rapidas/quesadilla-de-queijo-com-milho-e-oregano/</guid>
-      <description>Receita testada de Quesadilla de Queijo com Milho e Orégano: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/misto-quente.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Escondidinho de Mandioca com Carne de Sol</title>
-      <link>https://querorango.com/receitas/almoco/escondidinho-de-mandioca-com-carne-de-sol/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/almoco/escondidinho-de-mandioca-com-carne-de-sol/</guid>
-      <description>Receita testada de Escondidinho de Mandioca com Carne de Sol: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/strogonoff.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Almôndegas Recheadas com Queijo Prato</title>
-      <link>https://querorango.com/receitas/air-fryer/almondegas-recheadas-com-queijo-prato/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/air-fryer/almondegas-recheadas-com-queijo-prato/</guid>
-      <description>Receita testada de Almôndegas Recheadas com Queijo Prato: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/pao-de-queijo.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>S'mores na Travessa com Marshmallow Gratinado</title>
-      <link>https://querorango.com/receitas/virais/s-mores-na-travessa-com-marshmallow-gratinado/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/virais/s-mores-na-travessa-com-marshmallow-gratinado/</guid>
-      <description>Receita testada de S'mores na Travessa com Marshmallow Gratinado: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/brigadeiro.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Pão de Centeio Rústico com Sementes de Linhaça</title>
-      <link>https://querorango.com/receitas/paes/pao-de-centeio-rustico-com-sementes-de-linhaca/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/paes/pao-de-centeio-rustico-com-sementes-de-linhaca/</guid>
-      <description>Receita testada de Pão de Centeio Rústico com Sementes de Linhaça: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/focaccia.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Mousse de Limão Rápida com Raspas</title>
-      <link>https://querorango.com/receitas/sobremesas/mousse-de-limao-rapida-com-raspas/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/sobremesas/mousse-de-limao-rapida-com-raspas/</guid>
-      <description>Receita testada de Mousse de Limão Rápida com Raspas: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/mousse-maracuja.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Bolo Mesclado de Chocolate com Baunilha</title>
-      <link>https://querorango.com/receitas/bolos/bolo-mesclado-de-chocolate-com-baunilha/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/bolos/bolo-mesclado-de-chocolate-com-baunilha/</guid>
-      <description>Receita testada de Bolo Mesclado de Chocolate com Baunilha: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/bolo-laranja.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Bolinho de Batata Frito com Ervas</title>
-      <link>https://querorango.com/receitas/economicas/bolinho-de-batata-frito-com-ervas/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/economicas/bolinho-de-batata-frito-com-ervas/</guid>
-      <description>Receita testada de Bolinho de Batata Frito com Ervas: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1619740455993-9e612b1af08a?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Hambúrguer de Salmão com Gergelim Preto</title>
-      <link>https://querorango.com/receitas/saudavel/hamburguer-de-salmao-com-gergelim-preto/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/saudavel/hamburguer-de-salmao-com-gergelim-preto/</guid>
-      <description>Receita testada de Hambúrguer de Salmão com Gergelim Preto: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1568051243851-f9b136146e97?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Arroz de Couve com Lentilha e Alho Dourado</title>
-      <link>https://querorango.com/receitas/marmitas/arroz-de-couve-com-lentilha-e-alho-dourado/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/marmitas/arroz-de-couve-com-lentilha-e-alho-dourado/</guid>
-      <description>Receita testada de Arroz de Couve com Lentilha e Alho Dourado: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/hasselback.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Sanduíche Natural de Frango com Cenoura</title>
-      <link>https://querorango.com/receitas/rapidas/sanduiche-natural-de-frango-com-cenoura/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/rapidas/sanduiche-natural-de-frango-com-cenoura/</guid>
-      <description>Receita testada de Sanduíche Natural de Frango com Cenoura: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Polvo Grelhado com Batatas ao Murro</title>
-      <link>https://querorango.com/receitas/almoco/polvo-grelhado-com-batatas-ao-murro/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/almoco/polvo-grelhado-com-batatas-ao-murro/</guid>
-      <description>Receita testada de Polvo Grelhado com Batatas ao Murro: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/feijoada.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Chips de Batata Doce com Alecrim</title>
-      <link>https://querorango.com/receitas/air-fryer/chips-de-batata-doce-com-alecrim/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/air-fryer/chips-de-batata-doce-com-alecrim/</guid>
-      <description>Receita testada de Chips de Batata Doce com Alecrim: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/torresmo.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Waffles Dourados com Frutas Vermelhas e Mel</title>
-      <link>https://querorango.com/receitas/cafe-da-manha/waffles-dourados-com-frutas-vermelhas-e-mel/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/cafe-da-manha/waffles-dourados-com-frutas-vermelhas-e-mel/</guid>
-      <description>Receita testada de Waffles Dourados com Frutas Vermelhas e Mel: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/waffle.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Hambúrguer de Lentilha com Ervas Frescas</title>
-      <link>https://querorango.com/receitas/vegetarianas/hamburguer-de-lentilha-com-ervas-frescas/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/vegetarianas/hamburguer-de-lentilha-com-ervas-frescas/</guid>
-      <description>Receita testada de Hambúrguer de Lentilha com Ervas Frescas: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/strogonoff.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Bolo de Fubá Sem Glúten Cremoso com Erva-Doce</title>
-      <link>https://querorango.com/receitas/sem-gluten/bolo-de-fuba-sem-gluten-cremoso-com-erva-doce/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/sem-gluten/bolo-de-fuba-sem-gluten-cremoso-com-erva-doce/</guid>
-      <description>Receita testada de Bolo de Fubá Sem Glúten Cremoso com Erva-Doce: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/pao-integral.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Caldo de Abóbora com Gengibre e Frango</title>
-      <link>https://querorango.com/receitas/sopas/caldo-de-abobora-com-gengibre-e-frango/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/sopas/caldo-de-abobora-com-gengibre-e-frango/</guid>
-      <description>Receita testada de Caldo de Abóbora com Gengibre e Frango: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&amp;q=80" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Coxinha de Carne Seca com Requeijão</title>
-      <link>https://querorango.com/receitas/lanches/coxinha-de-carne-seca-com-requeijao/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/lanches/coxinha-de-carne-seca-com-requeijao/</guid>
-      <description>Receita testada de Coxinha de Carne Seca com Requeijão: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/pastel.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Caruru Tradicional com Quiabo e Dendê</title>
-      <link>https://querorango.com/receitas/regional/caruru-tradicional-com-quiabo-e-dende/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/regional/caruru-tradicional-com-quiabo-e-dende/</guid>
-      <description>Receita testada de Caruru Tradicional com Quiabo e Dendê: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/feijao-tropeiro.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Lombo de Bacalhau Confitado com Alho</title>
-      <link>https://querorango.com/receitas/peixes/lombo-de-bacalhau-confitado-com-alho/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/peixes/lombo-de-bacalhau-confitado-com-alho/</guid>
-      <description>Receita testada de Lombo de Bacalhau Confitado com Alho: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/peixe-grelhado.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Acém de Panela com Batatas e Cenouras</title>
-      <link>https://querorango.com/receitas/pressao/acem-de-panela-com-batatas-e-cenouras/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/pressao/acem-de-panela-com-batatas-e-cenouras/</guid>
-      <description>Receita testada de Acém de Panela com Batatas e Cenouras: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
+      <title>Suco Funcional de Manga com Leite de Coco</title>
+      <link>https://querorango.com/receitas/bebidas/suco-funcional-de-manga-com-leite-de-coco/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/bebidas/suco-funcional-de-manga-com-leite-de-coco/</guid>
+      <description>Receita testada de Suco Funcional de Manga com Leite de Coco: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
       <enclosure url="/assets/recipes/carne-panela.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Picadillo Cubano com Azeitonas e Passas</title>
-      <link>https://querorango.com/receitas/carne-moida/picadillo-cubano-com-azeitonas-e-passas/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/carne-moida/picadillo-cubano-com-azeitonas-e-passas/</guid>
-      <description>Receita testada de Picadillo Cubano com Azeitonas e Passas: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
+      <title>Linguiça Calabresa Artesanal na Cerveja Preta com Feijão Tropeiro</title>
+      <link>https://querorango.com/receitas/carne/linguica-calabresa-artesanal-na-cerveja-preta-com-feijao-tropeiro/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/carne/linguica-calabresa-artesanal-na-cerveja-preta-com-feijao-tropeiro/</guid>
+      <description>Receita testada de Linguiça Calabresa Artesanal na Cerveja Preta com Feijão Tropeiro: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/boteco/calabresa-acebolada.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Bisteca Suína na Cerveja Preta com Feijão Tropeiro</title>
+      <link>https://querorango.com/receitas/carne/bisteca-suina-na-cerveja-preta-com-feijao-tropeiro/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/carne/bisteca-suina-na-cerveja-preta-com-feijao-tropeiro/</guid>
+      <description>Receita testada de Bisteca Suína na Cerveja Preta com Feijão Tropeiro: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/feijao-tropeiro.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Filé de Pescada Empanado no Fubá com Salada Tropical</title>
+      <link>https://querorango.com/receitas/peixe-e-frutos-do-mar/file-de-pescada-empanado-no-fuba-com-salada-tropical/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/peixe-e-frutos-do-mar/file-de-pescada-empanado-no-fuba-com-salada-tropical/</guid>
+      <description>Receita testada de Filé de Pescada Empanado no Fubá com Salada Tropical: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/legumes-assados.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Lasanha de Brócolis com Castanha-de-Caju</title>
+      <link>https://querorango.com/receitas/vegetariano/lasanha-de-brocolis-com-castanha-de-caju/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/vegetariano/lasanha-de-brocolis-com-castanha-de-caju/</guid>
+      <description>Receita testada de Lasanha de Brócolis com Castanha-de-Caju: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/lasanha.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pirão com Charque com Azeite de Dendê</title>
+      <link>https://querorango.com/receitas/nordestina/pirao-com-charque-com-azeite-de-dende/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/nordestina/pirao-com-charque-com-azeite-de-dende/</guid>
+      <description>Receita testada de Pirão com Charque com Azeite de Dendê: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/carne-panela.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Costelinha Suína na Air Fryer com Alho e Ervas e Farofa Crocante</title>
+      <link>https://querorango.com/receitas/air-fryer/costelinha-suina-na-air-fryer-com-alho-e-ervas-e-farofa-crocante/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/air-fryer/costelinha-suina-na-air-fryer-com-alho-e-ervas-e-farofa-crocante/</guid>
+      <description>Receita testada de Costelinha Suína na Air Fryer com Alho e Ervas e Farofa Crocante: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/farofa.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Peito de Peru Grelhado na Chapa com Creme de Milho</title>
+      <link>https://querorango.com/receitas/frango/peito-de-peru-grelhado-na-chapa-com-creme-de-milho/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/frango/peito-de-peru-grelhado-na-chapa-com-creme-de-milho/</guid>
+      <description>Receita testada de Peito de Peru Grelhado na Chapa com Creme de Milho: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/creme-milho.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Creme de Cenoura com Gengibre e Cúrcuma e Chips de Batata</title>
+      <link>https://querorango.com/receitas/sopas/creme-de-cenoura-com-gengibre-e-curcuma-e-chips-de-batata/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/sopas/creme-de-cenoura-com-gengibre-e-curcuma-e-chips-de-batata/</guid>
+      <description>Receita testada de Creme de Cenoura com Gengibre e Cúrcuma e Chips de Batata: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/creme-abobora.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Almôndegas Vegetais de Abóbora Cabotiá com Pimentões Coloridos</title>
+      <link>https://querorango.com/receitas/vegetariano/almondegas-vegetais-de-abobora-cabotia-com-pimentoes-coloridos/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/vegetariano/almondegas-vegetais-de-abobora-cabotia-com-pimentoes-coloridos/</guid>
+      <description>Receita testada de Almôndegas Vegetais de Abóbora Cabotiá com Pimentões Coloridos: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
       <enclosure url="/assets/recipes/almondegas.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Ravioli de Abóbora com Manteiga e Sálvia</title>
-      <link>https://querorango.com/receitas/massas/ravioli-de-abobora-com-manteiga-e-salvia/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/massas/ravioli-de-abobora-com-manteiga-e-salvia/</guid>
-      <description>Receita testada de Ravioli de Abóbora com Manteiga e Sálvia: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1572441713132-c542fc4fe282?w=600&amp;q=80" type="image/jpeg" length="0"/>
+      <title>Marmita de Abóbora Assada com Filé Mignon Suíno e Pepino Japonês</title>
+      <link>https://querorango.com/receitas/fit/marmita-de-abobora-assada-com-file-mignon-suino-e-pepino-japones/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/fit/marmita-de-abobora-assada-com-file-mignon-suino-e-pepino-japones/</guid>
+      <description>Receita testada de Marmita de Abóbora Assada com Filé Mignon Suíno e Pepino Japonês: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/costela.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Frango com Quiabo Caipira de Panela</title>
-      <link>https://querorango.com/receitas/frango/frango-com-quiabo-caipira-de-panela/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/frango/frango-com-quiabo-caipira-de-panela/</guid>
-      <description>Receita testada de Frango com Quiabo Caipira de Panela: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/parmegiana.jpg" type="image/jpeg" length="0"/>
+      <title>Iogurte Natural com Frutas e Mel Silvestre</title>
+      <link>https://querorango.com/receitas/cafe-da-manha/iogurte-natural-com-frutas-e-mel-silvestre/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/cafe-da-manha/iogurte-natural-com-frutas-e-mel-silvestre/</guid>
+      <description>Receita testada de Iogurte Natural com Frutas e Mel Silvestre: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/granola.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Pipoca Gourmet com Ninho e Chocolate Branco</title>
-      <link>https://querorango.com/receitas/virais/pipoca-gourmet-com-ninho-e-chocolate-branco/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/virais/pipoca-gourmet-com-ninho-e-chocolate-branco/</guid>
-      <description>Receita testada de Pipoca Gourmet com Ninho e Chocolate Branco: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=600&amp;q=80" type="image/jpeg" length="0"/>
+      <title>Escondidinho de Mandioca com Shimeji</title>
+      <link>https://querorango.com/receitas/vegetarianas/escondidinho-de-mandioca-com-shimeji/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/vegetarianas/escondidinho-de-mandioca-com-shimeji/</guid>
+      <description>Receita testada de Escondidinho de Mandioca com Shimeji: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/escondidinho.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Pão de Cebola Fofinho de Liquidificador</title>
-      <link>https://querorango.com/receitas/paes/pao-de-cebola-fofinho-de-liquidificador/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/paes/pao-de-cebola-fofinho-de-liquidificador/</guid>
-      <description>Receita testada de Pão de Cebola Fofinho de Liquidificador: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/pao-de-queijo.jpg" type="image/jpeg" length="0"/>
+      <title>Brownie Funcional de Batata Doce com Cacau</title>
+      <link>https://querorango.com/receitas/sem-gluten/brownie-funcional-de-batata-doce-com-cacau/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/sem-gluten/brownie-funcional-de-batata-doce-com-cacau/</guid>
+      <description>Receita testada de Brownie Funcional de Batata Doce com Cacau: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/mousse-chocolate.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Chico Balanceado com Banana Caramelizada</title>
-      <link>https://querorango.com/receitas/sobremesas/chico-balanceado-com-banana-caramelizada/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/sobremesas/chico-balanceado-com-banana-caramelizada/</guid>
-      <description>Receita testada de Chico Balanceado com Banana Caramelizada: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/pave.jpg" type="image/jpeg" length="0"/>
+      <title>Caldo de Mocotó Revigorante com Pimenta</title>
+      <link>https://querorango.com/receitas/sopas/caldo-de-mocoto-revigorante-com-pimenta/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/sopas/caldo-de-mocoto-revigorante-com-pimenta/</guid>
+      <description>Receita testada de Caldo de Mocotó Revigorante com Pimenta: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/caldo-verde.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Bolo de Maçã com Nozes e Canela</title>
-      <link>https://querorango.com/receitas/bolos/bolo-de-maca-com-nozes-e-canela/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/bolos/bolo-de-maca-com-nozes-e-canela/</guid>
-      <description>Receita testada de Bolo de Maçã com Nozes e Canela: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/bolo-milho.jpg" type="image/jpeg" length="0"/>
+      <title>Empadão de Palmito Cremoso com Requeijão</title>
+      <link>https://querorango.com/receitas/lanches/empadao-de-palmito-cremoso-com-requeijao/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/lanches/empadao-de-palmito-cremoso-com-requeijao/</guid>
+      <description>Receita testada de Empadão de Palmito Cremoso com Requeijão: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/empada.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Arroz Cremoso de Sobras com Requeijão e Milho</title>
-      <link>https://querorango.com/receitas/economicas/arroz-cremoso-de-sobras-com-requeijao-e-milho/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/economicas/arroz-cremoso-de-sobras-com-requeijao-e-milho/</guid>
-      <description>Receita testada de Arroz Cremoso de Sobras com Requeijão e Milho: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/bolinho-arroz.jpg" type="image/jpeg" length="0"/>
+      <title>Caldo de Mocotó Tradicional com Cheiro-Verde</title>
+      <link>https://querorango.com/receitas/regional/caldo-de-mocoto-tradicional-com-cheiro-verde/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/regional/caldo-de-mocoto-tradicional-com-cheiro-verde/</guid>
+      <description>Receita testada de Caldo de Mocotó Tradicional com Cheiro-Verde: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/caldo-verde.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Salada Morna de Quinoa com Aspargos Grelhados</title>
-      <link>https://querorango.com/receitas/saudavel/salada-morna-de-quinoa-com-aspargos-grelhados/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/saudavel/salada-morna-de-quinoa-com-aspargos-grelhados/</guid>
-      <description>Receita testada de Salada Morna de Quinoa com Aspargos Grelhados: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
+      <title>Lula à Dorê Crocante com Molho Tártaro</title>
+      <link>https://querorango.com/receitas/peixes/lula-dore-crocante-com-molho-tartaro/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/peixes/lula-dore-crocante-com-molho-tartaro/</guid>
+      <description>Receita testada de Lula à Dorê Crocante com Molho Tártaro: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/iscas-peixe.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Rabada com Agrião e Polenta na Pressão</title>
+      <link>https://querorango.com/receitas/pressao/rabada-com-agriao-e-polenta-na-pressao/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/pressao/rabada-com-agriao-e-polenta-na-pressao/</guid>
+      <description>Receita testada de Rabada com Agrião e Polenta na Pressão: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/rabada.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Croquete Holandês de Carne Moída Suave</title>
+      <link>https://querorango.com/receitas/carne-moida/croquete-holandes-de-carne-moida-suave/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/carne-moida/croquete-holandes-de-carne-moida-suave/</guid>
+      <description>Receita testada de Croquete Holandês de Carne Moída Suave: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/croquete.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Capeletti em Brodo Aromático de Ervas</title>
+      <link>https://querorango.com/receitas/massas/capeletti-em-brodo-aromatico-de-ervas/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/massas/capeletti-em-brodo-aromatico-de-ervas/</guid>
+      <description>Receita testada de Capeletti em Brodo Aromático de Ervas: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/sopa-capeletti.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Rolinho de Frango com Bacon e Queijo</title>
+      <link>https://querorango.com/receitas/frango/rolinho-de-frango-com-bacon-e-queijo/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/frango/rolinho-de-frango-com-bacon-e-queijo/</guid>
+      <description>Receita testada de Rolinho de Frango com Bacon e Queijo: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/peito-recheado.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Croissant Prensado Caramelizado Crocante</title>
+      <link>https://querorango.com/receitas/virais/croissant-prensado-caramelizado-crocante/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/virais/croissant-prensado-caramelizado-crocante/</guid>
+      <description>Receita testada de Croissant Prensado Caramelizado Crocante: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/croissant.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pão de Hambúrguer Artesanal com Gergelim</title>
+      <link>https://querorango.com/receitas/paes/pao-de-hamburguer-artesanal-com-gergelim/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/paes/pao-de-hamburguer-artesanal-com-gergelim/</guid>
+      <description>Receita testada de Pão de Hambúrguer Artesanal com Gergelim: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/croissant.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Brigadeiro de Pistache com Chocolate Branco</title>
+      <link>https://querorango.com/receitas/sobremesas/brigadeiro-de-pistache-com-chocolate-branco/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/sobremesas/brigadeiro-de-pistache-com-chocolate-branco/</guid>
+      <description>Receita testada de Brigadeiro de Pistache com Chocolate Branco: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/brigadeiro.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Bolo de Amendoim com Cobertura de Paçoca</title>
+      <link>https://querorango.com/receitas/bolos/bolo-de-amendoim-com-cobertura-de-pacoca/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/bolos/bolo-de-amendoim-com-cobertura-de-pacoca/</guid>
+      <description>Receita testada de Bolo de Amendoim com Cobertura de Paçoca: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/bolo-cenoura.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Batata Doce Assada com Manteiga e Sal</title>
+      <link>https://querorango.com/receitas/economicas/batata-doce-assada-com-manteiga-e-sal/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/economicas/batata-doce-assada-com-manteiga-e-sal/</guid>
+      <description>Receita testada de Batata Doce Assada com Manteiga e Sal: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/legumes-assados.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Bowl de Frutas Vermelhas com Sementes de Girassol</title>
+      <link>https://querorango.com/receitas/saudavel/bowl-de-frutas-vermelhas-com-sementes-de-girassol/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/saudavel/bowl-de-frutas-vermelhas-com-sementes-de-girassol/</guid>
+      <description>Receita testada de Bowl de Frutas Vermelhas com Sementes de Girassol: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/legumes-assados.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Filé de Tilápia com Purê de Ervilhas</title>
+      <link>https://querorango.com/receitas/marmitas/file-de-tilapia-com-pure-de-ervilhas/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/marmitas/file-de-tilapia-com-pure-de-ervilhas/</guid>
+      <description>Receita testada de Filé de Tilápia com Purê de Ervilhas: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/peixe-grelhado.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Tostex Especial com Queijo Meia Cura</title>
+      <link>https://querorango.com/receitas/rapidas/tostex-especial-com-queijo-meia-cura/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/rapidas/tostex-especial-com-queijo-meia-cura/</guid>
+      <description>Receita testada de Tostex Especial com Queijo Meia Cura: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/pao-integral.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Vaca Atolada com Costela Bovina e Aipim</title>
+      <link>https://querorango.com/receitas/almoco/vaca-atolada-com-costela-bovina-e-aipim/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/almoco/vaca-atolada-com-costela-bovina-e-aipim/</guid>
+      <description>Receita testada de Vaca Atolada com Costela Bovina e Aipim: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/costela.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Queijo Coalho Grelhado com Melaço</title>
+      <link>https://querorango.com/receitas/air-fryer/queijo-coalho-grelhado-com-melaco/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/air-fryer/queijo-coalho-grelhado-com-melaco/</guid>
+      <description>Receita testada de Queijo Coalho Grelhado com Melaço: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/frango-passarinho.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Cestinha de Ovos com Bacon no Forno</title>
+      <link>https://querorango.com/receitas/cafe-da-manha/cestinha-de-ovos-com-bacon-no-forno/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/cafe-da-manha/cestinha-de-ovos-com-bacon-no-forno/</guid>
+      <description>Receita testada de Cestinha de Ovos com Bacon no Forno: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
       <enclosure url="/assets/recipes/panqueca-americana.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Frango com Quiabo e Molho Rústico</title>
-      <link>https://querorango.com/receitas/marmitas/frango-com-quiabo-e-molho-rustico/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/marmitas/frango-com-quiabo-e-molho-rustico/</guid>
-      <description>Receita testada de Frango com Quiabo e Molho Rústico: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/rocambole-carne.jpg" type="image/jpeg" length="0"/>
+      <title>Risoto de Cogumelos Shimeji com Alho-Poró</title>
+      <link>https://querorango.com/receitas/vegetarianas/risoto-de-cogumelos-shimeji-com-alho-poro/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/vegetarianas/risoto-de-cogumelos-shimeji-com-alho-poro/</guid>
+      <description>Receita testada de Risoto de Cogumelos Shimeji com Alho-Poró: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/risoto.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Frittata Rápida de Espinafre com Ricota</title>
-      <link>https://querorango.com/receitas/rapidas/frittata-rapida-de-espinafre-com-ricota/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/rapidas/frittata-rapida-de-espinafre-com-ricota/</guid>
-      <description>Receita testada de Frittata Rápida de Espinafre com Ricota: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&amp;q=80" type="image/jpeg" length="0"/>
+      <title>Muffin Salgado Sem Glúten com Espinafre</title>
+      <link>https://querorango.com/receitas/sem-gluten/muffin-salgado-sem-gluten-com-espinafre/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/sem-gluten/muffin-salgado-sem-gluten-com-espinafre/</guid>
+      <description>Receita testada de Muffin Salgado Sem Glúten com Espinafre: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/pao-de-queijo.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Picadinho Carioca com Banana da Terra e Ovo</title>
-      <link>https://querorango.com/receitas/almoco/picadinho-carioca-com-banana-da-terra-e-ovo/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/almoco/picadinho-carioca-com-banana-da-terra-e-ovo/</guid>
-      <description>Receita testada de Picadinho Carioca com Banana da Terra e Ovo: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="/assets/recipes/parmegiana.jpg" type="image/jpeg" length="0"/>
+      <title>Minestrone Tradicional Italiano com Macarrão</title>
+      <link>https://querorango.com/receitas/sopas/minestrone-tradicional-italiano-com-macarrao/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/sopas/minestrone-tradicional-italiano-com-macarrao/</guid>
+      <description>Receita testada de Minestrone Tradicional Italiano com Macarrão: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/macarrao-alho-oleo.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Mandioca Frita Crocante por Fora e Macia</title>
-      <link>https://querorango.com/receitas/air-fryer/mandioca-frita-crocante-por-fora-e-macia/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/air-fryer/mandioca-frita-crocante-por-fora-e-macia/</guid>
-      <description>Receita testada de Mandioca Frita Crocante por Fora e Macia: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&amp;q=80" type="image/jpeg" length="0"/>
+      <title>Croquete de Mandioca com Carne Moída</title>
+      <link>https://querorango.com/receitas/lanches/croquete-de-mandioca-com-carne-moida/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/lanches/croquete-de-mandioca-com-carne-moida/</guid>
+      <description>Receita testada de Croquete de Mandioca com Carne Moída: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/croquete.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Ovos Benedict com Molho Holandês Caseiro</title>
-      <link>https://querorango.com/receitas/cafe-da-manha/ovos-benedict-com-molho-holandes-caseiro/</link>
-      <guid isPermaLink="true">https://querorango.com/receitas/cafe-da-manha/ovos-benedict-com-molho-holandes-caseiro/</guid>
-      <description>Receita testada de Ovos Benedict com Molho Holandês Caseiro: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
-      <pubDate>Sat, 28 Nov 2026 17:28:53 -0300</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&amp;q=80" type="image/jpeg" length="0"/>
+      <title>Barreado Paranaense Cozido em Panela Selada</title>
+      <link>https://querorango.com/receitas/regional/barreado-paranaense-cozido-em-panela-selada/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/regional/barreado-paranaense-cozido-em-panela-selada/</guid>
+      <description>Receita testada de Barreado Paranaense Cozido em Panela Selada: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/baiao-de-dois.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Arroz de Marisco com Açafrão e Coentro</title>
+      <link>https://querorango.com/receitas/peixes/arroz-de-marisco-com-acafrao-e-coentro/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/peixes/arroz-de-marisco-com-acafrao-e-coentro/</guid>
+      <description>Receita testada de Arroz de Marisco com Açafrão e Coentro: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/moqueca.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Frango Caipira Inteiro com Açafrão</title>
+      <link>https://querorango.com/receitas/pressao/frango-caipira-inteiro-com-acafrao/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/pressao/frango-caipira-inteiro-com-acafrao/</guid>
+      <description>Receita testada de Frango Caipira Inteiro com Açafrão: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/peito-recheado.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pastelão Assado de Carne Moída com Azeitonas</title>
+      <link>https://querorango.com/receitas/carne-moida/pastelao-assado-de-carne-moida-com-azeitonas/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/carne-moida/pastelao-assado-de-carne-moida-com-azeitonas/</guid>
+      <description>Receita testada de Pastelão Assado de Carne Moída com Azeitonas: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/pastel.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Fettuccine com Cogumelos Trufados e Parmesão</title>
+      <link>https://querorango.com/receitas/massas/fettuccine-com-cogumelos-trufados-e-parmesao/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/massas/fettuccine-com-cogumelos-trufados-e-parmesao/</guid>
+      <description>Receita testada de Fettuccine com Cogumelos Trufados e Parmesão: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/fettuccine-alfredo.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Frango Recheado com Farofa de Miúdos</title>
+      <link>https://querorango.com/receitas/frango/frango-recheado-com-farofa-de-miudos/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/frango/frango-recheado-com-farofa-de-miudos/</guid>
+      <description>Receita testada de Frango Recheado com Farofa de Miúdos: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/peito-recheado.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Cookies Recheados com Brigadeiro de Pistache</title>
+      <link>https://querorango.com/receitas/virais/cookies-recheados-com-brigadeiro-de-pistache/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/virais/cookies-recheados-com-brigadeiro-de-pistache/</guid>
+      <description>Receita testada de Cookies Recheados com Brigadeiro de Pistache: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/brigadeiro.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Focaccia de Tomate Cereja com Alecrim e Sal Grosso</title>
+      <link>https://querorango.com/receitas/paes/focaccia-de-tomate-cereja-com-alecrim-e-sal-grosso/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/paes/focaccia-de-tomate-cereja-com-alecrim-e-sal-grosso/</guid>
+      <description>Receita testada de Focaccia de Tomate Cereja com Alecrim e Sal Grosso: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/focaccia.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Gelatina Cremosa de Morango com Nata</title>
+      <link>https://querorango.com/receitas/sobremesas/gelatina-cremosa-de-morango-com-nata/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/sobremesas/gelatina-cremosa-de-morango-com-nata/</guid>
+      <description>Receita testada de Gelatina Cremosa de Morango com Nata: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/gelatina-mosaico.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Bolo Mármore com Gotas de Chocolate</title>
+      <link>https://querorango.com/receitas/bolos/bolo-marmore-com-gotas-de-chocolate/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/bolos/bolo-marmore-com-gotas-de-chocolate/</guid>
+      <description>Receita testada de Bolo Mármore com Gotas de Chocolate: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:11 -0300</pubDate>
+      <enclosure url="/assets/recipes/bolo-cenoura.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Torta de Legumes de Liquidificador Fácil</title>
+      <link>https://querorango.com/receitas/economicas/torta-de-legumes-de-liquidificador-facil/</link>
+      <guid isPermaLink="true">https://querorango.com/receitas/economicas/torta-de-legumes-de-liquidificador-facil/</guid>
+      <description>Receita testada de Torta de Legumes de Liquidificador Fácil: passo a passo prático, ingredientes na medida e modo de preparo infalível.</description>
+      <pubDate>Sun, 29 Nov 2026 14:15:10 -0300</pubDate>
+      <enclosure url="/assets/recipes/arroz-carreteiro.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
