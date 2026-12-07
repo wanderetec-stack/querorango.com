@@ -189,6 +189,26 @@ def replace_shelf_grid(html, comment_marker, new_cards_html):
             pos = next_close + 6
     return html
 
+def select_diverse_recipes(recipes, qty):
+    """Seleciona até `qty` receitas garantindo que nenhuma foto se repita na mesma prateleira."""
+    selected = []
+    used_imgs = set()
+    leftovers = []
+    for r in recipes:
+        if r["img"] not in used_imgs:
+            selected.append(r)
+            used_imgs.add(r["img"])
+            if len(selected) >= qty:
+                return selected
+        else:
+            leftovers.append(r)
+    for r in leftovers:
+        if len(selected) >= qty:
+            break
+        selected.append(r)
+    return selected
+
+
 def sync_home(all_recipes, by_cat):
     home_file = os.path.join(BASE_DIR, "index.html")
     if not os.path.exists(home_file):
@@ -214,8 +234,8 @@ def sync_home(all_recipes, by_cat):
             html
         )
 
-    # 2. Atualizar Últimas Receitas Publicadas (8 mais recentes)
-    latest_cards = "\n".join(render_standard_card(r, f"🆕 {today_br}") for r in all_recipes[:8])
+    # 2. Atualizar Últimas Receitas Publicadas (8 mais recentes com fotos variadas)
+    latest_cards = "\n".join(render_standard_card(r, f"🆕 {today_br}") for r in select_diverse_recipes(all_recipes, 8))
     latest_block = f'''<!-- LATEST_RECIPES_START -->
     <div class="section-header mt-4">
       <div>
@@ -239,14 +259,13 @@ def sync_home(all_recipes, by_cat):
             flags=re.S
         )
 
-    # 3. Atualizar Vitrine Especial: Comida de Boteco (6 receitas mais recentes/rotacionadas)
+    # 3. Atualizar Vitrine Especial: Comida de Boteco (6 receitas com fotos variadas)
     boteco_list = by_cat.get("boteco", [])
     if boteco_list:
-        # Pega as 6 mais recentes de boteco
-        boteco_cards = "\n".join(render_boteco_card(r) for r in boteco_list[:6])
+        boteco_cards = "\n".join(render_boteco_card(r) for r in select_diverse_recipes(boteco_list, 6))
         html = replace_shelf_grid(html, "<!-- Vitrine Especial: Comida de Boteco (300 Receitas) -->", boteco_cards)
 
-    # 4. Atualizar Prateleiras 1 a 5 com as receitas mais recentes de cada categoria
+    # 4. Atualizar Prateleiras 1 a 5 com as receitas mais recentes de cada categoria (sem repetir fotos)
     shelves = [
         ("<!-- Prateleira 1: Em Alta na Air Fryer -->", "air-fryer", 4),
         ("<!-- Prateleira 2: Sem Tempo? Rápidas em 15 Minutos -->", "rapidas", 4),
@@ -257,7 +276,7 @@ def sync_home(all_recipes, by_cat):
     for marker, cat_slug, qty in shelves:
         cat_list = by_cat.get(cat_slug, [])
         if cat_list:
-            cards = "\n".join(render_standard_card(r) for r in cat_list[:qty])
+            cards = "\n".join(render_standard_card(r) for r in select_diverse_recipes(cat_list, qty))
             html = replace_shelf_grid(html, marker, cards)
 
     with open(home_file, "w", encoding="utf-8") as f:

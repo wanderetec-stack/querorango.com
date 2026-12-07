@@ -257,7 +257,7 @@
     "secondary_ingredient": "com recheio de doce de leite e e cobertura de chantilly",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-fuba.jpg"
+    "image_url": "/assets/recipes/bolo-maca.jpg"
   },
   {
     "category_slug": "almoco",
@@ -487,7 +487,7 @@
     "secondary_ingredient": "com recheio de brigadeiro e e amêndoas laminadas",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-fuba.jpg"
+    "image_url": "/assets/recipes/bolo-laranja.jpg"
   },
   {
     "category_slug": "sopas",
@@ -777,7 +777,7 @@
     "secondary_ingredient": "na air fryer com azeite e alecrim e e chimichurri fresco",
     "cook_time": "20 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/frango-passarinho.jpg"
+    "image_url": "/assets/recipes/boteco/dadinho-tapioca.jpg"
   },
   {
     "category_slug": "sobremesas",
