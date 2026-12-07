@@ -40,10 +40,6 @@ KEYWORD_RULES = [
     (["bolo red velvet"], "/assets/recipes/torta-holandesa.jpg"),
     (["bolo de tapioca"], "/assets/recipes/bolo-fuba.jpg"),
     (["bolo"], "/assets/recipes/bolo-fuba.jpg"),
-    (["banana-da-terra"], "/assets/recipes/bolo-banana.jpg"),
-    (["banana da terra"], "/assets/recipes/bolo-banana.jpg"),
-    (["banana"], "/assets/recipes/bolo-banana.jpg"),
-    (["queijo coalho"], "/assets/recipes/boteco/dadinho-tapioca.jpg"),
     (["sorvete"], "/assets/recipes/mousse-chocolate.jpg"),
     (["pudim"], "/assets/recipes/pudim.jpg"),
     (["manjar"], "/assets/recipes/pudim.jpg"),
@@ -144,6 +140,14 @@ KEYWORD_RULES = [
     (["vongole"], "/assets/recipes/ceviche.jpg"),
     (["marisco"], "/assets/recipes/moqueca.jpg"),
     (["peixe"], "/assets/recipes/peixe-assado.jpg"),
+
+    # --- PRATOS PRINCIPAIS PRIORITÁRIOS (nunca podem ser sequestrados por temperos) ---
+    (["feijoada"], "/assets/recipes/feijoada.jpg"),
+    (["bobo"], "/assets/recipes/bobo-camarao.jpg"),
+    (["pastel"], "/assets/recipes/pastel.jpg"),
+    (["tulipa"], "/assets/recipes/frango-passarinho.jpg"),
+    (["coxinha da asa"], "/assets/recipes/frango-passarinho.jpg"),
+    (["coxinhas da asa"], "/assets/recipes/frango-passarinho.jpg"),
 
     # --- MASSAS & RISOTOS ---
     (["lasanha"], "/assets/recipes/lasanha.jpg"),
@@ -267,6 +271,9 @@ KEYWORD_RULES = [
     (["abobora"], "/assets/recipes/creme-abobora.jpg"),
     (["abobrinha"], "/assets/recipes/legumes-assados.jpg"),
     (["repolho"], "/assets/recipes/legumes-assados.jpg"),
+    (["banana-da-terra"], "/assets/recipes/farofa.jpg"),
+    (["banana da terra"], "/assets/recipes/farofa.jpg"),
+    (["queijo coalho"], "/assets/recipes/boteco/dadinho-tapioca.jpg"),
     (["cogumelo"], "/assets/recipes/risoto.jpg"),
     (["shimeji"], "/assets/recipes/risoto.jpg"),
     (["arroz"], "/assets/recipes/arroz-carreteiro.jpg"),
