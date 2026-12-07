@@ -34,6 +34,10 @@ KEYWORD_RULES = [
     (["bolo", "iogurte"], "/assets/recipes/bolo-limao.jpg"),
     (["bolo", "mesclado"], "/assets/recipes/bolo-cenoura.jpg"),
     (["bolo", "caneca"], "/assets/recipes/bolo-cenoura.jpg"),
+    (["bolo red velvet"], "/assets/recipes/torta-holandesa.jpg"),
+    (["bolo de tapioca"], "/assets/recipes/bolo-fuba.jpg"),
+    (["bolo"], "/assets/recipes/bolo-fuba.jpg"),
+    (["sorvete"], "/assets/recipes/mousse-chocolate.jpg"),
     (["pudim"], "/assets/recipes/pudim.jpg"),
     (["manjar"], "/assets/recipes/pudim.jpg"),
     (["quindim"], "/assets/recipes/quindim.jpg"),
@@ -74,7 +78,10 @@ KEYWORD_RULES = [
     (["pao", "forma"], "/assets/recipes/pao-integral.jpg"),
     (["pao", "integral"], "/assets/recipes/pao-integral.jpg"),
     (["pao", "cebola"], "/assets/recipes/focaccia.jpg"),
+    (["pao", "abobora"], "/assets/recipes/pao-frances.jpg"),
     (["pao sovado"], "/assets/recipes/pao-frances.jpg"),
+    (["baguete"], "/assets/recipes/pao-frances.jpg"),
+    (["ciabatta"], "/assets/recipes/focaccia.jpg"),
     (["focaccia"], "/assets/recipes/focaccia.jpg"),
     (["croissant"], "/assets/recipes/croissant.jpg"),
     (["brioche"], "/assets/recipes/croissant.jpg"),
@@ -205,6 +212,7 @@ KEYWORD_RULES = [
     (["chili"], "/assets/recipes/chili.jpg"),
     (["picadillo"], "/assets/recipes/carne-panela.jpg"),
     (["picadinho"], "/assets/recipes/carne-panela.jpg"),
+    (["ossobuco"], "/assets/recipes/carne-panela.jpg"),
     (["carne de panela"], "/assets/recipes/carne-panela.jpg"),
     (["acem"], "/assets/recipes/carne-panela.jpg"),
     (["musculo"], "/assets/recipes/carne-panela.jpg"),
@@ -296,13 +304,28 @@ def _kw_in_text(kw, haystack):
         return re.search(r"\b" + re.escape(k) + r"\b", haystack) is not None
     return re.search(r"\b" + re.escape(k), haystack) is not None
 
+def _extract_primary_dish(title):
+    """Extrai a parte principal do título (antes de recheios, coberturas e acompanhamentos)."""
+    t = _norm(title)
+    parts = re.split(r"\b(?:com|rechead[oa]s?|cobert[oa]s?|acompanhad[oa]s?|servid[oa]s?|para|sobre)\b", t, maxsplit=1)
+    return parts[0].strip() if parts else t
+
 def match_recipe_image(title, cat_slug="", main_ingredient=""):
-    """Retorna o caminho /assets/recipes/... mais fiel ao prato, garantido que existe no disco."""
+    """Retorna o caminho /assets/recipes/... mais fiel ao prato principal, garantido que existe no disco."""
+    primary = _extract_primary_dish(title)
+    # 1. Prioridade máxima: casa o prato principal (antes de 'com', 'recheado', 'para', etc.)
+    for keywords, img_path in KEYWORD_RULES:
+        if all(_kw_in_text(kw, primary) for kw in keywords):
+            if _verify_exists(img_path):
+                return img_path
+
+    # 2. Fallback: casa título completo + ingrediente principal
     haystack = _norm(f"{title} {main_ingredient}")
     for keywords, img_path in KEYWORD_RULES:
         if all(_kw_in_text(kw, haystack) for kw in keywords):
             if _verify_exists(img_path):
                 return img_path
+
     fb = CATEGORY_FALLBACKS.get(cat_slug, "/assets/recipes/carne-panela.jpg")
     if _verify_exists(fb):
         return fb

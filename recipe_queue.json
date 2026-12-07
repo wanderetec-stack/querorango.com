@@ -87,7 +87,7 @@
     "secondary_ingredient": "ensopada lentamente e com vinagrete clássico",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/ceviche.jpg"
+    "image_url": "/assets/recipes/costela.jpg"
   },
   {
     "category_slug": "sopas",
@@ -257,7 +257,7 @@
     "secondary_ingredient": "com recheio de doce de leite e e cobertura de chantilly",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/doce-leite.jpg"
+    "image_url": "/assets/recipes/bolo-fuba.jpg"
   },
   {
     "category_slug": "almoco",
@@ -377,7 +377,7 @@
     "secondary_ingredient": "ensopada lentamente e com cogumelos salteados",
     "cook_time": "35 min",
     "prep_time": "15 min",
-    "image_url": "/assets/recipes/risoto.jpg"
+    "image_url": "/assets/recipes/carne-panela.jpg"
   },
   {
     "category_slug": "vegetarianas",
@@ -417,7 +417,7 @@
     "secondary_ingredient": "com cogumelos salteados e e molho de iogurte",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/granola.jpg"
+    "image_url": "/assets/recipes/hasselback.jpg"
   },
   {
     "category_slug": "boteco",
@@ -487,7 +487,7 @@
     "secondary_ingredient": "com recheio de brigadeiro e e amêndoas laminadas",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/brigadeiro.jpg"
+    "image_url": "/assets/recipes/bolo-fuba.jpg"
   },
   {
     "category_slug": "sopas",
@@ -617,7 +617,7 @@
     "secondary_ingredient": "com tofu grelhado e e molho de iogurte",
     "cook_time": "15 min",
     "prep_time": "10 min",
-    "image_url": "/assets/recipes/granola.jpg"
+    "image_url": "/assets/recipes/cuscuz.jpg"
   },
   {
     "category_slug": "saudavel",
@@ -717,7 +717,7 @@
     "secondary_ingredient": "com recheio de pistache e e merengue suíço",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-fuba.jpg"
   },
   {
     "category_slug": "sobremesas",
@@ -837,7 +837,7 @@
     "secondary_ingredient": "com recheio de café e e merengue suíço",
     "cook_time": "40 min",
     "prep_time": "20 min",
-    "image_url": "/assets/recipes/bolo-cenoura.jpg"
+    "image_url": "/assets/recipes/bolo-fuba.jpg"
   },
   {
     "category_slug": "saudavel",

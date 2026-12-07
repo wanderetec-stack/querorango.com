@@ -1,9 +1,9 @@
-name: Publicador Automatico de Receitas Quero Rango (100 por dia)
+name: Publicador Automatico de Receitas Quero Rango (Pausado para AdSense)
 
 on:
-  schedule:
-    # Roda 1 vez por dia às 09:00 UTC (06:00 BRT) publicando 100 receitas novas e únicas
-    - cron: '0 9 * * *'
+  # Pausado temporariamente ate aprovacao do Google AdSense (evitar publicacao em massa)
+  # schedule:
+  #   - cron: '0 9 * * *'
   workflow_dispatch:
 
 permissions:
