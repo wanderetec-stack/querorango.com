@@ -83,7 +83,14 @@ def build_all_recipes_page():
       border-color: var(--primary);
     }}
   </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5575925223608867" crossorigin="anonymous"></script>\n</head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5575925223608867" crossorigin="anonymous"></script>\n  <!-- Google Tag (GTM-54NJGM6C) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-54NJGM6C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+  </script>
+</head>
 <body>
   <header class="site-header">
     <div class="scroll-progress"></div>
