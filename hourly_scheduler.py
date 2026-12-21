@@ -22,6 +22,7 @@ except Exception:
 from build_catalog import build_article_text
 from generator import save_recipe
 from image_matcher import match_recipe_image
+from culinary_templates import build_coherent_recipe_parts
 try:
     from pexels_fetcher import PexelsPool
     _PEXELS_POOL = PexelsPool()
@@ -340,57 +341,9 @@ def build_recipe_object(item):
     total_mins = cook_mins + prep_mins
 
     article_html = build_article_text(title, cat_slug, main_ing, sec_ing)
-
-    # Lógica Culinária Real por Categoria
-    if cat_slug in ["bolos", "sobremesas", "virais"]:
-        ingredients = [
-            {"amount": "3", "unit": "unidades", "name": "de ovos grandes"},
-            {"amount": "2", "unit": "xícaras", "name": "de farinha de trigo peneirada"},
-            {"amount": "1 e 1/2", "unit": "xícara", "name": "de açúcar cristal ou refinado"},
-            {"amount": "1/2", "unit": "xícara", "name": "de " + sec_ing},
-            {"amount": "1", "unit": "porção especial", "name": "de " + main_ing},
-            {"amount": "1", "unit": "colher de sopa", "name": "de fermento químico em pó"}
-        ]
-        steps = [
-            {"text": "Bata os ovos com o açúcar por 3 minutos até formar um creme fofo e claro.", "timer_minutes": 3, "timer_label": "Bater Ovos"},
-            {"text": "Acrescente a farinha peneirada alternando com " + sec_ing + " e misture suavemente.", "timer_minutes": 0},
-            {"text": "Incorpore " + main_ing + " delicadamente e finalize com o fermento em pó.", "timer_minutes": 0},
-            {"text": "Despeje na forma untada e asse a 180°C por cerca de " + str(cook_mins) + " minutos até passar no teste do palito.", "timer_minutes": cook_mins, "timer_label": "Forno a 180°C"},
-            {"text": "Deixe amornar por 10 minutos antes de desenformar e servir.", "timer_minutes": 10, "timer_label": "Amornar"}
-        ]
-    elif cat_slug in ["sopas", "pressao"]:
-        ingredients = [
-            {"amount": "600", "unit": "g", "name": "de " + main_ing + " em pedaços"},
-            {"amount": "2", "unit": "unidades", "name": "de " + sec_ing + " picadinhas"},
-            {"amount": "3", "unit": "dentes", "name": "de alho amassados"},
-            {"amount": "1", "unit": "unidade", "name": "de cebola grande picada"},
-            {"amount": "2", "unit": "colheres de sopa", "name": "de azeite de oliva"},
-            {"amount": "1", "unit": "colher de chá", "name": "de sal e pimenta-do-reino moída"},
-            {"amount": "1,5", "unit": "litro", "name": "de água fervente ou caldo aromático"}
-        ]
-        steps = [
-            {"text": "Aqueça o azeite na panela e doure o alho e a cebola por 3 minutos.", "timer_minutes": 3, "timer_label": "Refogar"},
-            {"text": "Junte " + main_ing + " e doure bem para concentrar todos os sabores.", "timer_minutes": 5, "timer_label": "Dourar"},
-            {"text": "Adicione " + sec_ing + " e cubra com o caldo fervente temperado com sal e pimenta.", "timer_minutes": 0},
-            {"text": "Tampe e cozinhe por " + str(cook_mins) + " minutos até os ingredientes ficarem macios e aveludados.", "timer_minutes": cook_mins, "timer_label": "Cozimento"},
-            {"text": "Finalize com cheiro-verde fresco e sirva bem fumegante.", "timer_minutes": 0}
-        ]
-    else:
-        # Pratos Salgados, Carnes, Aves, Peixes, Air Fryer, Massas
-        ingredients = [
-            {"amount": "600", "unit": "g", "name": "de " + main_ing + " selecionados"},
-            {"amount": "2", "unit": "colheres", "name": "de " + sec_ing},
-            {"amount": "3", "unit": "dentes", "name": "de alho picadinhos"},
-            {"amount": "2", "unit": "colheres de sopa", "name": "de azeite de oliva extravirgem"},
-            {"amount": "1", "unit": "colher de chá", "name": "de sal marinho e ervas frescas a gosto"},
-            {"amount": "1", "unit": "unidade", "name": "de limão espremido ou cheiro-verde"}
-        ]
-        steps = [
-            {"text": "Higienize e corte " + main_ing + ". Marine com alho, sal, azeite e " + sec_ing + " por 15 minutos.", "timer_minutes": 15, "timer_label": "Marinada"},
-            {"text": "Inicie o cozimento em fogo médio-alto selando os alimentos por 5 minutos.", "timer_minutes": 5, "timer_label": "Selar"},
-            {"text": "Cozinhe ou asse por " + str(cook_mins) + " minutos até atingir o ponto dourado e suculento.", "timer_minutes": cook_mins, "timer_label": "Cozimento Principal"},
-            {"text": "Deixe descansar por 3 minutos para redistribuir os sucos antes de servir.", "timer_minutes": 3, "timer_label": "Descanso"}
-        ]
+    ingredients, steps, faq_list = build_coherent_recipe_parts(
+        title, cat_slug=cat_slug, main_ing=main_ing, sec_ing=sec_ing, cook_mins=cook_mins, slug=slug
+    )
 
     return {
         "category_slug": cat_slug, "title": title, "slug": slug,
@@ -402,10 +355,7 @@ def build_recipe_object(item):
         "image_url": image_url,
         "ingredients": ingredients,
         "steps": steps,
-        "faq": [
-            {"q": "Qual o segredo para o ponto perfeito?", "a": "Respeitar o tempo de pré-aquecimento e o descanso final antes de servir."},
-            {"q": "Posso congelar as sobras?", "a": "Sim! Guarde em pote hermético no freezer por até 60 dias."}
-        ],
+        "faq": faq_list,
         "article_html": article_html
     }
 

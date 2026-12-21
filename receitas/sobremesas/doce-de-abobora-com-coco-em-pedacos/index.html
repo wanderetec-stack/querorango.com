@@ -46,7 +46,7 @@
       "ratingValue": "4.9",
       "reviewCount": "310"
     },
-    "recipeIngredient": ["3 unidades de ovos grandes", "2 xícaras de farinha de trigo peneirada", "1 e 1/2 xícara de açúcar cristal ou refinado", "1/2 xícara de açúcar cristal, cravo e coco", "1 porção especial de abóbora de pescoço em cubos", "1 colher de sopa de fermento químico em pó"],
+    "recipeIngredient": ["600 g de Doce de Abóbora em cubos ou pedaços", "200 g de Coco em Pedaços", "1 unidade de cebola grande e 3 dentes de alho picados", "2 colheres de sopa de azeite de oliva", "1,2 litro de água fervente ou caldo caseiro", "1 colher de chá de sal, pimenta e cheiro-verde"],
     "recipeInstructions": [{"@type": "HowToStep", "name": "Passo 1", "text": "Bata os ovos com o açúcar por 3 minutos até formar um creme fofo e claro."}, {"@type": "HowToStep", "name": "Passo 2", "text": "Acrescente a farinha peneirada alternando com açúcar cristal, cravo e coco e misture suavemente."}, {"@type": "HowToStep", "name": "Passo 3", "text": "Incorpore abóbora de pescoço em cubos delicadamente e finalize com o fermento em pó."}, {"@type": "HowToStep", "name": "Passo 4", "text": "Despeje na forma untada e asse a 180°C por cerca de 45 minutos até passar no teste do palito."}, {"@type": "HowToStep", "name": "Passo 5", "text": "Deixe amornar por 10 minutos antes de desenformar e servir."}]
   }
   </script>
@@ -190,7 +190,7 @@
         <!-- Barra de Progresso do Checklist -->
         <div style="background: var(--bg-card); border: 1px solid var(--border); padding: 1rem 1.5rem; border-radius: var(--radius); margin-bottom: 2rem;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong id="recipe-progress-text">0 de 5 passos concluídos</strong>
+            <strong id="recipe-progress-text">0 de 4 passos concluídos</strong>
             <button id="reset-checks" class="btn btn-ghost btn-sm" style="font-size: 0.75rem;">♻️ Limpar marcações</button>
           </div>
           <div style="width: 100%; height: 8px; background: var(--gray-2); border-radius: 4px; overflow: hidden;">
@@ -216,33 +216,33 @@
           <ul class="ingredient-list">
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="3" data-unit="unidades">3 unidades</span>
-              <span class="ingredient-text">de ovos grandes</span>
+              <span class="ingredient-amount" data-amount="600" data-unit="g">600 g</span>
+              <span class="ingredient-text">de Doce de Abóbora em cubos ou pedaços</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="2" data-unit="xícaras">2 xícaras</span>
-              <span class="ingredient-text">de farinha de trigo peneirada</span>
+              <span class="ingredient-amount" data-amount="200" data-unit="g">200 g</span>
+              <span class="ingredient-text">de Coco em Pedaços</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1 e 1/2" data-unit="xícara">1 e 1/2 xícara</span>
-              <span class="ingredient-text">de açúcar cristal ou refinado</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="unidade">1 unidade</span>
+              <span class="ingredient-text">de cebola grande e 3 dentes de alho picados</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1/2" data-unit="xícara">1/2 xícara</span>
-              <span class="ingredient-text">de açúcar cristal, cravo e coco</span>
+              <span class="ingredient-amount" data-amount="2" data-unit="colheres de sopa">2 colheres de sopa</span>
+              <span class="ingredient-text">de azeite de oliva</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="porção especial">1 porção especial</span>
-              <span class="ingredient-text">de abóbora de pescoço em cubos</span>
+              <span class="ingredient-amount" data-amount="1,2" data-unit="litro">1,2 litro</span>
+              <span class="ingredient-text">de água fervente ou caldo caseiro</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="colher de sopa">1 colher de sopa</span>
-              <span class="ingredient-text">de fermento químico em pó</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="colher de chá">1 colher de chá</span>
+              <span class="ingredient-text">de sal, pimenta e cheiro-verde</span>
             </li>
           </ul>
         </section>
@@ -260,34 +260,28 @@
             <div class="step-item">
               <div class="step-number">1</div>
               <div class="step-content">
-                <div class="step-text">Bata os ovos com o açúcar por 3 minutos até formar um creme fofo e claro.</div>
-                <button class="step-timer-btn" data-minutes="3" data-label="Bater Ovos">⏱ Iniciar Timer (3 min)</button>
+                <div class="step-text">Aqueça o azeite em panela funda e refogue a cebola e o alho por 3 minutos até perfumar.</div>
+                <button class="step-timer-btn" data-minutes="3" data-label="Refogar Base">⏱ Iniciar Timer (3 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">2</div>
               <div class="step-content">
-                <div class="step-text">Acrescente a farinha peneirada alternando com açúcar cristal, cravo e coco e misture suavemente.</div>
+                <div class="step-text">Adicione Doce de Abóbora e mexa por alguns minutos para pegar cor e sabor no fundo da panela.</div>
+                <button class="step-timer-btn" data-minutes="5" data-label="Selar">⏱ Iniciar Timer (5 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">3</div>
               <div class="step-content">
-                <div class="step-text">Incorpore abóbora de pescoço em cubos delicadamente e finalize com o fermento em pó.</div>
+                <div class="step-text">Junte Coco em Pedaços, cubra com o caldo quente e tempere com sal e pimenta.</div>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">4</div>
               <div class="step-content">
-                <div class="step-text">Despeje na forma untada e asse a 180°C por cerca de 45 minutos até passar no teste do palito.</div>
-                <button class="step-timer-btn" data-minutes="45" data-label="Forno a 180°C">⏱ Iniciar Timer (45 min)</button>
-              </div>
-            </div>
-            <div class="step-item">
-              <div class="step-number">5</div>
-              <div class="step-content">
-                <div class="step-text">Deixe amornar por 10 minutos antes de desenformar e servir.</div>
-                <button class="step-timer-btn" data-minutes="10" data-label="Amornar">⏱ Iniciar Timer (10 min)</button>
+                <div class="step-text">Cozinhe em fogo médio-baixo por 45 minutos até apurar o caldo e finalize com cheiro-verde.</div>
+                <button class="step-timer-btn" data-minutes="45" data-label="Apurar Caldo">⏱ Iniciar Timer (45 min)</button>
               </div>
             </div>
           </div>
@@ -358,20 +352,20 @@
           <h2 class="section-title mb-2">Dúvidas Frequentes da Receita (FAQ)</h2>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Qual o segredo para o ponto perfeito?</span>
+              <span>Como deixar o caldo mais encorpado naturalmente?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Respeitar o tempo de pré-aquecimento e o descanso final antes de servir.</div>
+              <div class="faq-answer-inner">Cozinhe com a panela semi-tampada nos últimos 10 minutos ou amasse parte dos legumes/grãos na própria panela.</div>
             </div>
           </div>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Posso congelar as sobras?</span>
+              <span>Pode congelar esse caldo?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Sim! Guarde em pote hermético no freezer por até 60 dias.</div>
+              <div class="faq-answer-inner">Sim, porções individuais duram até 90 dias no freezer em potes bem vedados.</div>
             </div>
           </div>
         </section>

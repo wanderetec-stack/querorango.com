@@ -46,7 +46,7 @@
       "ratingValue": "4.9",
       "reviewCount": "310"
     },
-    "recipeIngredient": ["3 unidades de ovos grandes", "2 xícaras de farinha de trigo peneirada", "1 e 1/2 xícara de açúcar cristal ou refinado", "1/2 xícara de com recheio de caramelo salgado e e glacê de limão", "1 porção especial de bolo de fubá", "1 colher de sopa de fermento químico em pó"],
+    "recipeIngredient": ["3 unidades de ovos em temperatura ambiente", "2 xícaras de farinha de trigo peneirada", "1 e 1/2 xícara de açúcar refinado ou demerara", "1/2 xícara de óleo vegetal ou manteiga derretida", "1 xícara de Recheio de Caramelo Salgado e Glacê de Limão", "1 colher de sopa de fermento químico em pó"],
     "recipeInstructions": [{"@type": "HowToStep", "name": "Passo 1", "text": "Bata os ovos com o açúcar por 3 minutos até formar um creme fofo e claro."}, {"@type": "HowToStep", "name": "Passo 2", "text": "Acrescente a farinha peneirada alternando com com recheio de caramelo salgado e e glacê de limão e misture suavemente."}, {"@type": "HowToStep", "name": "Passo 3", "text": "Incorpore bolo de fubá delicadamente e finalize com o fermento em pó."}, {"@type": "HowToStep", "name": "Passo 4", "text": "Despeje na forma untada e asse a 180°C por cerca de 40 minutos até passar no teste do palito."}, {"@type": "HowToStep", "name": "Passo 5", "text": "Deixe amornar por 10 minutos antes de desenformar e servir."}]
   }
   </script>
@@ -190,7 +190,7 @@
         <!-- Barra de Progresso do Checklist -->
         <div style="background: var(--bg-card); border: 1px solid var(--border); padding: 1rem 1.5rem; border-radius: var(--radius); margin-bottom: 2rem;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong id="recipe-progress-text">0 de 5 passos concluídos</strong>
+            <strong id="recipe-progress-text">0 de 4 passos concluídos</strong>
             <button id="reset-checks" class="btn btn-ghost btn-sm" style="font-size: 0.75rem;">♻️ Limpar marcações</button>
           </div>
           <div style="width: 100%; height: 8px; background: var(--gray-2); border-radius: 4px; overflow: hidden;">
@@ -217,7 +217,7 @@
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="3" data-unit="unidades">3 unidades</span>
-              <span class="ingredient-text">de ovos grandes</span>
+              <span class="ingredient-text">de ovos em temperatura ambiente</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
@@ -227,17 +227,17 @@
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="1 e 1/2" data-unit="xícara">1 e 1/2 xícara</span>
-              <span class="ingredient-text">de açúcar cristal ou refinado</span>
+              <span class="ingredient-text">de açúcar refinado ou demerara</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="1/2" data-unit="xícara">1/2 xícara</span>
-              <span class="ingredient-text">de com recheio de caramelo salgado e e glacê de limão</span>
+              <span class="ingredient-text">de óleo vegetal ou manteiga derretida</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="porção especial">1 porção especial</span>
-              <span class="ingredient-text">de bolo de fubá</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="xícara">1 xícara</span>
+              <span class="ingredient-text">de Recheio de Caramelo Salgado e Glacê de Limão</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
@@ -260,34 +260,27 @@
             <div class="step-item">
               <div class="step-number">1</div>
               <div class="step-content">
-                <div class="step-text">Bata os ovos com o açúcar por 3 minutos até formar um creme fofo e claro.</div>
-                <button class="step-timer-btn" data-minutes="3" data-label="Bater Ovos">⏱ Iniciar Timer (3 min)</button>
+                <div class="step-text">Pré-aqueça o forno a 180°C e unte uma forma média com manteiga e farinha.</div>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">2</div>
               <div class="step-content">
-                <div class="step-text">Acrescente a farinha peneirada alternando com com recheio de caramelo salgado e e glacê de limão e misture suavemente.</div>
+                <div class="step-text">Bata os ovos, o açúcar e a gordura por 3 minutos até formar um creme claro e fofo.</div>
+                <button class="step-timer-btn" data-minutes="3" data-label="Bater Base">⏱ Iniciar Timer (3 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">3</div>
               <div class="step-content">
-                <div class="step-text">Incorpore bolo de fubá delicadamente e finalize com o fermento em pó.</div>
+                <div class="step-text">Adicione a farinha peneirada alternando com Recheio de Caramelo Salgado e Glacê de Limão, misturando delicadamente, e incorpore o fermento por último.</div>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">4</div>
               <div class="step-content">
-                <div class="step-text">Despeje na forma untada e asse a 180°C por cerca de 40 minutos até passar no teste do palito.</div>
+                <div class="step-text">Asse em forno preaquecido a 180°C por cerca de 40 minutos até passar no teste do palito.</div>
                 <button class="step-timer-btn" data-minutes="40" data-label="Forno a 180°C">⏱ Iniciar Timer (40 min)</button>
-              </div>
-            </div>
-            <div class="step-item">
-              <div class="step-number">5</div>
-              <div class="step-content">
-                <div class="step-text">Deixe amornar por 10 minutos antes de desenformar e servir.</div>
-                <button class="step-timer-btn" data-minutes="10" data-label="Amornar">⏱ Iniciar Timer (10 min)</button>
               </div>
             </div>
           </div>
@@ -358,20 +351,20 @@
           <h2 class="section-title mb-2">Dúvidas Frequentes da Receita (FAQ)</h2>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Qual o segredo para o ponto perfeito?</span>
+              <span>Como evitar que o bolo sole no centro?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Respeitar o tempo de pré-aquecimento e o descanso final antes de servir.</div>
+              <div class="faq-answer-inner">Use ingredientes em temperatura ambiente, não bata demais após adicionar o fermento e evite abrir o forno nos primeiros 25 minutos.</div>
             </div>
           </div>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Posso congelar as sobras?</span>
+              <span>Posso congelar fatias prontas?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Sim! Guarde em pote hermético no freezer por até 60 dias.</div>
+              <div class="faq-answer-inner">Sim, embrulhe as fatias em filme plástico e congele por até 60 dias.</div>
             </div>
           </div>
         </section>

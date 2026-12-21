@@ -46,7 +46,7 @@
       "ratingValue": "4.9",
       "reviewCount": "235"
     },
-    "recipeIngredient": ["700 g de alcatra ou coxão mole em cubos pequenos", "2 unidades de batatas médias em cubos", "1 unidade de cenoura grande em cubos", "1 unidade de cebola picadinha", "4 dentes de alho picados", "2 colheres de sopa de extrato de tomate concentrado", "1/2 xícara de vinho tinto seco", "2 folhas de louro fresco", "3 colheres de sopa de azeite de oliva", "1 maço de cheiro-verde fresco picado"],
+    "recipeIngredient": ["500 g de Picadinho Carioca Tradicional", "2 colheres de sopa de Batata e Cenoura", "1 colher de sopa de azeite de oliva", "1 colher de chá de sal, páprica ou ervas secas"],
     "recipeInstructions": [{"@type": "HowToStep", "name": "Passo 1", "text": "Aqueça a panela com o azeite e doure os cubos de carne em fogo alto aos poucos sem juntar água."}, {"@type": "HowToStep", "name": "Passo 2", "text": "Adicione o alho, a cebola e o extrato de tomate. Refogue por 3 minutos até caramelizar o fundo."}, {"@type": "HowToStep", "name": "Passo 3", "text": "Despeje o vinho tinto para deglaçar o fundo da panela, soltando todo o sabor concentrado."}, {"@type": "HowToStep", "name": "Passo 4", "text": "Cubra com água quente, coloque o louro e cozinhe em fogo brando por 25 minutos até a carne amaciar."}, {"@type": "HowToStep", "name": "Passo 5", "text": "Junte a batata e a cenoura e cozinhe por mais 15 minutos até os legumes ficarem macios e o molho encorpar."}, {"@type": "HowToStep", "name": "Passo 6", "text": "Finalize com muito cheiro-verde e sirva com arroz branco soltinho, feijão e farofa crocante."}]
   }
   </script>
@@ -190,7 +190,7 @@
         <!-- Barra de Progresso do Checklist -->
         <div style="background: var(--bg-card); border: 1px solid var(--border); padding: 1rem 1.5rem; border-radius: var(--radius); margin-bottom: 2rem;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong id="recipe-progress-text">0 de 6 passos concluídos</strong>
+            <strong id="recipe-progress-text">0 de 4 passos concluídos</strong>
             <button id="reset-checks" class="btn btn-ghost btn-sm" style="font-size: 0.75rem;">♻️ Limpar marcações</button>
           </div>
           <div style="width: 100%; height: 8px; background: var(--gray-2); border-radius: 4px; overflow: hidden;">
@@ -216,53 +216,23 @@
           <ul class="ingredient-list">
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="700" data-unit="g">700 g</span>
-              <span class="ingredient-text">de alcatra ou coxão mole em cubos pequenos</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="2" data-unit="unidades">2 unidades</span>
-              <span class="ingredient-text">de batatas médias em cubos</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="unidade">1 unidade</span>
-              <span class="ingredient-text">de cenoura grande em cubos</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="unidade">1 unidade</span>
-              <span class="ingredient-text">de cebola picadinha</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="4" data-unit="dentes">4 dentes</span>
-              <span class="ingredient-text">de alho picados</span>
+              <span class="ingredient-amount" data-amount="500" data-unit="g">500 g</span>
+              <span class="ingredient-text">de Picadinho Carioca Tradicional</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="2" data-unit="colheres de sopa">2 colheres de sopa</span>
-              <span class="ingredient-text">de extrato de tomate concentrado</span>
+              <span class="ingredient-text">de Batata e Cenoura</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1/2" data-unit="xícara">1/2 xícara</span>
-              <span class="ingredient-text">de vinho tinto seco</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="2" data-unit="folhas">2 folhas</span>
-              <span class="ingredient-text">de louro fresco</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="3" data-unit="colheres de sopa">3 colheres de sopa</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="colher de sopa">1 colher de sopa</span>
               <span class="ingredient-text">de azeite de oliva</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="maço">1 maço</span>
-              <span class="ingredient-text">de cheiro-verde fresco picado</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="colher de chá">1 colher de chá</span>
+              <span class="ingredient-text">de sal, páprica ou ervas secas</span>
             </li>
           </ul>
         </section>
@@ -280,42 +250,27 @@
             <div class="step-item">
               <div class="step-number">1</div>
               <div class="step-content">
-                <div class="step-text">Aqueça a panela com o azeite e doure os cubos de carne em fogo alto aos poucos sem juntar água.</div>
-                <button class="step-timer-btn" data-minutes="8" data-label="Selar Carne">⏱ Iniciar Timer (8 min)</button>
+                <div class="step-text">Pré-aqueça a Air Fryer a 200°C por 4 minutos enquanto prepara os ingredientes.</div>
+                <button class="step-timer-btn" data-minutes="4" data-label="Pré-aquecer">⏱ Iniciar Timer (4 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">2</div>
               <div class="step-content">
-                <div class="step-text">Adicione o alho, a cebola e o extrato de tomate. Refogue por 3 minutos até caramelizar o fundo.</div>
-                <button class="step-timer-btn" data-minutes="3" data-label="Refogado Aromático">⏱ Iniciar Timer (3 min)</button>
+                <div class="step-text">Seque bem Picadinho Carioca Tradicional, tempere com azeite, sal e Batata e Cenoura misturando de maneira uniforme.</div>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">3</div>
               <div class="step-content">
-                <div class="step-text">Despeje o vinho tinto para deglaçar o fundo da panela, soltando todo o sabor concentrado.</div>
-                <button class="step-timer-btn" data-minutes="2" data-label="Deglaçar com Vinho">⏱ Iniciar Timer (2 min)</button>
+                <div class="step-text">Disponha no cesto sem empilhar e asse por 40 minutos, agitando ou virando na metade do tempo.</div>
+                <button class="step-timer-btn" data-minutes="40" data-label="Air Fryer 200°C">⏱ Iniciar Timer (40 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">4</div>
               <div class="step-content">
-                <div class="step-text">Cubra com água quente, coloque o louro e cozinhe em fogo brando por 25 minutos até a carne amaciar.</div>
-                <button class="step-timer-btn" data-minutes="25" data-label="Cozimento da Carne">⏱ Iniciar Timer (25 min)</button>
-              </div>
-            </div>
-            <div class="step-item">
-              <div class="step-number">5</div>
-              <div class="step-content">
-                <div class="step-text">Junte a batata e a cenoura e cozinhe por mais 15 minutos até os legumes ficarem macios e o molho encorpar.</div>
-                <button class="step-timer-btn" data-minutes="15" data-label="Legumes & Molho">⏱ Iniciar Timer (15 min)</button>
-              </div>
-            </div>
-            <div class="step-item">
-              <div class="step-number">6</div>
-              <div class="step-content">
-                <div class="step-text">Finalize com muito cheiro-verde e sirva com arroz branco soltinho, feijão e farofa crocante.</div>
+                <div class="step-text">Sirva imediatamente enquanto a casquinha está bem crocante.</div>
               </div>
             </div>
           </div>
@@ -386,20 +341,20 @@
           <h2 class="section-title mb-2">Dúvidas Frequentes da Receita (FAQ)</h2>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Qual carne é melhor?</span>
+              <span>Por que não pode encher demais o cesto da Air Fryer?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Alcatra, coxão mole ou filé mignon suíno trazem maciez sem ressecar.</div>
+              <div class="faq-answer-inner">O excesso de camadas bloqueia a circulação do ar quente, fazendo o alimento cozinhar no vapor em vez de dourar.</div>
             </div>
           </div>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Posso fazer na panela de pressão?</span>
+              <span>Precisa usar óleo na Air Fryer?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Sim! Cozinhe a carne 15 min na pressão, abra e junte os legumes por mais 5 min.</div>
+              <div class="faq-answer-inner">Apenas um fio leve de azeite ou óleo ajuda os temperos a aderirem e garante cor dourada uniforme.</div>
             </div>
           </div>
         </section>

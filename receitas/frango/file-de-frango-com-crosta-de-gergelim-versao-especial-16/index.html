@@ -46,7 +46,7 @@
       "ratingValue": "4.9",
       "reviewCount": "235"
     },
-    "recipeIngredient": ["600 g de filés altos de peito de frango", "3 colheres de sopa de gergelim branco e preto misturados", "2 colheres de sopa de azeite de oliva", "2 colheres de sopa de molho de soja (shoyu) suave", "1 colher de chá de gengibre ralado", "2 dentes de alho amassados", "1 unidade de limão espremido"],
+    "recipeIngredient": ["600 g de Filé de Frango Suculento", "3 colheres de sopa de Crosta de Gergelim", "3 dentes de alho picados", "2 colheres de sopa de azeite ou manteiga", "1 colher de chá de sal marinho, pimenta e ervas frescas"],
     "recipeInstructions": [{"@type": "HowToStep", "name": "Passo 1", "text": "Tempere os filés com limão, shoyu, alho amassado e gengibre ralado. Deixe marinar por 15 minutos."}, {"@type": "HowToStep", "name": "Passo 2", "text": "Pressione um dos lados dos filés no gergelim para formar uma crosta uniforme."}, {"@type": "HowToStep", "name": "Passo 3", "text": "Aqueça uma frigideira antiaderente com um fio de azeite e grelhe o lado do gergelim por 5 minutos em fogo médio."}, {"@type": "HowToStep", "name": "Passo 4", "text": "Vire cuidadosamente e grelhe o outro lado por 6 minutos até cozinhar por completo e ficar suculento."}, {"@type": "HowToStep", "name": "Passo 5", "text": "Deixe descansar 2 minutos antes de fatiar para preservar todos os sucos internos."}]
   }
   </script>
@@ -190,7 +190,7 @@
         <!-- Barra de Progresso do Checklist -->
         <div style="background: var(--bg-card); border: 1px solid var(--border); padding: 1rem 1.5rem; border-radius: var(--radius); margin-bottom: 2rem;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong id="recipe-progress-text">0 de 5 passos concluídos</strong>
+            <strong id="recipe-progress-text">0 de 4 passos concluídos</strong>
             <button id="reset-checks" class="btn btn-ghost btn-sm" style="font-size: 0.75rem;">♻️ Limpar marcações</button>
           </div>
           <div style="width: 100%; height: 8px; background: var(--gray-2); border-radius: 4px; overflow: hidden;">
@@ -217,37 +217,27 @@
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="600" data-unit="g">600 g</span>
-              <span class="ingredient-text">de filés altos de peito de frango</span>
+              <span class="ingredient-text">de Filé de Frango Suculento</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="3" data-unit="colheres de sopa">3 colheres de sopa</span>
-              <span class="ingredient-text">de gergelim branco e preto misturados</span>
+              <span class="ingredient-text">de Crosta de Gergelim</span>
+            </li>
+            <li class="ingredient-item">
+              <span class="ingredient-checkbox">✓</span>
+              <span class="ingredient-amount" data-amount="3" data-unit="dentes">3 dentes</span>
+              <span class="ingredient-text">de alho picados</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="2" data-unit="colheres de sopa">2 colheres de sopa</span>
-              <span class="ingredient-text">de azeite de oliva</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="2" data-unit="colheres de sopa">2 colheres de sopa</span>
-              <span class="ingredient-text">de molho de soja (shoyu) suave</span>
+              <span class="ingredient-text">de azeite ou manteiga</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="1" data-unit="colher de chá">1 colher de chá</span>
-              <span class="ingredient-text">de gengibre ralado</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="2" data-unit="dentes">2 dentes</span>
-              <span class="ingredient-text">de alho amassados</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="unidade">1 unidade</span>
-              <span class="ingredient-text">de limão espremido</span>
+              <span class="ingredient-text">de sal marinho, pimenta e ervas frescas</span>
             </li>
           </ul>
         </section>
@@ -265,35 +255,29 @@
             <div class="step-item">
               <div class="step-number">1</div>
               <div class="step-content">
-                <div class="step-text">Tempere os filés com limão, shoyu, alho amassado e gengibre ralado. Deixe marinar por 15 minutos.</div>
-                <button class="step-timer-btn" data-minutes="15" data-label="Marinada Aromática">⏱ Iniciar Timer (15 min)</button>
+                <div class="step-text">Tempere Filé de Frango Suculento com alho, sal, pimenta e Crosta de Gergelim, deixando descansar por 10 minutos.</div>
+                <button class="step-timer-btn" data-minutes="10" data-label="Temperar">⏱ Iniciar Timer (10 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">2</div>
               <div class="step-content">
-                <div class="step-text">Pressione um dos lados dos filés no gergelim para formar uma crosta uniforme.</div>
+                <div class="step-text">Aqueça bem a panela ou chapa com azeite e sele todos os lados por 5 minutos para dourar.</div>
+                <button class="step-timer-btn" data-minutes="5" data-label="Selar">⏱ Iniciar Timer (5 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">3</div>
               <div class="step-content">
-                <div class="step-text">Aqueça uma frigideira antiaderente com um fio de azeite e grelhe o lado do gergelim por 5 minutos em fogo médio.</div>
-                <button class="step-timer-btn" data-minutes="5" data-label="Dourar Crosta">⏱ Iniciar Timer (5 min)</button>
+                <div class="step-text">Prossiga o cozimento por 15 minutos até atingir o ponto dourado e suculento.</div>
+                <button class="step-timer-btn" data-minutes="15" data-label="Cozimento">⏱ Iniciar Timer (15 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">4</div>
               <div class="step-content">
-                <div class="step-text">Vire cuidadosamente e grelhe o outro lado por 6 minutos até cozinhar por completo e ficar suculento.</div>
-                <button class="step-timer-btn" data-minutes="6" data-label="Finalizar Cocção">⏱ Iniciar Timer (6 min)</button>
-              </div>
-            </div>
-            <div class="step-item">
-              <div class="step-number">5</div>
-              <div class="step-content">
-                <div class="step-text">Deixe descansar 2 minutos antes de fatiar para preservar todos os sucos internos.</div>
-                <button class="step-timer-btn" data-minutes="2" data-label="Descanso">⏱ Iniciar Timer (2 min)</button>
+                <div class="step-text">Aguarde 3 minutos fora do fogo antes de fatiar ou servir para manter os sucos internos.</div>
+                <button class="step-timer-btn" data-minutes="3" data-label="Descanso">⏱ Iniciar Timer (3 min)</button>
               </div>
             </div>
           </div>
@@ -364,20 +348,20 @@
           <h2 class="section-title mb-2">Dúvidas Frequentes da Receita (FAQ)</h2>
           <div class="faq-item">
             <button class="faq-question">
-              <span>O gergelim queima fácil?</span>
+              <span>Como reaquecer sem ressecar?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Use fogo médio a baixo. O azeite protege as sementes enquanto douram.</div>
+              <div class="faq-answer-inner">Aqueça em fogo baixo com a panela tampada e uma colher de caldo ou água.</div>
             </div>
           </div>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Fica bom na Air Fryer?</span>
+              <span>Por que descansar a carne por 3 minutos antes de cortar?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Perfeito! 12 minutos a 180°C virando na metade do tempo.</div>
+              <div class="faq-answer-inner">O descanso permite que os sucos se redistribuam pelas fibras, mantendo cada pedaço macio e suculento.</div>
             </div>
           </div>
         </section>

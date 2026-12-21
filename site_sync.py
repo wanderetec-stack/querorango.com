@@ -355,9 +355,9 @@ def sync_search_page(all_recipes):
     with open(busca_file, "r", encoding="utf-8", errors="ignore") as f:
         html = f.read()
 
-    # Gera cards de busca com data-keywords (até 800 mais recentes para manter a busca rápida)
+    # Gera cards de busca com data-keywords (150 mais recentes para manter a página leve e rápida)
     items_html = []
-    for r in all_recipes[:800]:
+    for r in all_recipes[:150]:
         safe_title = r["title"].replace('"', '&quot;')
         safe_desc = r["desc"].replace('"', '&quot;')
         kw = f"{r['title']} {r['cat_label']} {r['cat_slug']}".lower().replace('"', '')
@@ -379,20 +379,20 @@ def sync_search_page(all_recipes):
 
     html = re.sub(
         r'Mostrando todas as \d+ receitas:',
-        f'Mostrando as {min(len(all_recipes), 800)} receitas mais recentes (total: {len(all_recipes)}):',
+        f'Mostrando as {min(len(all_recipes), 150)} receitas mais recentes (total: {len(all_recipes)}):',
         html
     )
     # Também corrigir variantes do texto
     html = re.sub(
         r'Mostrando as \d+ receitas mais recentes \(total: \d+\):',
-        f'Mostrando as {min(len(all_recipes), 800)} receitas mais recentes (total: {len(all_recipes)}):',
+        f'Mostrando as {min(len(all_recipes), 150)} receitas mais recentes (total: {len(all_recipes)}):',
         html
     )
     new_html = replace_grid_direct(html, "\n".join(items_html))
     if new_html != html:
         with open(busca_file, "w", encoding="utf-8") as f:
             f.write(new_html)
-        print(f"[SYNC BUSCA] busca/index.html atualizada com {min(len(all_recipes), 800)} receitas")
+        print(f"[SYNC BUSCA] busca/index.html atualizada com {min(len(all_recipes), 150)} receitas")
         return True
     return False
 

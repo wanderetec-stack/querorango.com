@@ -46,7 +46,7 @@
       "ratingValue": "4.9",
       "reviewCount": "310"
     },
-    "recipeIngredient": ["3 unidades de ovos grandes", "2 xícaras de farinha de trigo peneirada", "1 e 1/2 xícara de açúcar cristal ou refinado", "1/2 xícara de pasta pura de pistache torrado", "1 porção especial de leite condensado", "1 colher de sopa de fermento químico em pó"],
+    "recipeIngredient": ["1 lata de leite condensado (395 g)", "1 caixinha de creme de leite (200 g)", "200 ml de leite integral ou leite de coco", "1 porção de Chocolate Branco para saborizar e decorar", "1 colher de sopa de manteiga sem sal ou essência de baunilha"],
     "recipeInstructions": [{"@type": "HowToStep", "name": "Passo 1", "text": "Bata os ovos com o açúcar por 3 minutos até formar um creme fofo e claro."}, {"@type": "HowToStep", "name": "Passo 2", "text": "Acrescente a farinha peneirada alternando com pasta pura de pistache torrado e misture suavemente."}, {"@type": "HowToStep", "name": "Passo 3", "text": "Incorpore leite condensado delicadamente e finalize com o fermento em pó."}, {"@type": "HowToStep", "name": "Passo 4", "text": "Despeje na forma untada e asse a 180°C por cerca de 15 minutos até passar no teste do palito."}, {"@type": "HowToStep", "name": "Passo 5", "text": "Deixe amornar por 10 minutos antes de desenformar e servir."}]
   }
   </script>
@@ -190,7 +190,7 @@
         <!-- Barra de Progresso do Checklist -->
         <div style="background: var(--bg-card); border: 1px solid var(--border); padding: 1rem 1.5rem; border-radius: var(--radius); margin-bottom: 2rem;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong id="recipe-progress-text">0 de 5 passos concluídos</strong>
+            <strong id="recipe-progress-text">0 de 4 passos concluídos</strong>
             <button id="reset-checks" class="btn btn-ghost btn-sm" style="font-size: 0.75rem;">♻️ Limpar marcações</button>
           </div>
           <div style="width: 100%; height: 8px; background: var(--gray-2); border-radius: 4px; overflow: hidden;">
@@ -216,33 +216,28 @@
           <ul class="ingredient-list">
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="3" data-unit="unidades">3 unidades</span>
-              <span class="ingredient-text">de ovos grandes</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="lata">1 lata</span>
+              <span class="ingredient-text">de leite condensado (395 g)</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="2" data-unit="xícaras">2 xícaras</span>
-              <span class="ingredient-text">de farinha de trigo peneirada</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="caixinha">1 caixinha</span>
+              <span class="ingredient-text">de creme de leite (200 g)</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1 e 1/2" data-unit="xícara">1 e 1/2 xícara</span>
-              <span class="ingredient-text">de açúcar cristal ou refinado</span>
+              <span class="ingredient-amount" data-amount="200" data-unit="ml">200 ml</span>
+              <span class="ingredient-text">de leite integral ou leite de coco</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1/2" data-unit="xícara">1/2 xícara</span>
-              <span class="ingredient-text">de pasta pura de pistache torrado</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="porção especial">1 porção especial</span>
-              <span class="ingredient-text">de leite condensado</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="porção">1 porção</span>
+              <span class="ingredient-text">de Chocolate Branco para saborizar e decorar</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="1" data-unit="colher de sopa">1 colher de sopa</span>
-              <span class="ingredient-text">de fermento químico em pó</span>
+              <span class="ingredient-text">de manteiga sem sal ou essência de baunilha</span>
             </li>
           </ul>
         </section>
@@ -260,34 +255,27 @@
             <div class="step-item">
               <div class="step-number">1</div>
               <div class="step-content">
-                <div class="step-text">Bata os ovos com o açúcar por 3 minutos até formar um creme fofo e claro.</div>
-                <button class="step-timer-btn" data-minutes="3" data-label="Bater Ovos">⏱ Iniciar Timer (3 min)</button>
+                <div class="step-text">Separe os ingredientes para Brigadeiro de Pistache com Chocolate Branco e misture a base cremosa em uma tigela ou panela fora do fogo.</div>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">2</div>
               <div class="step-content">
-                <div class="step-text">Acrescente a farinha peneirada alternando com pasta pura de pistache torrado e misture suavemente.</div>
+                <div class="step-text">Incorpore Chocolate Branco aos poucos, mexendo com fouet ou espátula até obter textura lisa e homogênea.</div>
+                <button class="step-timer-btn" data-minutes="5" data-label="Misturar Base">⏱ Iniciar Timer (5 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">3</div>
               <div class="step-content">
-                <div class="step-text">Incorpore leite condensado delicadamente e finalize com o fermento em pó.</div>
+                <div class="step-text">Transfira para a travessa ou forma escolhida e nivele a superfície com cuidado.</div>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">4</div>
               <div class="step-content">
-                <div class="step-text">Despeje na forma untada e asse a 180°C por cerca de 15 minutos até passar no teste do palito.</div>
-                <button class="step-timer-btn" data-minutes="15" data-label="Forno a 180°C">⏱ Iniciar Timer (15 min)</button>
-              </div>
-            </div>
-            <div class="step-item">
-              <div class="step-number">5</div>
-              <div class="step-content">
-                <div class="step-text">Deixe amornar por 10 minutos antes de desenformar e servir.</div>
-                <button class="step-timer-btn" data-minutes="10" data-label="Amornar">⏱ Iniciar Timer (10 min)</button>
+                <div class="step-text">Leve à geladeira por pelo menos 30 minutos até firmar bem antes de servir.</div>
+                <button class="step-timer-btn" data-minutes="30" data-label="Geladeira">⏱ Iniciar Timer (30 min)</button>
               </div>
             </div>
           </div>
@@ -358,20 +346,20 @@
           <h2 class="section-title mb-2">Dúvidas Frequentes da Receita (FAQ)</h2>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Qual o segredo para o ponto perfeito?</span>
+              <span>Quanto tempo Brigadeiro de Pistache com Chocolate Branco precisa ficar na geladeira?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Respeitar o tempo de pré-aquecimento e o descanso final antes de servir.</div>
+              <div class="faq-answer-inner">O ideal é gelar por pelo menos 2 horas (ou até firmar completamente) para que a textura fique cremosa ao servir.</div>
             </div>
           </div>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Posso congelar as sobras?</span>
+              <span>Posso preparar na véspera?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Sim! Guarde em pote hermético no freezer por até 60 dias.</div>
+              <div class="faq-answer-inner">Sim! Sobremesas geladas ficam ainda mais firmes e saborosas quando preparadas de um dia para o outro.</div>
             </div>
           </div>
         </section>

@@ -46,7 +46,7 @@
       "ratingValue": "4.9",
       "reviewCount": "310"
     },
-    "recipeIngredient": ["600 g de couve-flor cozida no vapor em pedaços", "2 unidades de queijo gorgonzola e noz-moscada picadinhas", "3 dentes de alho amassados", "1 unidade de cebola grande picada", "2 colheres de sopa de azeite de oliva", "1 colher de chá de sal e pimenta-do-reino moída", "1,5 litro de água fervente ou caldo aromático"],
+    "recipeIngredient": ["600 g de Creme de Couve-Flor em cubos ou pedaços", "200 g de Gorgonzola Suave Fácil e Prático para o Dia a Dia", "1 unidade de cebola grande e 3 dentes de alho picados", "2 colheres de sopa de azeite de oliva", "1,2 litro de água fervente ou caldo caseiro", "1 colher de chá de sal, pimenta e cheiro-verde"],
     "recipeInstructions": [{"@type": "HowToStep", "name": "Passo 1", "text": "Aqueça o azeite na panela e doure o alho e a cebola por 3 minutos."}, {"@type": "HowToStep", "name": "Passo 2", "text": "Junte couve-flor cozida no vapor e doure bem para concentrar todos os sabores."}, {"@type": "HowToStep", "name": "Passo 3", "text": "Adicione queijo gorgonzola e noz-moscada e cubra com o caldo fervente temperado com sal e pimenta."}, {"@type": "HowToStep", "name": "Passo 4", "text": "Tampe e cozinhe por 20 minutos até os ingredientes ficarem macios e aveludados."}, {"@type": "HowToStep", "name": "Passo 5", "text": "Finalize com cheiro-verde fresco e sirva bem fumegante."}]
   }
   </script>
@@ -190,7 +190,7 @@
         <!-- Barra de Progresso do Checklist -->
         <div style="background: var(--bg-card); border: 1px solid var(--border); padding: 1rem 1.5rem; border-radius: var(--radius); margin-bottom: 2rem;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-            <strong id="recipe-progress-text">0 de 5 passos concluídos</strong>
+            <strong id="recipe-progress-text">0 de 4 passos concluídos</strong>
             <button id="reset-checks" class="btn btn-ghost btn-sm" style="font-size: 0.75rem;">♻️ Limpar marcações</button>
           </div>
           <div style="width: 100%; height: 8px; background: var(--gray-2); border-radius: 4px; overflow: hidden;">
@@ -217,22 +217,17 @@
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="600" data-unit="g">600 g</span>
-              <span class="ingredient-text">de couve-flor cozida no vapor em pedaços</span>
+              <span class="ingredient-text">de Creme de Couve-Flor em cubos ou pedaços</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="2" data-unit="unidades">2 unidades</span>
-              <span class="ingredient-text">de queijo gorgonzola e noz-moscada picadinhas</span>
-            </li>
-            <li class="ingredient-item">
-              <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="3" data-unit="dentes">3 dentes</span>
-              <span class="ingredient-text">de alho amassados</span>
+              <span class="ingredient-amount" data-amount="200" data-unit="g">200 g</span>
+              <span class="ingredient-text">de Gorgonzola Suave Fácil e Prático para o Dia a Dia</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
               <span class="ingredient-amount" data-amount="1" data-unit="unidade">1 unidade</span>
-              <span class="ingredient-text">de cebola grande picada</span>
+              <span class="ingredient-text">de cebola grande e 3 dentes de alho picados</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
@@ -241,13 +236,13 @@
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1" data-unit="colher de chá">1 colher de chá</span>
-              <span class="ingredient-text">de sal e pimenta-do-reino moída</span>
+              <span class="ingredient-amount" data-amount="1,2" data-unit="litro">1,2 litro</span>
+              <span class="ingredient-text">de água fervente ou caldo caseiro</span>
             </li>
             <li class="ingredient-item">
               <span class="ingredient-checkbox">✓</span>
-              <span class="ingredient-amount" data-amount="1,5" data-unit="litro">1,5 litro</span>
-              <span class="ingredient-text">de água fervente ou caldo aromático</span>
+              <span class="ingredient-amount" data-amount="1" data-unit="colher de chá">1 colher de chá</span>
+              <span class="ingredient-text">de sal, pimenta e cheiro-verde</span>
             </li>
           </ul>
         </section>
@@ -265,34 +260,28 @@
             <div class="step-item">
               <div class="step-number">1</div>
               <div class="step-content">
-                <div class="step-text">Aqueça o azeite na panela e doure o alho e a cebola por 3 minutos.</div>
-                <button class="step-timer-btn" data-minutes="3" data-label="Refogar">⏱ Iniciar Timer (3 min)</button>
+                <div class="step-text">Aqueça o azeite em panela funda e refogue a cebola e o alho por 3 minutos até perfumar.</div>
+                <button class="step-timer-btn" data-minutes="3" data-label="Refogar Base">⏱ Iniciar Timer (3 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">2</div>
               <div class="step-content">
-                <div class="step-text">Junte couve-flor cozida no vapor e doure bem para concentrar todos os sabores.</div>
-                <button class="step-timer-btn" data-minutes="5" data-label="Dourar">⏱ Iniciar Timer (5 min)</button>
+                <div class="step-text">Adicione Creme de Couve-Flor e mexa por alguns minutos para pegar cor e sabor no fundo da panela.</div>
+                <button class="step-timer-btn" data-minutes="5" data-label="Selar">⏱ Iniciar Timer (5 min)</button>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">3</div>
               <div class="step-content">
-                <div class="step-text">Adicione queijo gorgonzola e noz-moscada e cubra com o caldo fervente temperado com sal e pimenta.</div>
+                <div class="step-text">Junte Gorgonzola Suave Fácil e Prático para o Dia a Dia, cubra com o caldo quente e tempere com sal e pimenta.</div>
               </div>
             </div>
             <div class="step-item">
               <div class="step-number">4</div>
               <div class="step-content">
-                <div class="step-text">Tampe e cozinhe por 20 minutos até os ingredientes ficarem macios e aveludados.</div>
-                <button class="step-timer-btn" data-minutes="20" data-label="Cozimento">⏱ Iniciar Timer (20 min)</button>
-              </div>
-            </div>
-            <div class="step-item">
-              <div class="step-number">5</div>
-              <div class="step-content">
-                <div class="step-text">Finalize com cheiro-verde fresco e sirva bem fumegante.</div>
+                <div class="step-text">Cozinhe em fogo médio-baixo por 20 minutos até apurar o caldo e finalize com cheiro-verde.</div>
+                <button class="step-timer-btn" data-minutes="20" data-label="Apurar Caldo">⏱ Iniciar Timer (20 min)</button>
               </div>
             </div>
           </div>
@@ -363,20 +352,20 @@
           <h2 class="section-title mb-2">Dúvidas Frequentes da Receita (FAQ)</h2>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Qual o segredo para o ponto perfeito?</span>
+              <span>Como deixar o caldo mais encorpado naturalmente?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Respeitar o tempo de pré-aquecimento e o descanso final antes de servir.</div>
+              <div class="faq-answer-inner">Cozinhe com a panela semi-tampada nos últimos 10 minutos ou amasse parte dos legumes/grãos na própria panela.</div>
             </div>
           </div>
           <div class="faq-item">
             <button class="faq-question">
-              <span>Posso congelar as sobras?</span>
+              <span>Pode congelar esse caldo?</span>
               <span class="faq-icon">▼</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">Sim! Guarde em pote hermético no freezer por até 60 dias.</div>
+              <div class="faq-answer-inner">Sim, porções individuais duram até 90 dias no freezer em potes bem vedados.</div>
             </div>
           </div>
         </section>
