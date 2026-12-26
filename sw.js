@@ -1,4 +1,4 @@
-const CACHE_NAME = 'querorango-v1';
+const CACHE_NAME = 'querorango-v2';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
@@ -54,20 +54,18 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // HTML pages: stale-while-revalidate
+  // HTML pages: network-first so visitors always see the latest content
   if (request.destination === 'document') {
     event.respondWith(
-      caches.open(CACHE_NAME).then(cache =>
-        cache.match(request).then(cached => {
-          const fetchPromise = fetch(request)
-            .then(response => {
-              cache.put(request, response.clone());
-              return response;
-            })
-            .catch(() => caches.match('/offline.html'));
-          return cached || fetchPromise;
+      fetch(request)
+        .then(response => {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(request, clone));
+          return response;
         })
-      )
+        .catch(() =>
+          caches.match(request).then(cached => cached || caches.match('/offline.html'))
+        )
     );
     return;
   }
